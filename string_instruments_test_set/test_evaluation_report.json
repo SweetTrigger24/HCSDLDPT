@@ -1,0 +1,856 @@
+{
+  "total_test_files": 65,
+  "errors": [],
+  "benchmarks": {
+    "against_v1_index": {
+      "overlap_with_index": 0,
+      "in_distribution_n": 40,
+      "in_distribution_top1_pct": 72.5,
+      "in_distribution_p5_pct": 65.5,
+      "per_in_class": {
+        "cello": {
+          "n": 5,
+          "top1_pct": 80.0,
+          "p5_pct": 72.0
+        },
+        "classical_guitar": {
+          "n": 5,
+          "top1_pct": 80.0,
+          "p5_pct": 64.0
+        },
+        "double_bass": {
+          "n": 5,
+          "top1_pct": 80.0,
+          "p5_pct": 80.0
+        },
+        "harp": {
+          "n": 5,
+          "top1_pct": 80.0,
+          "p5_pct": 64.0
+        },
+        "mandolin": {
+          "n": 5,
+          "top1_pct": 40.0,
+          "p5_pct": 40.0
+        },
+        "steel_string_acoustic_guitar": {
+          "n": 5,
+          "top1_pct": 80.0,
+          "p5_pct": 72.0
+        },
+        "viola": {
+          "n": 5,
+          "top1_pct": 80.0,
+          "p5_pct": 76.0
+        },
+        "violin": {
+          "n": 5,
+          "top1_pct": 60.0,
+          "p5_pct": 56.0
+        }
+      },
+      "ood_top5_distribution": {
+        "banjo": {
+          "viola": 8,
+          "mandolin": 6,
+          "classical_guitar": 5,
+          "steel_string_acoustic_guitar": 3,
+          "harp": 2,
+          "double_bass": 1
+        },
+        "erhu": {
+          "viola": 15,
+          "harp": 3,
+          "double_bass": 2,
+          "classical_guitar": 2,
+          "cello": 2,
+          "violin": 1
+        },
+        "guzheng": {
+          "classical_guitar": 6,
+          "viola": 5,
+          "harp": 4,
+          "cello": 3,
+          "double_bass": 3,
+          "steel_string_acoustic_guitar": 3,
+          "mandolin": 1
+        },
+        "lute": {
+          "classical_guitar": 12,
+          "harp": 7,
+          "steel_string_acoustic_guitar": 3,
+          "cello": 3
+        },
+        "ukulele": {
+          "classical_guitar": 13,
+          "harp": 11,
+          "viola": 1
+        }
+      },
+      "ood_details": {
+        "banjo": [
+          {
+            "clip_id": "test_banjo_01",
+            "title": "Ida Red Clawhammer Banjo Solo (Ben Kiser)",
+            "centroid_hz": 2148.4,
+            "top5_instruments": [
+              "viola",
+              "viola",
+              "steel_string_acoustic_guitar",
+              "steel_string_acoustic_guitar",
+              "steel_string_acoustic_guitar"
+            ],
+            "top1_sim": 0.5368
+          },
+          {
+            "clip_id": "test_banjo_02",
+            "title": "Suite for the Americas Dorian Clawhammer Banjo (Michael Miles)",
+            "centroid_hz": 744.6,
+            "top5_instruments": [
+              "classical_guitar",
+              "classical_guitar",
+              "harp",
+              "double_bass",
+              "harp"
+            ],
+            "top1_sim": 0.6069
+          },
+          {
+            "clip_id": "test_banjo_03",
+            "title": "Lady Margaret Traditional Solo Banjo",
+            "centroid_hz": 1242.0,
+            "top5_instruments": [
+              "classical_guitar",
+              "classical_guitar",
+              "classical_guitar",
+              "viola",
+              "mandolin"
+            ],
+            "top1_sim": 0.6651
+          },
+          {
+            "clip_id": "test_banjo_04",
+            "title": "Bach Cello Suite No. 1 on 5-String Banjo (Rich Stillman)",
+            "centroid_hz": 1468.7,
+            "top5_instruments": [
+              "mandolin",
+              "mandolin",
+              "viola",
+              "mandolin",
+              "mandolin"
+            ],
+            "top1_sim": 0.6067
+          },
+          {
+            "clip_id": "test_banjo_05",
+            "title": "Bach Cello Suite 1 Gigue 5-String Banjo",
+            "centroid_hz": 1854.4,
+            "top5_instruments": [
+              "viola",
+              "viola",
+              "viola",
+              "mandolin",
+              "viola"
+            ],
+            "top1_sim": 0.5573
+          }
+        ],
+        "erhu": [
+          {
+            "clip_id": "test_erhu_01",
+            "title": "Er Quan Ying Yue Solo Erhu (Song Fei)",
+            "centroid_hz": 1336.2,
+            "top5_instruments": [
+              "viola",
+              "double_bass",
+              "viola",
+              "viola",
+              "viola"
+            ],
+            "top1_sim": 0.6001
+          },
+          {
+            "clip_id": "test_erhu_02",
+            "title": "The Moon Over a Fountain Solo Erhu",
+            "centroid_hz": 1046.1,
+            "top5_instruments": [
+              "classical_guitar",
+              "harp",
+              "classical_guitar",
+              "harp",
+              "harp"
+            ],
+            "top1_sim": 0.561
+          },
+          {
+            "clip_id": "test_erhu_03",
+            "title": "River of Sorrow Unaccompanied Solo Erhu",
+            "centroid_hz": 1549.8,
+            "top5_instruments": [
+              "violin",
+              "viola",
+              "viola",
+              "viola",
+              "viola"
+            ],
+            "top1_sim": 0.5659
+          },
+          {
+            "clip_id": "test_erhu_04",
+            "title": "Xiao He Tang Shui Yunnan Folk Solo Erhu",
+            "centroid_hz": 1264.3,
+            "top5_instruments": [
+              "viola",
+              "viola",
+              "double_bass",
+              "cello",
+              "viola"
+            ],
+            "top1_sim": 0.5782
+          },
+          {
+            "clip_id": "test_erhu_05",
+            "title": "The Lords Prayer Solo Erhu (William Kwan)",
+            "centroid_hz": 1857.1,
+            "top5_instruments": [
+              "viola",
+              "cello",
+              "viola",
+              "viola",
+              "viola"
+            ],
+            "top1_sim": 0.5715
+          }
+        ],
+        "guzheng": [
+          {
+            "clip_id": "test_guzheng_01",
+            "title": "Fishing Boats at Dusk Solo Guzheng",
+            "centroid_hz": 600.8,
+            "top5_instruments": [
+              "harp",
+              "classical_guitar",
+              "classical_guitar",
+              "harp",
+              "classical_guitar"
+            ],
+            "top1_sim": 0.5958
+          },
+          {
+            "clip_id": "test_guzheng_02",
+            "title": "Fighting Against Typhoon Solo Guzheng (Lin Ling)",
+            "centroid_hz": 1326.1,
+            "top5_instruments": [
+              "classical_guitar",
+              "viola",
+              "viola",
+              "viola",
+              "harp"
+            ],
+            "top1_sim": 0.6233
+          },
+          {
+            "clip_id": "test_guzheng_03",
+            "title": "High Mountain Flowing Water Solo Guzheng",
+            "centroid_hz": 1052.0,
+            "top5_instruments": [
+              "cello",
+              "harp",
+              "cello",
+              "double_bass",
+              "cello"
+            ],
+            "top1_sim": 0.6544
+          },
+          {
+            "clip_id": "test_guzheng_04",
+            "title": "Traditional Solo Guzheng (Junling Wang)",
+            "centroid_hz": 1241.3,
+            "top5_instruments": [
+              "double_bass",
+              "double_bass",
+              "classical_guitar",
+              "classical_guitar",
+              "viola"
+            ],
+            "top1_sim": 0.64
+          },
+          {
+            "clip_id": "test_guzheng_05",
+            "title": "Fighting the Typhoon Solo Guzheng (Yiqi Luo)",
+            "centroid_hz": 1455.3,
+            "top5_instruments": [
+              "steel_string_acoustic_guitar",
+              "viola",
+              "mandolin",
+              "steel_string_acoustic_guitar",
+              "steel_string_acoustic_guitar"
+            ],
+            "top1_sim": 0.585
+          }
+        ],
+        "lute": [
+          {
+            "clip_id": "test_lute_01",
+            "title": "Weiss Sonata No. 13 Passacaille Solo Lute (Nigel North)",
+            "centroid_hz": 771.1,
+            "top5_instruments": [
+              "harp",
+              "classical_guitar",
+              "harp",
+              "classical_guitar",
+              "classical_guitar"
+            ],
+            "top1_sim": 0.6811
+          },
+          {
+            "clip_id": "test_lute_02",
+            "title": "Bach Suite No. 1 Prelude Baroque Lute (Robin Thodey)",
+            "centroid_hz": 687.1,
+            "top5_instruments": [
+              "classical_guitar",
+              "classical_guitar",
+              "classical_guitar",
+              "steel_string_acoustic_guitar",
+              "harp"
+            ],
+            "top1_sim": 0.707
+          },
+          {
+            "clip_id": "test_lute_03",
+            "title": "Bach BWV 1009 Bourrees Baroque Lute (James Holland)",
+            "centroid_hz": 881.5,
+            "top5_instruments": [
+              "classical_guitar",
+              "classical_guitar",
+              "classical_guitar",
+              "harp",
+              "classical_guitar"
+            ],
+            "top1_sim": 0.691
+          },
+          {
+            "clip_id": "test_lute_04",
+            "title": "Bach BWV 1008 Prelude Solo Lute (Bernhard Hofstotter)",
+            "centroid_hz": 652.3,
+            "top5_instruments": [
+              "harp",
+              "harp",
+              "harp",
+              "classical_guitar",
+              "classical_guitar"
+            ],
+            "top1_sim": 0.6717
+          },
+          {
+            "clip_id": "test_lute_05",
+            "title": "Bach Suite No. 4 Prelude Solo Lute (Regine Campagnac)",
+            "centroid_hz": 1118.5,
+            "top5_instruments": [
+              "cello",
+              "steel_string_acoustic_guitar",
+              "steel_string_acoustic_guitar",
+              "cello",
+              "cello"
+            ],
+            "top1_sim": 0.6649
+          }
+        ],
+        "ukulele": [
+          {
+            "clip_id": "test_ukulele_01",
+            "title": "Love Me Tender Fingerstyle Ukulele Solo (MT Music)",
+            "centroid_hz": 725.5,
+            "top5_instruments": [
+              "classical_guitar",
+              "harp",
+              "classical_guitar",
+              "harp",
+              "classical_guitar"
+            ],
+            "top1_sim": 0.627
+          },
+          {
+            "clip_id": "test_ukulele_02",
+            "title": "Fiddle Uke Tune Original Fingerstyle Ukulele (Jan Haasler)",
+            "centroid_hz": 790.7,
+            "top5_instruments": [
+              "harp",
+              "harp",
+              "harp",
+              "harp",
+              "classical_guitar"
+            ],
+            "top1_sim": 0.5813
+          },
+          {
+            "clip_id": "test_ukulele_03",
+            "title": "Moon River Solo Ukulele Fingerstyle (Ukedu)",
+            "centroid_hz": 703.3,
+            "top5_instruments": [
+              "classical_guitar",
+              "harp",
+              "classical_guitar",
+              "classical_guitar",
+              "classical_guitar"
+            ],
+            "top1_sim": 0.6377
+          },
+          {
+            "clip_id": "test_ukulele_04",
+            "title": "Bach Arioso Solo Ukulele (Jeff Peterson)",
+            "centroid_hz": 737.1,
+            "top5_instruments": [
+              "classical_guitar",
+              "classical_guitar",
+              "harp",
+              "harp",
+              "harp"
+            ],
+            "top1_sim": 0.6404
+          },
+          {
+            "clip_id": "test_ukulele_05",
+            "title": "Bach Cello Suite No. 1 Prelude Ukulele (Daniel Estrem)",
+            "centroid_hz": 803.5,
+            "top5_instruments": [
+              "harp",
+              "viola",
+              "classical_guitar",
+              "classical_guitar",
+              "classical_guitar"
+            ],
+            "top1_sim": 0.6287
+          }
+        ]
+      }
+    },
+    "against_v2_index": {
+      "overlap_with_index": 0,
+      "in_distribution_n": 40,
+      "in_distribution_top1_pct": 72.5,
+      "in_distribution_p5_pct": 64.5,
+      "per_in_class": {
+        "cello": {
+          "n": 5,
+          "top1_pct": 80.0,
+          "p5_pct": 68.0
+        },
+        "classical_guitar": {
+          "n": 5,
+          "top1_pct": 80.0,
+          "p5_pct": 60.0
+        },
+        "double_bass": {
+          "n": 5,
+          "top1_pct": 100.0,
+          "p5_pct": 80.0
+        },
+        "harp": {
+          "n": 5,
+          "top1_pct": 20.0,
+          "p5_pct": 36.0
+        },
+        "mandolin": {
+          "n": 5,
+          "top1_pct": 40.0,
+          "p5_pct": 40.0
+        },
+        "steel_string_acoustic_guitar": {
+          "n": 5,
+          "top1_pct": 60.0,
+          "p5_pct": 68.0
+        },
+        "viola": {
+          "n": 5,
+          "top1_pct": 100.0,
+          "p5_pct": 80.0
+        },
+        "violin": {
+          "n": 5,
+          "top1_pct": 100.0,
+          "p5_pct": 84.0
+        }
+      },
+      "ood_top5_distribution": {
+        "banjo": {
+          "viola": 8,
+          "classical_guitar": 5,
+          "mandolin": 3,
+          "violin": 3,
+          "harp": 2,
+          "cello": 2,
+          "steel_string_acoustic_guitar": 1,
+          "double_bass": 1
+        },
+        "erhu": {
+          "viola": 8,
+          "cello": 6,
+          "harp": 4,
+          "classical_guitar": 3,
+          "violin": 2,
+          "mandolin": 1,
+          "double_bass": 1
+        },
+        "guzheng": {
+          "cello": 7,
+          "classical_guitar": 5,
+          "double_bass": 4,
+          "harp": 3,
+          "viola": 3,
+          "steel_string_acoustic_guitar": 3
+        },
+        "lute": {
+          "classical_guitar": 14,
+          "harp": 4,
+          "cello": 3,
+          "steel_string_acoustic_guitar": 2,
+          "double_bass": 2
+        },
+        "ukulele": {
+          "classical_guitar": 12,
+          "harp": 11,
+          "steel_string_acoustic_guitar": 1,
+          "viola": 1
+        }
+      },
+      "ood_details": {
+        "banjo": [
+          {
+            "clip_id": "test_banjo_01",
+            "title": "Ida Red Clawhammer Banjo Solo (Ben Kiser)",
+            "centroid_hz": 2148.4,
+            "top5_instruments": [
+              "classical_guitar",
+              "steel_string_acoustic_guitar",
+              "mandolin",
+              "violin",
+              "violin"
+            ],
+            "top1_sim": 0.5539
+          },
+          {
+            "clip_id": "test_banjo_02",
+            "title": "Suite for the Americas Dorian Clawhammer Banjo (Michael Miles)",
+            "centroid_hz": 744.6,
+            "top5_instruments": [
+              "mandolin",
+              "harp",
+              "harp",
+              "double_bass",
+              "classical_guitar"
+            ],
+            "top1_sim": 0.5846
+          },
+          {
+            "clip_id": "test_banjo_03",
+            "title": "Lady Margaret Traditional Solo Banjo",
+            "centroid_hz": 1242.0,
+            "top5_instruments": [
+              "classical_guitar",
+              "classical_guitar",
+              "cello",
+              "classical_guitar",
+              "viola"
+            ],
+            "top1_sim": 0.633
+          },
+          {
+            "clip_id": "test_banjo_04",
+            "title": "Bach Cello Suite No. 1 on 5-String Banjo (Rich Stillman)",
+            "centroid_hz": 1468.7,
+            "top5_instruments": [
+              "viola",
+              "viola",
+              "viola",
+              "viola",
+              "mandolin"
+            ],
+            "top1_sim": 0.5971
+          },
+          {
+            "clip_id": "test_banjo_05",
+            "title": "Bach Cello Suite 1 Gigue 5-String Banjo",
+            "centroid_hz": 1854.4,
+            "top5_instruments": [
+              "viola",
+              "violin",
+              "cello",
+              "viola",
+              "viola"
+            ],
+            "top1_sim": 0.5474
+          }
+        ],
+        "erhu": [
+          {
+            "clip_id": "test_erhu_01",
+            "title": "Er Quan Ying Yue Solo Erhu (Song Fei)",
+            "centroid_hz": 1336.2,
+            "top5_instruments": [
+              "viola",
+              "mandolin",
+              "viola",
+              "viola",
+              "viola"
+            ],
+            "top1_sim": 0.6339
+          },
+          {
+            "clip_id": "test_erhu_02",
+            "title": "The Moon Over a Fountain Solo Erhu",
+            "centroid_hz": 1046.1,
+            "top5_instruments": [
+              "harp",
+              "harp",
+              "harp",
+              "harp",
+              "classical_guitar"
+            ],
+            "top1_sim": 0.5488
+          },
+          {
+            "clip_id": "test_erhu_03",
+            "title": "River of Sorrow Unaccompanied Solo Erhu",
+            "centroid_hz": 1549.8,
+            "top5_instruments": [
+              "viola",
+              "viola",
+              "classical_guitar",
+              "cello",
+              "classical_guitar"
+            ],
+            "top1_sim": 0.5864
+          },
+          {
+            "clip_id": "test_erhu_04",
+            "title": "Xiao He Tang Shui Yunnan Folk Solo Erhu",
+            "centroid_hz": 1264.3,
+            "top5_instruments": [
+              "viola",
+              "cello",
+              "cello",
+              "violin",
+              "viola"
+            ],
+            "top1_sim": 0.6037
+          },
+          {
+            "clip_id": "test_erhu_05",
+            "title": "The Lords Prayer Solo Erhu (William Kwan)",
+            "centroid_hz": 1857.1,
+            "top5_instruments": [
+              "cello",
+              "double_bass",
+              "violin",
+              "cello",
+              "cello"
+            ],
+            "top1_sim": 0.5836
+          }
+        ],
+        "guzheng": [
+          {
+            "clip_id": "test_guzheng_01",
+            "title": "Fishing Boats at Dusk Solo Guzheng",
+            "centroid_hz": 600.8,
+            "top5_instruments": [
+              "harp",
+              "classical_guitar",
+              "harp",
+              "classical_guitar",
+              "harp"
+            ],
+            "top1_sim": 0.6227
+          },
+          {
+            "clip_id": "test_guzheng_02",
+            "title": "Fighting Against Typhoon Solo Guzheng (Lin Ling)",
+            "centroid_hz": 1326.1,
+            "top5_instruments": [
+              "cello",
+              "viola",
+              "classical_guitar",
+              "double_bass",
+              "cello"
+            ],
+            "top1_sim": 0.6422
+          },
+          {
+            "clip_id": "test_guzheng_03",
+            "title": "High Mountain Flowing Water Solo Guzheng",
+            "centroid_hz": 1052.0,
+            "top5_instruments": [
+              "steel_string_acoustic_guitar",
+              "cello",
+              "classical_guitar",
+              "steel_string_acoustic_guitar",
+              "cello"
+            ],
+            "top1_sim": 0.6476
+          },
+          {
+            "clip_id": "test_guzheng_04",
+            "title": "Traditional Solo Guzheng (Junling Wang)",
+            "centroid_hz": 1241.3,
+            "top5_instruments": [
+              "cello",
+              "double_bass",
+              "double_bass",
+              "double_bass",
+              "viola"
+            ],
+            "top1_sim": 0.6358
+          },
+          {
+            "clip_id": "test_guzheng_05",
+            "title": "Fighting the Typhoon Solo Guzheng (Yiqi Luo)",
+            "centroid_hz": 1455.3,
+            "top5_instruments": [
+              "steel_string_acoustic_guitar",
+              "classical_guitar",
+              "cello",
+              "cello",
+              "viola"
+            ],
+            "top1_sim": 0.5744
+          }
+        ],
+        "lute": [
+          {
+            "clip_id": "test_lute_01",
+            "title": "Weiss Sonata No. 13 Passacaille Solo Lute (Nigel North)",
+            "centroid_hz": 771.1,
+            "top5_instruments": [
+              "classical_guitar",
+              "classical_guitar",
+              "classical_guitar",
+              "classical_guitar",
+              "classical_guitar"
+            ],
+            "top1_sim": 0.7066
+          },
+          {
+            "clip_id": "test_lute_02",
+            "title": "Bach Suite No. 1 Prelude Baroque Lute (Robin Thodey)",
+            "centroid_hz": 687.1,
+            "top5_instruments": [
+              "classical_guitar",
+              "classical_guitar",
+              "classical_guitar",
+              "steel_string_acoustic_guitar",
+              "steel_string_acoustic_guitar"
+            ],
+            "top1_sim": 0.7227
+          },
+          {
+            "clip_id": "test_lute_03",
+            "title": "Bach BWV 1009 Bourrees Baroque Lute (James Holland)",
+            "centroid_hz": 881.5,
+            "top5_instruments": [
+              "classical_guitar",
+              "classical_guitar",
+              "classical_guitar",
+              "classical_guitar",
+              "harp"
+            ],
+            "top1_sim": 0.7132
+          },
+          {
+            "clip_id": "test_lute_04",
+            "title": "Bach BWV 1008 Prelude Solo Lute (Bernhard Hofstotter)",
+            "centroid_hz": 652.3,
+            "top5_instruments": [
+              "harp",
+              "classical_guitar",
+              "harp",
+              "classical_guitar",
+              "harp"
+            ],
+            "top1_sim": 0.7179
+          },
+          {
+            "clip_id": "test_lute_05",
+            "title": "Bach Suite No. 4 Prelude Solo Lute (Regine Campagnac)",
+            "centroid_hz": 1118.5,
+            "top5_instruments": [
+              "double_bass",
+              "cello",
+              "double_bass",
+              "cello",
+              "cello"
+            ],
+            "top1_sim": 0.6702
+          }
+        ],
+        "ukulele": [
+          {
+            "clip_id": "test_ukulele_01",
+            "title": "Love Me Tender Fingerstyle Ukulele Solo (MT Music)",
+            "centroid_hz": 725.5,
+            "top5_instruments": [
+              "classical_guitar",
+              "classical_guitar",
+              "harp",
+              "classical_guitar",
+              "classical_guitar"
+            ],
+            "top1_sim": 0.6131
+          },
+          {
+            "clip_id": "test_ukulele_02",
+            "title": "Fiddle Uke Tune Original Fingerstyle Ukulele (Jan Haasler)",
+            "centroid_hz": 790.7,
+            "top5_instruments": [
+              "harp",
+              "classical_guitar",
+              "harp",
+              "harp",
+              "harp"
+            ],
+            "top1_sim": 0.5939
+          },
+          {
+            "clip_id": "test_ukulele_03",
+            "title": "Moon River Solo Ukulele Fingerstyle (Ukedu)",
+            "centroid_hz": 703.3,
+            "top5_instruments": [
+              "classical_guitar",
+              "classical_guitar",
+              "classical_guitar",
+              "harp",
+              "classical_guitar"
+            ],
+            "top1_sim": 0.6447
+          },
+          {
+            "clip_id": "test_ukulele_04",
+            "title": "Bach Arioso Solo Ukulele (Jeff Peterson)",
+            "centroid_hz": 737.1,
+            "top5_instruments": [
+              "harp",
+              "harp",
+              "classical_guitar",
+              "harp",
+              "steel_string_acoustic_guitar"
+            ],
+            "top1_sim": 0.6285
+          },
+          {
+            "clip_id": "test_ukulele_05",
+            "title": "Bach Cello Suite No. 1 Prelude Ukulele (Daniel Estrem)",
+            "centroid_hz": 803.5,
+            "top5_instruments": [
+              "harp",
+              "classical_guitar",
+              "classical_guitar",
+              "harp",
+              "viola"
+            ],
+            "top1_sim": 0.6464
+          }
+        ]
+      }
+    }
+  }
+}

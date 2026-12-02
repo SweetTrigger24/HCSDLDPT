@@ -1,0 +1,97 @@
+{
+  "in_distribution": {
+    "violin": [
+      {"id": "zWCkLkWV2Jk", "title": "Bach Partita No. 3 BWV 1006 (Alana Youssefian)", "performer": "Alana Youssefian", "technique": "arco"},
+      {"id": "BR1_FhZdUIM", "title": "Bach Violin Partita No. 3 Preludio (Sebastian Bohren)", "performer": "Sebastian Bohren", "technique": "arco"},
+      {"id": "uju--tMDar8", "title": "Bach Violin Partita No. 3 Preludio (Hilary Hahn)", "performer": "Hilary Hahn", "technique": "arco"},
+      {"id": "ZqzHlcYjRRM", "title": "Paganini Caprice No. 1 Violin (Augustin Hadelich)", "performer": "Augustin Hadelich", "technique": "arco"},
+      {"id": "Lbzlby9vsPQ", "title": "Paganini Caprice Op. 1 No. 9 Solo Violin", "performer": "TheExarion", "technique": "arco"}
+    ],
+    "viola": [
+      {"id": "93WVro3iQqo", "title": "Telemann Fantasia No. 9 Solo Viola (Aadam Ibrahim)", "performer": "Aadam Ibrahim", "technique": "arco"},
+      {"id": "P4DFw3cmFbs", "title": "Max Reger Suite No. 3 Solo Viola (Victoria Witmer)", "performer": "Victoria Witmer", "technique": "arco"},
+      {"id": "bT-ti8xw3ho", "title": "Max Reger Suite Op. 131d No. 3 Solo Viola (Hideko Kobayashi)", "performer": "Hideko Kobayashi", "technique": "arco"},
+      {"id": "Ps_TEKGJ648", "title": "Max Reger Suite No. 3 Solo Viola (Jamie Miles)", "performer": "Jamie Miles", "technique": "arco"},
+      {"id": "ThRkdkVuVm4", "title": "Max Reger Viola Suite No. 3 (Semin Yim)", "performer": "Semin Yim", "technique": "arco"}
+    ],
+    "cello": [
+      {"id": "JksKMu6E2Mk", "title": "Bach Cello Suite No. 5 Allemande (Yo-Yo Ma)", "performer": "Yo-Yo Ma", "technique": "arco"},
+      {"id": "xR4IElye7eg", "title": "Bach Cello Suite No. 3 Bourree (Yo-Yo Ma)", "performer": "Yo-Yo Ma", "technique": "arco"},
+      {"id": "VlHdeF5EJIo", "title": "Piatti Caprice No. 4 Solo Cello (Andreas Brantelid)", "performer": "Andreas Brantelid", "technique": "arco"},
+      {"id": "dwuT2GsgaUk", "title": "Piatti Caprice No. 12 Solo Cello (Christoph Croise)", "performer": "Christoph Croise", "technique": "arco"},
+      {"id": "dnRb-Ulx3qc", "title": "Reger Suite for Solo Cello No. 2 Largo (Pieter Wispelwey)", "performer": "Pieter Wispelwey", "technique": "arco"}
+    ],
+    "double_bass": [
+      {"id": "HdAIF6C21i8", "title": "Bach Cello Suite No. 1 Prelude Double Bass (Lorraine Campet)", "performer": "Lorraine Campet", "technique": "arco"},
+      {"id": "iRJewxWJrf0", "title": "Bach Suite BWV 1007 Prelude Double Bass (Luis Cabrera)", "performer": "Luis Cabrera", "technique": "arco"},
+      {"id": "oYRydUT0gSc", "title": "David Ellis Sonata Op. 42 Double Bass (Ivan Kitanovic)", "performer": "Ivan Kitanovic", "technique": "arco"},
+      {"id": "aOkSJimkhUk", "title": "There Will Never Be Another You Double Bass Solo (Marco Piccirillo)", "performer": "Marco Piccirillo", "technique": "pizzicato"},
+      {"id": "7UPBQkDdDAI", "title": "Red Mitchell Upright Bass Solo Transcription", "performer": "Artistry Works", "technique": "pizzicato"}
+    ],
+    "classical_guitar": [
+      {"id": "w7Y9wN9RGiw", "title": "Villa-Lobos Etude No. 7 Classical Guitar (Goran Krivokapic)", "performer": "Goran Krivokapic", "technique": "plucked_nylon"},
+      {"id": "PZeTKfpFfOI", "title": "Tarrega Recuerdos de la Alhambra (Goran Krivokapic)", "performer": "Goran Krivokapic", "technique": "plucked_nylon"},
+      {"id": "fwjX-m4LkYk", "title": "Tarrega Recuerdos de la Alhambra (Ana Vidovic)", "performer": "Ana Vidovic", "technique": "plucked_nylon"},
+      {"id": "WP_3nrll_0o", "title": "Giuliani Sonate Brillante Op. 15 (Jerome Ducharme)", "performer": "Jerome Ducharme", "technique": "plucked_nylon"},
+      {"id": "I_u4fctbjag", "title": "Giuliani Guitar Sonata Op. 15 Allegro (Tatyana Ryzhkova)", "performer": "Tatyana Ryzhkova", "technique": "plucked_nylon"}
+    ],
+    "steel_string_acoustic_guitar": [
+      {"id": "YzgTMh21zhI", "title": "Careless Whisper Fingerstyle Steel Guitar (Alexandr Misko)", "performer": "Alexandr Misko", "technique": "fingerstyle_steel"},
+      {"id": "QMW61Jva00s", "title": "River Flows in You Fingerstyle Guitar (James Bartholomew)", "performer": "James Bartholomew", "technique": "fingerstyle_steel"},
+      {"id": "_AD0Uo9ueIU", "title": "Unspoken Original Acoustic Fingerstyle Guitar", "performer": "Lola Chill Guitar", "technique": "fingerstyle_steel"},
+      {"id": "4Ys0Cz24o2k", "title": "Auld Lang Syne DADGAD Acoustic Guitar (Scott Balsai)", "performer": "Scott Balsai", "technique": "fingerstyle_steel"},
+      {"id": "gwPqpPJX_to", "title": "Shenandoah Solo Flatpicking Guitar (Roberto Dalla Vecchia)", "performer": "Roberto Dalla Vecchia", "technique": "flatpicking_steel"}
+    ],
+    "harp": [
+      {"id": "l5imnKCBAxg", "title": "Debussy La Fille aux Cheveux de Lin Harp (Heloise de Jenlis)", "performer": "Heloise de Jenlis", "technique": "plucked_pedal_harp"},
+      {"id": "wvWgREX5BDo", "title": "Debussy Girl with the Flaxen Hair Solo Harp (Julia Rovinsky)", "performer": "Julia Rovinsky", "technique": "plucked_pedal_harp"},
+      {"id": "zUXhvW6HovA", "title": "Debussy Girl With The Flaxen Hair Harp (Rachel Lee Hall)", "performer": "Rachel Lee Hall", "technique": "plucked_pedal_harp"},
+      {"id": "jBvzm0-_Tak", "title": "Hasselmans Serenade Melancolique Solo Harp (Silke Aichhorn)", "performer": "Silke Aichhorn", "technique": "plucked_pedal_harp"},
+      {"id": "61Jp8bR-kjo", "title": "Only Time Celtic Harp Solo (Alisa Marie)", "performer": "Alisa Marie", "technique": "plucked_lever_harp"}
+    ],
+    "mandolin": [
+      {"id": "rvKJS1oNN_U", "title": "Bach Partita No. 3 Preludio Solo Mandolin (Kozo Onishi)", "performer": "Kozo Onishi", "technique": "plucked_mandolin"},
+      {"id": "RzyuatL9l1Q", "title": "Calace Preludio No. 5 Solo Mandolin (Kozo Onishi)", "performer": "Kozo Onishi", "technique": "plucked_mandolin"},
+      {"id": "JRPCW_kKZDE", "title": "Calace Preludio No. 10 Op. 112 Solo Mandolin", "performer": "Orii Mandolin Project", "technique": "plucked_mandolin"},
+      {"id": "7Gjyojni_Nk", "title": "Bill Cheatham Bluegrass Solo Mandolin (Subhankar Dhar)", "performer": "Subhankar Dhar", "technique": "plucked_mandolin"},
+      {"id": "-x08RZQSN3s", "title": "Louis Waltz Solo Mandolin (Bill Cameron)", "performer": "Bill Cameron", "technique": "plucked_mandolin"}
+    ]
+  },
+  "out_of_distribution": {
+    "ukulele": [
+      {"id": "XwSm11fyT6M", "title": "Love Me Tender Fingerstyle Ukulele Solo (MT Music)", "performer": "MT Music", "technique": "plucked_ukulele", "expected_similar_to": "classical_guitar / mandolin / harp"},
+      {"id": "5Zpe9ysl53o", "title": "Fiddle Uke Tune Original Fingerstyle Ukulele (Jan Haasler)", "performer": "Jan Haasler", "technique": "plucked_ukulele", "expected_similar_to": "classical_guitar / mandolin / harp"},
+      {"id": "XkQIiAQh3yU", "title": "Moon River Solo Ukulele Fingerstyle (Ukedu)", "performer": "Ukedu", "technique": "plucked_ukulele", "expected_similar_to": "classical_guitar / mandolin / harp"},
+      {"id": "_ZZ7pk7SWi8", "title": "Bach Arioso Solo Ukulele (Jeff Peterson)", "performer": "Jeff Peterson", "technique": "plucked_ukulele", "expected_similar_to": "classical_guitar / mandolin / harp"},
+      {"id": "ZsGtqH-YISQ", "title": "Bach Cello Suite No. 1 Prelude Ukulele (Daniel Estrem)", "performer": "Daniel Estrem", "technique": "plucked_ukulele", "expected_similar_to": "classical_guitar / mandolin / harp"}
+    ],
+    "banjo": [
+      {"id": "bHwq9SLNaGY", "title": "Ida Red Clawhammer Banjo Solo (Ben Kiser)", "performer": "Ben Kiser", "technique": "plucked_banjo", "expected_similar_to": "steel_string_acoustic_guitar / classical_guitar / mandolin"},
+      {"id": "lEikPlw-va8", "title": "Suite for the Americas Dorian Clawhammer Banjo (Michael Miles)", "performer": "Michael J. Miles", "technique": "plucked_banjo", "expected_similar_to": "steel_string_acoustic_guitar / classical_guitar / mandolin"},
+      {"id": "ZRW5DL6ERO0", "title": "Lady Margaret Traditional Solo Banjo", "performer": "SirCoughsalot", "technique": "plucked_banjo", "expected_similar_to": "steel_string_acoustic_guitar / classical_guitar / mandolin"},
+      {"id": "zZxo3Rzjjm4", "title": "Bach Cello Suite No. 1 on 5-String Banjo (Rich Stillman)", "performer": "Rich Stillman", "technique": "plucked_banjo", "expected_similar_to": "steel_string_acoustic_guitar / classical_guitar / mandolin"},
+      {"id": "TLaZa6fCI9c", "title": "Bach Cello Suite 1 Gigue 5-String Banjo", "performer": "ben hur", "technique": "plucked_banjo", "expected_similar_to": "steel_string_acoustic_guitar / classical_guitar / mandolin"}
+    ],
+    "erhu": [
+      {"id": "RsWUClwhdgk", "title": "Er Quan Ying Yue Solo Erhu (Song Fei)", "performer": "Song Fei", "technique": "arco", "expected_similar_to": "violin / viola"},
+      {"id": "q78m-Xj_ln4", "title": "The Moon Over a Fountain Solo Erhu", "performer": "China Culture", "technique": "arco", "expected_similar_to": "violin / viola"},
+      {"id": "86qCBAnlirE", "title": "River of Sorrow Unaccompanied Solo Erhu", "performer": "Fan Xiaoyuan", "technique": "arco", "expected_similar_to": "violin / viola"},
+      {"id": "FVyREE9AZzU", "title": "Xiao He Tang Shui Yunnan Folk Solo Erhu", "performer": "Han Yun Erhu", "technique": "arco", "expected_similar_to": "violin / viola"},
+      {"id": "Eqr7_70NVZM", "title": "The Lords Prayer Solo Erhu (William Kwan)", "performer": "William Kwan", "technique": "arco", "expected_similar_to": "violin / viola"}
+    ],
+    "guzheng": [
+      {"id": "gVrfeVaR7I8", "title": "Fishing Boats at Dusk Solo Guzheng", "performer": "Cui Han", "technique": "plucked_guzheng", "expected_similar_to": "harp / classical_guitar"},
+      {"id": "ERNI9xPz44w", "title": "Fighting Against Typhoon Solo Guzheng (Lin Ling)", "performer": "Lin Ling", "technique": "plucked_guzheng", "expected_similar_to": "harp / classical_guitar"},
+      {"id": "_B3kmutkdmg", "title": "High Mountain Flowing Water Solo Guzheng", "performer": "Fumae", "technique": "plucked_guzheng", "expected_similar_to": "harp / classical_guitar"},
+      {"id": "0K8HccdtDvM", "title": "Traditional Solo Guzheng (Junling Wang)", "performer": "Junling Wang", "technique": "plucked_guzheng", "expected_similar_to": "harp / classical_guitar"},
+      {"id": "brslc7tWncA", "title": "Fighting the Typhoon Solo Guzheng (Yiqi Luo)", "performer": "Yiqi Luo", "technique": "plucked_guzheng", "expected_similar_to": "harp / classical_guitar"}
+    ],
+    "lute": [
+      {"id": "VD73eDVdU3U", "title": "Weiss Sonata No. 13 Passacaille Solo Lute (Nigel North)", "performer": "Nigel North", "technique": "plucked_lute", "expected_similar_to": "classical_guitar / harp"},
+      {"id": "u5GPgv_UKtY", "title": "Bach Suite No. 1 Prelude Baroque Lute (Robin Thodey)", "performer": "Robin Thodey", "technique": "plucked_lute", "expected_similar_to": "classical_guitar / harp"},
+      {"id": "d4UgCsfB1MY", "title": "Bach BWV 1009 Bourrees Baroque Lute (James Holland)", "performer": "James Holland", "technique": "plucked_lute", "expected_similar_to": "classical_guitar / harp"},
+      {"id": "jcziWJmp160", "title": "Bach BWV 1008 Prelude Solo Lute (Bernhard Hofstotter)", "performer": "Bernhard Hofstotter", "technique": "plucked_lute", "expected_similar_to": "classical_guitar / harp"},
+      {"id": "2LSecmxiKv0", "title": "Bach Suite No. 4 Prelude Solo Lute (Regine Campagnac)", "performer": "Regine Campagnac", "technique": "plucked_lute", "expected_similar_to": "classical_guitar / harp"}
+    ]
+  }
+}

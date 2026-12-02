@@ -1,0 +1,150 @@
+
+=== violin (9) ===
+ 0 | zWCkLkWV2Jk | 310s | Voices of Music        | Bach: Partita No. 3 in E Major BWV 1006; Alana Youssefian, baroque violin 4K
+ 1 | BR1_FhZdUIM | 231s | sebastianbohrenVEVO    | Sebastian Bohren - Violin Partita No. 3 in E Major, BWV 1006: I. Preludio
+ 2 | uju--tMDar8 | 215s | Hilary Hahn            | Violin Partita No. 3 in E Major, BWV 1006: I. Preludio
+ 3 | V-s5nqZBCrw | 184s | sebastianbohrenVEVO    | Sebastian Bohren - Violin Partita No. 3 in E Major, BWV 1006: III. Gavotte en rond
+ 4 | ZqzHlcYjRRM | 126s | Warner Classics        | Paganini: Caprice No.1 for Violin (Augustin Hadelich)
+ 5 | grPjVXnkrWU |  82s | TheExarion             | Niccolò Paganini - Caprice for Solo Violin, Op. 1 No. 16 (Sheet Music)
+ 6 | Lbzlby9vsPQ | 205s | TheExarion             | Niccolò Paganini - Caprice for Solo Violin, Op. 1 No. 9 (Sheet Music)
+ 7 | 1dJmYVQModo | 323s | Quasars Ensemble, Ivan | Caprice for Solo Violin (2006)
+ 8 | Kt77b2tkhX0 | 172s | Matitiahu Braun - Topi | Prelude and Four Caprices for Solo Violin: V. Caprice No. 4 - Vivace
+
+=== viola (6) ===
+ 0 | 93WVro3iQqo | 393s | Aadam Ibrahim          | Telemann Fantasia for Solo Viola no. 9
+ 1 | P4DFw3cmFbs | 619s | Victoria Witmer        | Max Reger - Suite No. 3 in E minor for Solo Viola, Op.  131d
+ 2 | bT-ti8xw3ho | 689s | Viola Score            | Max REGER: SUITE per a Viola Sola  Op.131d  No.3 (Complete)  |  Hideko Kobayashi  
+ 3 | Ps_TEKGJ648 | 576s | MilesOfSmiles2002      | Max Reger: Suite No. 3 for Solo Viola, op. 131d - Jamie Miles
+ 4 | TAzzIeVR81Q | 297s | Yuko Ishizaki          | Reger : Three Suites for Viola Solo op. 131d  1st movement
+ 5 | ThRkdkVuVm4 | 596s | Semin Yim              | M. Reger Viola Suite no.3 in e minor, Op. 131d
+
+=== cello (9) ===
+ 0 | JksKMu6E2Mk | 345s | Yo-Yo Ma               | Yo-Yo Ma - Bach: Cello Suite No. 5 in C Minor, Allemande
+ 1 | xR4IElye7eg | 222s | Yo-Yo Ma               | Yo-Yo Ma - Bach: Cello Suite No. 3 in C Major, Bourrée I and II
+ 2 | VlHdeF5EJIo | 333s | Naxos Music            | Piatti: 12 Caprices, Op. 25: No. 4. Allegretto – Andreas Brantelid, cello
+ 3 | dwuT2GsgaUk | 247s | Christoph Croisé       | C. A. Piatti: Caprice No. 12 for Violoncello Solo performed by Christoph Croisé
+ 4 | jsCswfrDqyQ | 316s | Christoph Croisé       | C. A. Piatti: Caprice No. 4 for Violoncello Solo performed by Christoph Croisé
+ 5 | _Fc93jYgALw | 224s | Gonçalo Lélis          | A. Piatti: Caprice XII (from 12 caprices for Cello Solo op. 25)
+ 6 | ncSX-NRBLAU | 292s | Naxos Music            | Piatti: 12 Caprices, Op. 25: No. 12. Allegretto capriccioso – Andreas Brantelid, c
+ 7 | uftUQxgFLiU | 494s | Naohiro Kosugi         | Max Reger: Suite for Solo Cello No. 2 in d Minor, Op. 131c III. Largo – IV. Gigue
+ 8 | dnRb-Ulx3qc | 328s | Pieter Wispelwey - Top | Suite for Solo Cello No. 2 in D Minor, Op. 131c No. 2: III. Largo
+
+=== double_bass_arco (2) ===
+ 0 | zloR1XoJ_U8 | 296s | Christian Harvey       | Bottesini Elegy in C for Double Bass
+ 1 | UbtukRWOGV0 |  89s | Animato Strings        | Capriccio Double Bass demonstrated by Werner Brum
+
+=== double_bass_pizzicato (11) ===
+ 0 | UardGut75fQ | 151s |                        | Solo for Double Bass
+ 1 | 6mGmnxdUTpM | 288s |                        | A Thousand Years - Christina Perri - Brody Delestre - Double bass
+ 2 | _rYHQ0v4kdg | 127s |                        | Blake Hilley Plays David Anderson's "Four Short Pieces for Solo Double Bass: II. S
+ 3 | GDsaox8Mnq8 |  98s |                        | jazz bass solo
+ 4 | 7UPBQkDdDAI |  90s | Artistry Works         | Red Mitchell bass solo transcription: "There Will Never be Another You"
+ 5 | JkSvVC_IDMA | 182s | The Fat Strings        | Chet Baker - There Will Never Be Another You (Double Bass Transcription)
+ 6 | BahGgNIrwu8 | 175s | TOY Jazz               | There will never be another you ( Bass solo with tab)
+ 7 | c1tVs4MKCG8 | 140s | Coleman Bass Lesson Ho | There Will Never Be Another You (Bass Solo Improvise)
+ 8 | aOkSJimkhUk | 277s | Marco Piccirillo       | THERE WILL NEVER BE ANOTHER YOU - DOUBLE BASS SOLO - MARCO PICCIRILLO LIVE
+ 9 | W9x5uKUEWi4 | 206s | MrBass4art             | My homemade electric upright bass
+10 | s-aidlvP88w | 155s | Prof. Arnon R. Palty   | Ode to Double Bass- 1st movement
+
+=== classical_guitar (9) ===
+ 0 | w7Y9wN9RGiw | 196s | SiccasGuitars          | Goran Krivokapic plays Etude No. 7 by H. Villa-Lobos on a 2013 Carsten Kobs Classi
+ 1 | PZeTKfpFfOI | 253s | Goran Guitar           | Recuerdos de la Alhambra by Francisco Tárrega • Goran Krivokapić - classical guita
+ 2 | fwjX-m4LkYk | 311s | SiccasGuitars          | Ana Vidovic plays Recuerdos de la Alhambra by Francisco Tárrega on a Jim Redgate c
+ 3 | AIzKsNIRrV4 | 229s | bransonguitar          | Classical/guitar, Jim Greeninger, Recuerdos de la Alhambra
+ 4 | MzRiAoEeiB0 | 307s | SiccasGuitars          | Ana Vidovic plays Recuerdos de la Alhambra by Francisco Tárrega on a Jim Redgate c
+ 5 | T6deMjd7KT8 | 262s | Phil Weaver guitar     | Recuerdos de la Alhambra by Tárrega  #classicalmusic #fingerstyle  #guitar #sunris
+ 6 | WP_3nrll_0o | 552s | René Wilhelmy, luthier | Mauro Giuliani - Sonate brillante op.15 - 1st mov - Jérôme Ducharme, guitar  (Part
+ 7 | I_u4fctbjag | 325s | Tatyana Ryzhkova - Top | Guitar Sonata, Op. 15: I. Allegro Spiritoso
+ 8 | JTJaGolvvqY | 290s | Tatyana Ryzhkova - Top | Guitar Sonata, Op. 15: III. Allegro Vivace
+
+=== steel_string_acoustic_guitar (13) ===
+ 0 | YzgTMh21zhI | 277s | Alexandr Misko         | Careless Whisper on One Guitar (Alex Misko)
+ 1 | QMW61Jva00s | 247s | James Bartholomew      | Yiruma - River Flows in You - Fingerstyle Guitar Cover
+ 2 | j6Ot91y_E6g | 248s | ANH TRÍ LÊ             | Despacito - Guitar Solo Fingerstyle - Anh Tri Le
+ 3 | _AD0Uo9ueIU | 226s | Lola Chill Guitar Musi | Unspoken | Acoustic Fingerstyle Guitar (Original)
+ 4 | w-tYngyVXLM | 362s | Edward Ong             | INSANE cover of Sparkle - (Your Name OST) スパークル - Fingerstyle Guitar Cover by Edwa
+ 5 | 9PvtxKOoHc4 | 139s | Corey Mathers Guitar   | Rocky Road To Dublin - Irish Fingerstyle Guitar
+ 6 | 4Ys0Cz24o2k | 246s | Scott Balsai           | Auld Lang Syne--Original DADGAD acoustic guitar arrangement by Scott Balsai
+ 7 | UpNOh8YX3js | 129s | Jack Isidore           | O'Carolan - Sí Bheag, Sí Mhór - DADGAD Fingerstyle Guitar Arrangement / Jack Isido
+ 8 | lRoI9fSm6RI |  73s | Tala Veda              | Tony Murnahan - Fingerstyle, Acoustic Ovation Guitar D-A-D-G-A-D
+ 9 | 3o3j_xKxzGk | 138s | Tom Mills (celticpicke | Cape Breton Fiddle Tune on Guitar in DADGAD
+10 | gwPqpPJX_to | 107s | Roberto Dalla Vecchia  | Shenandoah — Solo Flatpicking Guitar
+11 | wMFoDxXNHeg | 141s | MikeCramerMusic        | Liberty - Flatpicking Guitar - Mike Cramer
+
+=== harp (11) ===
+ 0 | l5imnKCBAxg | 132s |                        | Debussy - La Fille aux cheveux de lin (Harpe) - Héloïse de Jenlis
+ 1 | hWTe3C_RoDo | 564s |                        | Debussy - Deux Arabesques (Harpe) - Héloïse de Jenlis
+ 2 | zUXhvW6HovA | 220s |                        | The Girl With The Flaxen Hair by Debussy - Rachel Lee Hall, Harp
+ 3 | _QBxHWNcQNI | 120s |                        | Debussy’s First Arabesque played on the Celtic harp by Miriam Bennett, age 13
+ 4 | wvWgREX5BDo | 175s |                        | Debussy: the  Girl with the Flaxen Hair (La Fille aux Cheveux de Lin) #JuliaRovins
+ 5 | aaRmjlABK9w | 181s |                        | Debussy Girl with Flaxen Hair Harp Solo
+ 6 | nmyKor6XZ9k | 124s |                        | Hristina Sergieva - The girl with the flaxen hair (Claude Debussy). Harp
+ 7 | jsywyVK2VxU | 106s | 2ndviolinist           | Rosa Spier, harpist - Alphonse Hasselmans: Etude op 35 mélodique
+ 8 | jBvzm0-_Tak | 150s | Silke Aichhorn         | Sérénade mélancolique - Alphonse Hasselmans- harp solo
+ 9 | szr_vcQ1VVI | 255s | Anaharfa Marija        | Harp (harfa) etude A.Hasselmans
+10 | 61Jp8bR-kjo | 143s | Alisa Marie            | Only Time (Enya) - Celtic Harp
+
+=== mandolin (10) ===
+ 0 | Vm7QQHSYCZw |  96s | Phil Woodhull          | Johnny Bach Resolution 2020 1.3 (The Bach Cello Suites, on mandolin)
+ 1 | 778aMJJTlh4 |  81s | Phil Woodhull          | Johnny Bach Resolution 2020 2.6 (The Bach Cello Suites, on mandolin)
+ 2 | rvKJS1oNN_U | 236s | Kozo Onishi            | Preludio from Partita 3 (J.S.Bach) マンドリン mandolin
+ 3 | RzyuatL9l1Q | 472s | Kozo Onishi            | Preludio 5 (R.Calace) Live マンドリン mandolin
+ 4 | JRPCW_kKZDE | 381s | Orii Mandolin Project  | 前奏曲 第10番 (R.カラーチェ)　PRELUDIO No.10 Op.112 (RAFFAELE CALACE) for Mandolin solo
+ 5 | Aaa5n6k5zzM | 154s | Kozo Onishi            | 前奏曲第11番 R.Calace マンドリン mandolin
+ 6 | LVpTjZmbDvk | 432s | Ekaterina Mochalova -  | Preludio No. 3 for Solo Mandolin, Op. 63
+ 7 | PizC20MGwww | 495s | Kozo Onishi            | R.Calace  Prelude 5 カラーチェ 前奏曲第5番 マンドリンソロ mandolin solo
+ 8 | 7Gjyojni_Nk | 106s | Subhankar Dhar         | Bill Cheatham || Subhankar Dhar || Bluegrass || Mandolin Solo
+ 9 | -x08RZQSN3s |  69s | Bill Cameron           | Louis Waltz - Bill Cameron mandolin solo
+
+=== ukulele (12) ===
+ 0 | hjY-qiJTfHs | 586s | Marco Cirillo Ukulele  | Simple Yet Beautiful Classical Ukulele Piece for Beginners
+ 1 | 9NfirHqNFng | 125s | Mr. A Panda            | 🎶 Relaxing Ukulele Solo | Peaceful Fingerstyle Melody | Mr. A Panda
+ 2 | XwSm11fyT6M | 186s | MT Music               | Love Me Tender Instrumental Fingerstyle Ukulele Solo
+ 3 | 5Zpe9ysl53o | 130s | Jan Haasler            | Fingerstyle Solo Ukulele Original Instrumental ("Fiddle Uke Tune") on Flight WUS4
+ 4 | XkQIiAQh3yU |  70s | Ukedu                  | Moon River (Henry Mancini) solo ukulele fingerstyle
+ 5 | _ZZ7pk7SWi8 | 224s | Ukulele Corner         | J. S. Bach Arioso performed on ukulele by Jeff Peterson
+ 6 | mWV8SVba32c |  64s | MK Fingerstyle Academy | Gigue - Bach//Cello Suite no.1 BWV 1007 | Ukulele Fingerstyle TAB
+ 7 | dqvRSmIVmvA |  60s | ukulada                | Presto - J.S. Bach - Cover (Ukulele Fingerstyle)
+ 8 | 6lMfRp8GoVk | 217s | MK Fingerstyle Academy | Allemande - Bach//Cello Suite no.1 BWV 1007 | Ukulele Fingerstyle TAB
+ 9 | ZsGtqH-YISQ | 151s | danbluedeer            | Prelude from cello suite no. 1 by J S Bach: Daniel Estrem, ukulele
+10 | r1puLVazlfM | 257s | Sho Humphries          | Sekai ni Hitotsu Dake no Hana - SMAP / Makihara (cover) - Original solo ukulele ar
+11 | PB3RbO7updc | 618s | Hamza Tazi             | Jake Shimabukuro - "Bohemian Rhapsody" - TED (2010) - ukelele cover
+
+=== banjo (16) ===
+ 0 | bHwq9SLNaGY | 218s | Ben Kiser              | "Ida Red" (From Addie Graham) - Clawhammer Banjo
+ 1 | lEikPlw-va8 | 166s | Michael J. Miles       | Suite for the Americas, Dorian - clawhammer banjo - Michael J. Miles
+ 2 | ZRW5DL6ERO0 | 154s | SirCoughsalot          | Lady Margaret (Child Ballad 74) (traditional banjo; two finger index lead)
+ 3 | CeK1kAUNS30 | 101s | Chuck Levy             | Chuck Levy Plays That's My Rabbit, My Dog Caught It, on Clawhammer Banjo 4.20.13
+ 4 | 3e8F9U4z2yw |  61s | Toni Giménez           | Rock of Ages (Toni Giménez; Instrumental Frailing Banjo)
+ 5 | aQvEHRseQVM | 207s | R. C. Ox! Productions  | Banjovi "The Cuckoo Is A Pretty Bird"  (Traditional) on WDBX.org 91.1 FM
+ 6 | Gje-b92ioJM | 155s | Michael J. Miles       | Suite for the Americas, Courante - clawhammer banjo - Michael J. Miles
+ 7 | m3yPuVfun2w | 458s | Tim Lake - Topic       | Rhapsody For Five-String Banjo In C Major
+ 8 | zZxo3Rzjjm4 | 131s | Rich Stillman          | Banjo Tune a Day Project, day 21: Cello Suite No. 1 in G Major, J.S. Bach
+ 9 | GWZ5Y1Q_37Y |  89s | Murrangurk2            | Bach's Invention #13 on 5 String banjo
+10 | JdHAJ2aX1DA | 177s | propinquity5           | Bach Cello Suite 1, Prelude.  5-string Banjo.
+11 | TLaZa6fCI9c | 129s | ben hur                | Bach Cello Suite 1 Gigue for 5 string banjo three finger style
+
+=== erhu (7) ===
+ 0 | RsWUClwhdgk | 475s | Chinese Performing Art | 二胡独奏《二泉映月》华彦钧 作曲/ 宋飞 独奏 “Er Quan Ying Yue” by Hua Yanjun  Song Fei erhu solo
+ 1 | q78m-Xj_ln4 | 325s | China Culture          | Erhu solo: The Moon Over a Fountain
+ 2 | 86qCBAnlirE | 515s | 二胡奏者 / ファン・シャオユエン / 樊暁 | 江河水/River of Sorrow/二胡独奏/無伴奏版
+ 3 | FVyREE9AZzU | 276s | 汉韵二胡                   | 《小河淌水》F調 二胡獨奏 有聲動態曲譜 簡譜 雲南民謠
+ 4 | x17uT_H7miY | 547s | William Kwan           | Mahler No  5 4th Mvt Erhu Solo con sord
+ 5 | 14BIdl8MNGg | 207s | Yu TIAN 田宇             | 歴史的天空/ドラマ「三国演義」（三国志）エンディング曲/無伴奏胡琴五重奏/二胡・中胡：田宇
+ 6 | Eqr7_70NVZM | 205s | William Kwan           | The Lord's Prayer (erhu solo (con sord))
+
+=== guzheng (8) ===
+ 0 | gVrfeVaR7I8 | 283s | 崔晗                     | Fishing Boats at Dusk | Full Version | Traditional Chinese Guzheng Music 🌅
+ 1 | PL1dXMjfb8U | 318s | Crystal Zheng Studio西子 | 古筝合奏《大鱼》-Guzheng 【Big Fish and Begonia】-by Crystal Zheng Studio
+ 2 | ERNI9xPz44w | 286s | hh2129                 | Guzheng solo : 林玲 - Fighting Against Typhoon 戰颱風
+ 3 | _B3kmutkdmg |  79s | Fumae                  | Guzheng Solo - （高山 Gaoshan）流水 Liushui - only water part
+ 4 | 0K8HccdtDvM | 264s | GuzhengWang            | Junling Wang performs during Master Cao Guzheng Centennial Celebration in 1998 (Pa
+ 5 | brslc7tWncA | 300s | Betty Luo              | Yiqi Luo Guzheng    Fighting the Typhoon
+ 6 | e7ps2wKIGbI | 333s | Đàn Tranh Phương Thuý  | CHUYỆN HOA SIM- Đàn Tranh: NS Phương Thuý ( CLB Đàn Tranh Phương Thúy- Vũng Tàu)
+ 7 | A8HcyWju55k | 258s | Guzheng- Đàn Tranh cô  | Việt Nam Ơi - Tốp đàn tranh
+
+=== lute (4) ===
+ 0 | Mh4joTLQ9Ug | 139s | KPM Music              | Alan Parker - "Solo Lute (reprise)" (KPM 1000 LP Series 1981)
+ 1 | 1F66Mk6am8Y | 158s | John Schneiderman - To | Lute Sonata No. 2 in F Major: I. Allemande
+ 2 | h4EhH7Uz9X8 | 115s | John Wilhelm           | Lute Suite in E Minor (Bourée)
+ 3 | 2LSecmxiKv0 | 257s | Régine Campagnac       | Prelude Suite Nr4 for Lute - J.S. BACH, played by Régine Campagnac
