@@ -1,0 +1,13 @@
+[server]
+address = "127.0.0.1"
+port = 8501
+maxUploadSize = 32
+headless = true
+
+[theme]
+base = "light"
+primaryColor = "#ad6832"
+backgroundColor = "#fbfaf7"
+secondaryBackgroundColor = "#f1ede4"
+textColor = "#222c28"
+font = "sans-serif"

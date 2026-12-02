@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "same_clip_ids": true,
+  "same_metadata": true,
+  "raw_max_abs_error": {
+    "timbre": 0.0,
+    "pitch": 0.0,
+    "spectral": 0.0,
+    "energy": 0.0
+  },
+  "normalized_max_abs_error": {
+    "timbre": 0.0,
+    "pitch": 0.0,
+    "spectral": 0.0,
+    "energy": 0.0
+  },
+  "sqlite_verification": {
+    "passed": true,
+    "backend": "sqlite",
+    "counts": {
+      "audio_clips": 1280,
+      "features": 5120,
+      "features_norm": 5120,
+      "acoustic_summary": 1280,
+      "norm_stats": 55,
+      "feature_meta": 55,
+      "query_log": 1,
+      "index_state": 1
+    },
+    "index_version": "fe3b70f3614542b686855c348d553457",
+    "errors": [],
+    "warnings": [
+      "Đoạn chồng lấn 3.41s: cello_005 và cello_006",
+      "Đoạn chồng lấn 5.32s: cello_008 và cello_009"
+    ],
+    "checked_files": true
+  }
+}

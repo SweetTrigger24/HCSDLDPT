@@ -1,0 +1,13 @@
+{
+  "checked_at_utc": "2026-11-28T08:26:37.235127+00:00",
+  "audio_files": 1280,
+  "original_exact_indexed_files": 1279,
+  "replacement_files": 1,
+  "excluded_original_verified": true,
+  "external_files": 3,
+  "mismatches": [],
+  "passed": true,
+  "path_layout": "instrument_folders_sequential_001_160",
+  "paths_revalidated_at_utc": "2026-11-30T01:06:25.391477+00:00",
+  "all_indexed_wav_hashes_unchanged": true
+}

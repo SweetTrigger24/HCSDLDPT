@@ -1,0 +1,30 @@
+{
+  "original_metadata": {
+    "clip_id": "harp_073",
+    "filename": "harp/harp_073.wav",
+    "instrument": "harp",
+    "group": "plucked",
+    "playing_technique": "plucked_pedal_harp",
+    "style": "baroque",
+    "duration_sec": "9.0",
+    "sample_rate": "22050",
+    "channels": "1",
+    "bit_depth": "16",
+    "source_platform": "youtube",
+    "source_id": "fV3SiOEiHRQ",
+    "source_title": "Scarlatti Harp Sonata K.27 (Anne-Sophie Bertrand)",
+    "performer": "Anne-Sophie Bertrand",
+    "start_sec": "75.17",
+    "end_sec": "84.17",
+    "rms_mean": "0.07672",
+    "peak_amp": "0.47169",
+    "spectral_centroid_mean": "549.11",
+    "spectral_bandwidth_mean": "891.58",
+    "spectral_rolloff_mean": "634.31",
+    "zcr_mean": "0.03061",
+    "flatness_med": "3e-05"
+  },
+  "reason": "Near-duplicate of harp_072; aligned waveform cosine 0.966 over 8.39 seconds",
+  "indexed": false,
+  "replacement_clip_id": "harp_153"
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "protocol": "loo_queries.csv",
+    "queries": 640,
+    "p5": 0.7931250000000001,
+    "recall5": 0.050197784810126586,
+    "relevant_min": 79,
+    "relevant_max": 79,
+    "mean_hits5": 3.965625
+  },
+  {
+    "protocol": "exclude_same_recording_queries.csv",
+    "queries": 640,
+    "p5": 0.6475000000000001,
+    "recall5": 0.04275250156459039,
+    "relevant_min": 72,
+    "relevant_max": 78,
+    "mean_hits5": 3.2375
+  },
+  {
+    "protocol": "strict_source_fold_queries.csv",
+    "queries": 640,
+    "p5": 0.6471875,
+    "recall5": 0.05059231825097321,
+    "relevant_min": 63,
+    "relevant_max": 67,
+    "mean_hits5": 3.2359375
+  }
+]

@@ -1,0 +1,204 @@
+{
+  "created_at_utc": "2026-11-28T08:20:59.127644+00:00",
+  "files": 1280,
+  "v1_files": 640,
+  "v2_files": 640,
+  "per_instrument": {
+    "violin": 160,
+    "viola": 160,
+    "cello": 160,
+    "double_bass": 160,
+    "classical_guitar": 160,
+    "steel_string_acoustic_guitar": 160,
+    "harp": 160,
+    "mandolin": 160
+  },
+  "unique_recordings": 408,
+  "original_v2_metadata_sha256": "29f06388731abfe981365d5829a42eb67f2ccb0a743e38b806d233b8400fadcc",
+  "source_recording": {
+    "source_id": "fV3SiOEiHRQ",
+    "url": "https://www.youtube.com/watch?v=fV3SiOEiHRQ",
+    "download_sha256": "2fb4c6be1db251919867cc1a20e1b1001c7507c3b64b49814cb71ab2cbcd3b79"
+  },
+  "replacement": {
+    "clip_id": "harp_153",
+    "filename": "harp/harp_153.wav",
+    "original_archived_at": "data/excluded/v2_harp_073_original.wav",
+    "original_source_interval_sec": [
+      75.17,
+      84.17
+    ],
+    "new_source_interval_sec": [
+      42.0,
+      51.0
+    ],
+    "processing": "Mono 22050 Hz PCM16; remove DC; peak limit .89/boost low peaks to .45; 15ms cosine fades.",
+    "new_sha256_file": "081f2bedb0d2595ed441afdc71998fe499f4f65b3fccf2756040d167530f8247",
+    "candidate_checks": [
+      {
+        "start_sec": 42.0,
+        "end_sec": 51.0,
+        "max_feature_cosine": 0.7096728512792073,
+        "max_checked_waveform_cosine": 0.24034723174312894,
+        "rms_signal": 0.06793166157998351,
+        "silence_frame_ratio": 0.0,
+        "accepted": true,
+        "waveform_checks": [
+          {
+            "filename": "data\\audio\\harp\\harp_005.wav",
+            "waveform_abs_cosine": 0.04463169624779317,
+            "lag_sec": 2.5651247165532878,
+            "overlap_sec": 6.434875283446712
+          },
+          {
+            "filename": "data\\audio\\harp\\harp_007.wav",
+            "waveform_abs_cosine": 0.047417599118569714,
+            "lag_sec": 1.5061678004535148,
+            "overlap_sec": 7.493832199546485
+          },
+          {
+            "filename": "data\\audio\\harp\\harp_010.wav",
+            "waveform_abs_cosine": 0.028651056095178314,
+            "lag_sec": 1.8370521541950113,
+            "overlap_sec": 7.162947845804989
+          },
+          {
+            "filename": "data\\audio\\harp\\harp_012.wav",
+            "waveform_abs_cosine": 0.08297184442935844,
+            "lag_sec": 1.6231292517006803,
+            "overlap_sec": 7.37687074829932
+          },
+          {
+            "filename": "data\\audio\\harp\\harp_015.wav",
+            "waveform_abs_cosine": 0.07399667271466007,
+            "lag_sec": 1.352471655328798,
+            "overlap_sec": 7.647528344671202
+          },
+          {
+            "filename": "data\\audio\\harp\\harp_022.wav",
+            "waveform_abs_cosine": 0.09625533436487026,
+            "lag_sec": 1.8370521541950113,
+            "overlap_sec": 7.162947845804989
+          },
+          {
+            "filename": "data\\audio\\harp\\harp_036.wav",
+            "waveform_abs_cosine": 0.04576128176264793,
+            "lag_sec": -0.4439455782312925,
+            "overlap_sec": 7.056054421768708
+          },
+          {
+            "filename": "data\\audio\\harp\\harp_047.wav",
+            "waveform_abs_cosine": 0.06911729792472741,
+            "lag_sec": 0.17895691609977324,
+            "overlap_sec": 8.5
+          },
+          {
+            "filename": "data\\audio\\harp\\harp_064.wav",
+            "waveform_abs_cosine": 0.07192191621040431,
+            "lag_sec": -0.3457596371882086,
+            "overlap_sec": 8.154240362811791
+          },
+          {
+            "filename": "data\\audio\\mandolin\\mandolin_044.wav",
+            "waveform_abs_cosine": 0.04927872982726508,
+            "lag_sec": -0.14811791383219955,
+            "overlap_sec": 8.8518820861678
+          },
+          {
+            "filename": "data\\audio\\mandolin\\mandolin_063.wav",
+            "waveform_abs_cosine": 0.057270713088136804,
+            "lag_sec": -0.6743764172335601,
+            "overlap_sec": 7.32562358276644
+          },
+          {
+            "filename": "tmp\\merge_v2\\import_audio\\harp\\harp_007.wav",
+            "waveform_abs_cosine": 0.055437900784870486,
+            "lag_sec": -1.1177777777777778,
+            "overlap_sec": 6.3822222222222225
+          },
+          {
+            "filename": "tmp\\merge_v2\\import_audio\\harp\\harp_014.wav",
+            "waveform_abs_cosine": 0.06555029740119098,
+            "lag_sec": -1.5045804988662133,
+            "overlap_sec": 6.495419501133787
+          },
+          {
+            "filename": "tmp\\merge_v2\\import_audio\\harp\\harp_016.wav",
+            "waveform_abs_cosine": 0.10346610022030468,
+            "lag_sec": 1.8693424036281179,
+            "overlap_sec": 7.130657596371882
+          },
+          {
+            "filename": "tmp\\merge_v2\\import_audio\\harp\\harp_022.wav",
+            "waveform_abs_cosine": 0.08892073070483508,
+            "lag_sec": -1.752063492063492,
+            "overlap_sec": 5.747936507936508
+          },
+          {
+            "filename": "tmp\\merge_v2\\import_audio\\harp\\harp_023.wav",
+            "waveform_abs_cosine": 0.08523584390631948,
+            "lag_sec": 1.9180498866213151,
+            "overlap_sec": 7.081950113378685
+          },
+          {
+            "filename": "tmp\\merge_v2\\import_audio\\harp\\harp_025.wav",
+            "waveform_abs_cosine": 0.1535613254679448,
+            "lag_sec": 2.914240362811791,
+            "overlap_sec": 6.085759637188208
+          },
+          {
+            "filename": "tmp\\merge_v2\\import_audio\\harp\\harp_030.wav",
+            "waveform_abs_cosine": 0.08094751491740423,
+            "lag_sec": -0.015011337868480726,
+            "overlap_sec": 8.984988662131519
+          },
+          {
+            "filename": "tmp\\merge_v2\\import_audio\\harp\\harp_055.wav",
+            "waveform_abs_cosine": 0.09193373744667759,
+            "lag_sec": -2.092199546485261,
+            "overlap_sec": 7.4078004535147395
+          },
+          {
+            "filename": "tmp\\merge_v2\\import_audio\\harp\\harp_072.wav",
+            "waveform_abs_cosine": 0.24034723174312894,
+            "lag_sec": -1.919954648526077,
+            "overlap_sec": 6.580045351473923
+          },
+          {
+            "filename": "tmp\\merge_v2\\import_audio\\harp\\harp_074.wav",
+            "waveform_abs_cosine": 0.14729255005015005,
+            "lag_sec": 1.8103401360544218,
+            "overlap_sec": 7.189659863945578
+          },
+          {
+            "filename": "tmp\\merge_v2\\import_audio\\mandolin\\mandolin_030.wav",
+            "waveform_abs_cosine": 0.05642609100539695,
+            "lag_sec": -0.8925170068027211,
+            "overlap_sec": 7.107482993197279
+          }
+        ]
+      }
+    ],
+    "original_import_filename": "v2/harp/harp_073.wav",
+    "previous_clip_id": "v2_harp_073",
+    "similar_to_clip_id": "harp_152"
+  },
+  "copy_validation": {
+    "v1_files_unchanged": 640,
+    "v2_exact_copies": 639,
+    "v2_replacements": 1
+  },
+  "warnings": [
+    "Đoạn chồng lấn 3.41s: cello_005 và cello_006",
+    "Đoạn chồng lấn 5.32s: cello_008 và cello_009"
+  ],
+  "metadata_columns_added": [
+    "dataset_origin",
+    "original_clip_id",
+    "replacement_reason"
+  ],
+  "index_action_required": "Rebuild MySQL and SQLite; previous normalized vectors must not be reused.",
+  "active_path_layout": "instrument_folders_sequential_001_160",
+  "path_migration": "outputs/path_layout/migration.json",
+  "identity_migration": "outputs/sequential_names/migration.json"
+}

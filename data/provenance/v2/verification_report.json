@@ -1,0 +1,313 @@
+{
+  "dataset_version": "v2_high_diversity_disjoint_from_v1",
+  "total_clips": 640,
+  "total_unique_sources": 251,
+  "overlap_with_v1_sources": 0,
+  "technical_compliance": {
+    "format": "WAV PCM_16",
+    "sample_rate_hz": 22050,
+    "channels": 1,
+    "duration_range_sec": [
+      7.5,
+      9.5
+    ],
+    "all_passed_100pct": true,
+    "rejected_candidates_tech": 0,
+    "pruned_by_class": {
+      "violin": {
+        "available": 100,
+        "selected": 80,
+        "pruned_outliers": 20
+      },
+      "viola": {
+        "available": 88,
+        "selected": 80,
+        "pruned_outliers": 8
+      },
+      "cello": {
+        "available": 85,
+        "selected": 80,
+        "pruned_outliers": 5
+      },
+      "double_bass": {
+        "available": 103,
+        "selected": 80,
+        "pruned_outliers": 23
+      },
+      "classical_guitar": {
+        "available": 91,
+        "selected": 80,
+        "pruned_outliers": 11
+      },
+      "steel_string_acoustic_guitar": {
+        "available": 96,
+        "selected": 80,
+        "pruned_outliers": 16
+      },
+      "harp": {
+        "available": 92,
+        "selected": 80,
+        "pruned_outliers": 12
+      },
+      "mandolin": {
+        "available": 100,
+        "selected": 80,
+        "pruned_outliers": 20
+      }
+    }
+  },
+  "duplicate_check": {
+    "max_pairwise_cosine_sim": 0.99687,
+    "near_duplicate_pairs_gt_0_995": 1
+  },
+  "acoustic_verification_metrics": {
+    "loo_top5_retrieval_precision_at_5": 0.7063,
+    "loo_top1_retrieval_accuracy": 0.8781,
+    "stratified_5fold_knn_cosine_acc": 0.7984,
+    "stratified_5fold_rf_acc": 0.8297,
+    "unseen_recording_group_5fold_knn_acc": 0.7281,
+    "unseen_recording_group_5fold_rf_acc": 0.7703
+  },
+  "per_class_summary": {
+    "violin": {
+      "count": 80,
+      "unique_sources": 31,
+      "unique_performers": 29,
+      "techniques": {
+        "arco": 80
+      },
+      "styles": {
+        "virtuoso": 10,
+        "romantic": 15,
+        "scandinavian_folk": 9,
+        "modern": 19,
+        "scottish_contemporary": 3,
+        "baroque": 12,
+        "lyrical_folk": 3,
+        "appalachian_fiddle": 7,
+        "klezmer": 2
+      },
+      "duration_min": 7.5,
+      "duration_mean": 8.5,
+      "duration_max": 9.5,
+      "spectral_centroid_mean_hz": 2005.9,
+      "spectral_bandwidth_mean_hz": 1882.5,
+      "spectral_rolloff_mean_hz": 3734.5,
+      "zcr_mean": 0.1095,
+      "rms_mean": 0.0697,
+      "top5_precision": 0.7875,
+      "top1_accuracy": 0.9375
+    },
+    "viola": {
+      "count": 80,
+      "unique_sources": 32,
+      "unique_performers": 29,
+      "techniques": {
+        "arco": 80
+      },
+      "styles": {
+        "modern": 28,
+        "neoclassical": 10,
+        "romantic": 16,
+        "contemporary": 26
+      },
+      "duration_min": 7.5,
+      "duration_mean": 8.5,
+      "duration_max": 9.5,
+      "spectral_centroid_mean_hz": 1494.2,
+      "spectral_bandwidth_mean_hz": 1507.2,
+      "spectral_rolloff_mean_hz": 2674.8,
+      "zcr_mean": 0.0762,
+      "rms_mean": 0.0686,
+      "top5_precision": 0.6575,
+      "top1_accuracy": 0.7875
+    },
+    "cello": {
+      "count": 80,
+      "unique_sources": 30,
+      "unique_performers": 28,
+      "techniques": {
+        "arco": 80
+      },
+      "styles": {
+        "modern": 38,
+        "romantic": 12,
+        "baroque": 12,
+        "contemporary": 15,
+        "scottish_folk": 3
+      },
+      "duration_min": 7.5,
+      "duration_mean": 8.44,
+      "duration_max": 9.5,
+      "spectral_centroid_mean_hz": 1209.6,
+      "spectral_bandwidth_mean_hz": 1471.5,
+      "spectral_rolloff_mean_hz": 2223.6,
+      "zcr_mean": 0.054,
+      "rms_mean": 0.0731,
+      "top5_precision": 0.655,
+      "top1_accuracy": 0.7625
+    },
+    "double_bass": {
+      "count": 80,
+      "unique_sources": 35,
+      "unique_performers": 31,
+      "techniques": {
+        "arco": 45,
+        "pizzicato": 35
+      },
+      "styles": {
+        "classical": 16,
+        "modern": 18,
+        "baroque_style": 3,
+        "baroque": 4,
+        "contemporary": 4,
+        "jazz_ballad": 9,
+        "jazz_swing": 5,
+        "contemporary_pizz": 2,
+        "jazz": 8,
+        "modern_jazz": 5,
+        "jazz_blues": 2,
+        "bebop_jazz": 4
+      },
+      "duration_min": 7.5,
+      "duration_mean": 8.53,
+      "duration_max": 9.5,
+      "spectral_centroid_mean_hz": 892.9,
+      "spectral_bandwidth_mean_hz": 1391.9,
+      "spectral_rolloff_mean_hz": 1523.0,
+      "zcr_mean": 0.0334,
+      "rms_mean": 0.0902,
+      "top5_precision": 0.875,
+      "top1_accuracy": 0.9375
+    },
+    "classical_guitar": {
+      "count": 80,
+      "unique_sources": 30,
+      "unique_performers": 26,
+      "techniques": {
+        "plucked_nylon": 80
+      },
+      "styles": {
+        "classical": 16,
+        "baroque": 14,
+        "renaissance": 14,
+        "spanish": 4,
+        "modern_cuban": 12,
+        "latin_modern": 7,
+        "tango_classical": 5,
+        "spanish_baroque": 3,
+        "venezuelan_waltz": 5
+      },
+      "duration_min": 7.5,
+      "duration_mean": 8.47,
+      "duration_max": 9.5,
+      "spectral_centroid_mean_hz": 776.8,
+      "spectral_bandwidth_mean_hz": 1081.8,
+      "spectral_rolloff_mean_hz": 1279.7,
+      "zcr_mean": 0.0403,
+      "rms_mean": 0.0855,
+      "top5_precision": 0.6475,
+      "top1_accuracy": 0.9
+    },
+    "steel_string_acoustic_guitar": {
+      "count": 80,
+      "unique_sources": 31,
+      "unique_performers": 18,
+      "techniques": {
+        "fingerstyle_steel": 75,
+        "flatpicking_steel": 5
+      },
+      "styles": {
+        "modern_fingerstyle": 23,
+        "jazz_chord_melody": 6,
+        "jazz_fingerstyle": 3,
+        "open_tuning": 9,
+        "percussive_fingerstyle": 5,
+        "pop_fingerstyle": 11,
+        "piedmont_ragtime": 10,
+        "groovy_fingerstyle": 3,
+        "rock_fingerstyle": 3,
+        "country_travis": 2,
+        "bluegrass": 5
+      },
+      "duration_min": 7.5,
+      "duration_mean": 8.49,
+      "duration_max": 9.5,
+      "spectral_centroid_mean_hz": 1247.3,
+      "spectral_bandwidth_mean_hz": 1752.9,
+      "spectral_rolloff_mean_hz": 2540.8,
+      "zcr_mean": 0.0476,
+      "rms_mean": 0.1148,
+      "top5_precision": 0.71,
+      "top1_accuracy": 0.9625
+    },
+    "harp": {
+      "count": 80,
+      "unique_sources": 29,
+      "unique_performers": 25,
+      "techniques": {
+        "plucked_latin_harp": 6,
+        "plucked_lever_harp": 3,
+        "plucked_pedal_harp": 71
+      },
+      "styles": {
+        "paraguayan_folk": 6,
+        "baroque": 23,
+        "modern": 22,
+        "romantic": 6,
+        "film_contemporary": 6,
+        "french_romantic": 8,
+        "french_impressionist": 9
+      },
+      "duration_min": 7.5,
+      "duration_mean": 8.49,
+      "duration_max": 9.5,
+      "spectral_centroid_mean_hz": 744.8,
+      "spectral_bandwidth_mean_hz": 1057.7,
+      "spectral_rolloff_mean_hz": 1134.9,
+      "zcr_mean": 0.0403,
+      "rms_mean": 0.0811,
+      "top5_precision": 0.6375,
+      "top1_accuracy": 0.8125
+    },
+    "mandolin": {
+      "count": 80,
+      "unique_sources": 33,
+      "unique_performers": 30,
+      "techniques": {
+        "plucked_mandolin": 80
+      },
+      "styles": {
+        "contemporary": 8,
+        "progressive_bluegrass": 3,
+        "irish_folk": 8,
+        "italian_classical": 8,
+        "celtic_folk": 2,
+        "neapolitan": 3,
+        "baroque": 11,
+        "scottish_folk": 4,
+        "italian_folk": 3,
+        "jazz": 11,
+        "film_italian": 3,
+        "american_folk": 2,
+        "brazilian_choro": 2,
+        "swedish_folk": 2,
+        "bluegrass": 3,
+        "modern": 2,
+        "gypsy_jazz": 2,
+        "classical": 1,
+        "baroque_classical": 2
+      },
+      "duration_min": 7.5,
+      "duration_mean": 8.49,
+      "duration_max": 9.5,
+      "spectral_centroid_mean_hz": 1620.1,
+      "spectral_bandwidth_mean_hz": 1820.6,
+      "spectral_rolloff_mean_hz": 3114.9,
+      "zcr_mean": 0.0785,
+      "rms_mean": 0.0757,
+      "top5_precision": 0.68,
+      "top1_accuracy": 0.925
+    }
+  }
+}

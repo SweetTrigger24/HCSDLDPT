@@ -1,0 +1,98 @@
+{
+  "generated_at_utc": "2026-11-28T08:27:48.984985+00:00",
+  "backend": "mysql",
+  "index_version": "d26f1d16069844af9374fa8a45782085",
+  "index_verification": {
+    "passed": true,
+    "backend": "mysql",
+    "counts": {
+      "audio_clips": 1280,
+      "features": 5120,
+      "features_norm": 5120,
+      "acoustic_summary": 1280,
+      "norm_stats": 55,
+      "feature_meta": 55,
+      "query_log": 64,
+      "index_state": 1
+    },
+    "index_version": "d26f1d16069844af9374fa8a45782085",
+    "errors": [],
+    "warnings": [
+      "Đoạn chồng lấn 3.41s: cello_005 và cello_006",
+      "Đoạn chồng lấn 5.32s: cello_008 và cello_009"
+    ],
+    "checked_files": true
+  },
+  "database": {
+    "engines": {
+      "acoustic_summary": "InnoDB",
+      "audio_clips": "InnoDB",
+      "feature_meta": "InnoDB",
+      "features": "InnoDB",
+      "features_norm": "InnoDB",
+      "index_state": "InnoDB",
+      "norm_stats": "InnoDB",
+      "query_log": "InnoDB"
+    },
+    "foreign_keys": 3,
+    "query_logs_checked": 10,
+    "errors": [],
+    "passed": true
+  },
+  "reextracted_clips": 1280,
+  "max_abs_vector_error": {
+    "timbre": 0.0,
+    "pitch": 0.0,
+    "spectral": 0.0,
+    "energy": 0.0
+  },
+  "formats": {
+    "flac": {
+      "passed": true,
+      "duration_sec": 7.5,
+      "top5": [
+        "violin_009",
+        "violin_014",
+        "violin_021",
+        "violin_022",
+        "violin_011"
+      ],
+      "codec": "flac"
+    },
+    "ogg": {
+      "passed": true,
+      "duration_sec": 7.5,
+      "top5": [
+        "violin_001",
+        "violin_014",
+        "violin_052",
+        "viola_032",
+        "viola_030"
+      ],
+      "codec": "libvorbis"
+    },
+    "mp3": {
+      "passed": true,
+      "duration_sec": 7.5,
+      "top5": [
+        "violin_001",
+        "v2_violin_045",
+        "violin_021",
+        "violin_009",
+        "viola_030"
+      ],
+      "codec": "libmp3lame"
+    }
+  },
+  "evaluation_reproduced": true,
+  "passed": true,
+  "errors": [],
+  "warnings": [
+    "Đoạn chồng lấn 3.41s: cello_005 và cello_006",
+    "Đoạn chồng lấn 5.32s: cello_008 và cello_009"
+  ],
+  "path_only_revalidated_from_index_version": "7e6d3f9d2e724ce3a0ffc3eda4e47f5d",
+  "path_only_revalidated_at_utc": "2026-11-30T01:06:25.391477+00:00",
+  "path_revalidation_method": "All WAV file hashes and all raw/normalized vectors checked unchanged against pre-migration artifacts; current file/metadata and database checks refreshed.",
+  "identity_only_revalidated_from_index_version": "7e6d3f9d2e724ce3a0ffc3eda4e47f5d"
+}

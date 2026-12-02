@@ -1,0 +1,17 @@
+{
+  "missing_document_links": [],
+  "credential_occurrences_in_deliverable_text": [],
+  "web_health": "ok",
+  "test_suites": [
+    {
+      "name": "pytest",
+      "errors": "0",
+      "failures": "0",
+      "skipped": "0",
+      "tests": "38",
+      "time": "23.909",
+      "timestamp": "2026-11-28T10:22:10.083633+07:00",
+      "hostname": "SweetTrigger"
+    }
+  ]
+}

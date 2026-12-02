@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "backend": "mysql",
+  "counts": {
+    "audio_clips": 1280,
+    "features": 5120,
+    "features_norm": 5120,
+    "acoustic_summary": 1280,
+    "norm_stats": 55,
+    "feature_meta": 55,
+    "query_log": 64,
+    "index_state": 1
+  },
+  "index_version": "d26f1d16069844af9374fa8a45782085",
+  "errors": [],
+  "warnings": [
+    "Đoạn chồng lấn 3.41s: cello_005 và cello_006",
+    "Đoạn chồng lấn 5.32s: cello_008 và cello_009"
+  ],
+  "checked_files": true
+}

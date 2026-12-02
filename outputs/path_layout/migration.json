@@ -1,0 +1,3225 @@
+{
+  "passed": true,
+  "updated_at_utc": "2026-11-30T00:36:52.079671+00:00",
+  "moved_files": 640,
+  "total_files": 1280,
+  "per_instrument": {
+    "violin": 160,
+    "viola": 160,
+    "cello": 160,
+    "double_bass": 160,
+    "classical_guitar": 160,
+    "steel_string_acoustic_guitar": 160,
+    "harp": 160,
+    "mandolin": 160
+  },
+  "wav_bytes_unchanged": true,
+  "feature_vectors_unchanged": true,
+  "backup": "outputs/history/before_instrument_folders_20261130T003641Z",
+  "index_versions": {
+    "mysql": "7e6d3f9d2e724ce3a0ffc3eda4e47f5d",
+    "sqlite": "d47763eb9ead4107a77b355670536a66"
+  },
+  "mappings": [
+    {
+      "clip_id": "v2_violin_001",
+      "old_filename": "v2/violin/violin_001.wav",
+      "filename": "violin/v2_violin_001.wav"
+    },
+    {
+      "clip_id": "v2_violin_002",
+      "old_filename": "v2/violin/violin_002.wav",
+      "filename": "violin/v2_violin_002.wav"
+    },
+    {
+      "clip_id": "v2_violin_003",
+      "old_filename": "v2/violin/violin_003.wav",
+      "filename": "violin/v2_violin_003.wav"
+    },
+    {
+      "clip_id": "v2_violin_004",
+      "old_filename": "v2/violin/violin_004.wav",
+      "filename": "violin/v2_violin_004.wav"
+    },
+    {
+      "clip_id": "v2_violin_005",
+      "old_filename": "v2/violin/violin_005.wav",
+      "filename": "violin/v2_violin_005.wav"
+    },
+    {
+      "clip_id": "v2_violin_006",
+      "old_filename": "v2/violin/violin_006.wav",
+      "filename": "violin/v2_violin_006.wav"
+    },
+    {
+      "clip_id": "v2_violin_007",
+      "old_filename": "v2/violin/violin_007.wav",
+      "filename": "violin/v2_violin_007.wav"
+    },
+    {
+      "clip_id": "v2_violin_008",
+      "old_filename": "v2/violin/violin_008.wav",
+      "filename": "violin/v2_violin_008.wav"
+    },
+    {
+      "clip_id": "v2_violin_009",
+      "old_filename": "v2/violin/violin_009.wav",
+      "filename": "violin/v2_violin_009.wav"
+    },
+    {
+      "clip_id": "v2_violin_010",
+      "old_filename": "v2/violin/violin_010.wav",
+      "filename": "violin/v2_violin_010.wav"
+    },
+    {
+      "clip_id": "v2_violin_011",
+      "old_filename": "v2/violin/violin_011.wav",
+      "filename": "violin/v2_violin_011.wav"
+    },
+    {
+      "clip_id": "v2_violin_012",
+      "old_filename": "v2/violin/violin_012.wav",
+      "filename": "violin/v2_violin_012.wav"
+    },
+    {
+      "clip_id": "v2_violin_013",
+      "old_filename": "v2/violin/violin_013.wav",
+      "filename": "violin/v2_violin_013.wav"
+    },
+    {
+      "clip_id": "v2_violin_014",
+      "old_filename": "v2/violin/violin_014.wav",
+      "filename": "violin/v2_violin_014.wav"
+    },
+    {
+      "clip_id": "v2_violin_015",
+      "old_filename": "v2/violin/violin_015.wav",
+      "filename": "violin/v2_violin_015.wav"
+    },
+    {
+      "clip_id": "v2_violin_016",
+      "old_filename": "v2/violin/violin_016.wav",
+      "filename": "violin/v2_violin_016.wav"
+    },
+    {
+      "clip_id": "v2_violin_017",
+      "old_filename": "v2/violin/violin_017.wav",
+      "filename": "violin/v2_violin_017.wav"
+    },
+    {
+      "clip_id": "v2_violin_018",
+      "old_filename": "v2/violin/violin_018.wav",
+      "filename": "violin/v2_violin_018.wav"
+    },
+    {
+      "clip_id": "v2_violin_019",
+      "old_filename": "v2/violin/violin_019.wav",
+      "filename": "violin/v2_violin_019.wav"
+    },
+    {
+      "clip_id": "v2_violin_020",
+      "old_filename": "v2/violin/violin_020.wav",
+      "filename": "violin/v2_violin_020.wav"
+    },
+    {
+      "clip_id": "v2_violin_021",
+      "old_filename": "v2/violin/violin_021.wav",
+      "filename": "violin/v2_violin_021.wav"
+    },
+    {
+      "clip_id": "v2_violin_022",
+      "old_filename": "v2/violin/violin_022.wav",
+      "filename": "violin/v2_violin_022.wav"
+    },
+    {
+      "clip_id": "v2_violin_023",
+      "old_filename": "v2/violin/violin_023.wav",
+      "filename": "violin/v2_violin_023.wav"
+    },
+    {
+      "clip_id": "v2_violin_024",
+      "old_filename": "v2/violin/violin_024.wav",
+      "filename": "violin/v2_violin_024.wav"
+    },
+    {
+      "clip_id": "v2_violin_025",
+      "old_filename": "v2/violin/violin_025.wav",
+      "filename": "violin/v2_violin_025.wav"
+    },
+    {
+      "clip_id": "v2_violin_026",
+      "old_filename": "v2/violin/violin_026.wav",
+      "filename": "violin/v2_violin_026.wav"
+    },
+    {
+      "clip_id": "v2_violin_027",
+      "old_filename": "v2/violin/violin_027.wav",
+      "filename": "violin/v2_violin_027.wav"
+    },
+    {
+      "clip_id": "v2_violin_028",
+      "old_filename": "v2/violin/violin_028.wav",
+      "filename": "violin/v2_violin_028.wav"
+    },
+    {
+      "clip_id": "v2_violin_029",
+      "old_filename": "v2/violin/violin_029.wav",
+      "filename": "violin/v2_violin_029.wav"
+    },
+    {
+      "clip_id": "v2_violin_030",
+      "old_filename": "v2/violin/violin_030.wav",
+      "filename": "violin/v2_violin_030.wav"
+    },
+    {
+      "clip_id": "v2_violin_031",
+      "old_filename": "v2/violin/violin_031.wav",
+      "filename": "violin/v2_violin_031.wav"
+    },
+    {
+      "clip_id": "v2_violin_032",
+      "old_filename": "v2/violin/violin_032.wav",
+      "filename": "violin/v2_violin_032.wav"
+    },
+    {
+      "clip_id": "v2_violin_033",
+      "old_filename": "v2/violin/violin_033.wav",
+      "filename": "violin/v2_violin_033.wav"
+    },
+    {
+      "clip_id": "v2_violin_034",
+      "old_filename": "v2/violin/violin_034.wav",
+      "filename": "violin/v2_violin_034.wav"
+    },
+    {
+      "clip_id": "v2_violin_035",
+      "old_filename": "v2/violin/violin_035.wav",
+      "filename": "violin/v2_violin_035.wav"
+    },
+    {
+      "clip_id": "v2_violin_036",
+      "old_filename": "v2/violin/violin_036.wav",
+      "filename": "violin/v2_violin_036.wav"
+    },
+    {
+      "clip_id": "v2_violin_037",
+      "old_filename": "v2/violin/violin_037.wav",
+      "filename": "violin/v2_violin_037.wav"
+    },
+    {
+      "clip_id": "v2_violin_038",
+      "old_filename": "v2/violin/violin_038.wav",
+      "filename": "violin/v2_violin_038.wav"
+    },
+    {
+      "clip_id": "v2_violin_039",
+      "old_filename": "v2/violin/violin_039.wav",
+      "filename": "violin/v2_violin_039.wav"
+    },
+    {
+      "clip_id": "v2_violin_040",
+      "old_filename": "v2/violin/violin_040.wav",
+      "filename": "violin/v2_violin_040.wav"
+    },
+    {
+      "clip_id": "v2_violin_041",
+      "old_filename": "v2/violin/violin_041.wav",
+      "filename": "violin/v2_violin_041.wav"
+    },
+    {
+      "clip_id": "v2_violin_042",
+      "old_filename": "v2/violin/violin_042.wav",
+      "filename": "violin/v2_violin_042.wav"
+    },
+    {
+      "clip_id": "v2_violin_043",
+      "old_filename": "v2/violin/violin_043.wav",
+      "filename": "violin/v2_violin_043.wav"
+    },
+    {
+      "clip_id": "v2_violin_044",
+      "old_filename": "v2/violin/violin_044.wav",
+      "filename": "violin/v2_violin_044.wav"
+    },
+    {
+      "clip_id": "v2_violin_045",
+      "old_filename": "v2/violin/violin_045.wav",
+      "filename": "violin/v2_violin_045.wav"
+    },
+    {
+      "clip_id": "v2_violin_046",
+      "old_filename": "v2/violin/violin_046.wav",
+      "filename": "violin/v2_violin_046.wav"
+    },
+    {
+      "clip_id": "v2_violin_047",
+      "old_filename": "v2/violin/violin_047.wav",
+      "filename": "violin/v2_violin_047.wav"
+    },
+    {
+      "clip_id": "v2_violin_048",
+      "old_filename": "v2/violin/violin_048.wav",
+      "filename": "violin/v2_violin_048.wav"
+    },
+    {
+      "clip_id": "v2_violin_049",
+      "old_filename": "v2/violin/violin_049.wav",
+      "filename": "violin/v2_violin_049.wav"
+    },
+    {
+      "clip_id": "v2_violin_050",
+      "old_filename": "v2/violin/violin_050.wav",
+      "filename": "violin/v2_violin_050.wav"
+    },
+    {
+      "clip_id": "v2_violin_051",
+      "old_filename": "v2/violin/violin_051.wav",
+      "filename": "violin/v2_violin_051.wav"
+    },
+    {
+      "clip_id": "v2_violin_052",
+      "old_filename": "v2/violin/violin_052.wav",
+      "filename": "violin/v2_violin_052.wav"
+    },
+    {
+      "clip_id": "v2_violin_053",
+      "old_filename": "v2/violin/violin_053.wav",
+      "filename": "violin/v2_violin_053.wav"
+    },
+    {
+      "clip_id": "v2_violin_054",
+      "old_filename": "v2/violin/violin_054.wav",
+      "filename": "violin/v2_violin_054.wav"
+    },
+    {
+      "clip_id": "v2_violin_055",
+      "old_filename": "v2/violin/violin_055.wav",
+      "filename": "violin/v2_violin_055.wav"
+    },
+    {
+      "clip_id": "v2_violin_056",
+      "old_filename": "v2/violin/violin_056.wav",
+      "filename": "violin/v2_violin_056.wav"
+    },
+    {
+      "clip_id": "v2_violin_057",
+      "old_filename": "v2/violin/violin_057.wav",
+      "filename": "violin/v2_violin_057.wav"
+    },
+    {
+      "clip_id": "v2_violin_058",
+      "old_filename": "v2/violin/violin_058.wav",
+      "filename": "violin/v2_violin_058.wav"
+    },
+    {
+      "clip_id": "v2_violin_059",
+      "old_filename": "v2/violin/violin_059.wav",
+      "filename": "violin/v2_violin_059.wav"
+    },
+    {
+      "clip_id": "v2_violin_060",
+      "old_filename": "v2/violin/violin_060.wav",
+      "filename": "violin/v2_violin_060.wav"
+    },
+    {
+      "clip_id": "v2_violin_061",
+      "old_filename": "v2/violin/violin_061.wav",
+      "filename": "violin/v2_violin_061.wav"
+    },
+    {
+      "clip_id": "v2_violin_062",
+      "old_filename": "v2/violin/violin_062.wav",
+      "filename": "violin/v2_violin_062.wav"
+    },
+    {
+      "clip_id": "v2_violin_063",
+      "old_filename": "v2/violin/violin_063.wav",
+      "filename": "violin/v2_violin_063.wav"
+    },
+    {
+      "clip_id": "v2_violin_064",
+      "old_filename": "v2/violin/violin_064.wav",
+      "filename": "violin/v2_violin_064.wav"
+    },
+    {
+      "clip_id": "v2_violin_065",
+      "old_filename": "v2/violin/violin_065.wav",
+      "filename": "violin/v2_violin_065.wav"
+    },
+    {
+      "clip_id": "v2_violin_066",
+      "old_filename": "v2/violin/violin_066.wav",
+      "filename": "violin/v2_violin_066.wav"
+    },
+    {
+      "clip_id": "v2_violin_067",
+      "old_filename": "v2/violin/violin_067.wav",
+      "filename": "violin/v2_violin_067.wav"
+    },
+    {
+      "clip_id": "v2_violin_068",
+      "old_filename": "v2/violin/violin_068.wav",
+      "filename": "violin/v2_violin_068.wav"
+    },
+    {
+      "clip_id": "v2_violin_069",
+      "old_filename": "v2/violin/violin_069.wav",
+      "filename": "violin/v2_violin_069.wav"
+    },
+    {
+      "clip_id": "v2_violin_070",
+      "old_filename": "v2/violin/violin_070.wav",
+      "filename": "violin/v2_violin_070.wav"
+    },
+    {
+      "clip_id": "v2_violin_071",
+      "old_filename": "v2/violin/violin_071.wav",
+      "filename": "violin/v2_violin_071.wav"
+    },
+    {
+      "clip_id": "v2_violin_072",
+      "old_filename": "v2/violin/violin_072.wav",
+      "filename": "violin/v2_violin_072.wav"
+    },
+    {
+      "clip_id": "v2_violin_073",
+      "old_filename": "v2/violin/violin_073.wav",
+      "filename": "violin/v2_violin_073.wav"
+    },
+    {
+      "clip_id": "v2_violin_074",
+      "old_filename": "v2/violin/violin_074.wav",
+      "filename": "violin/v2_violin_074.wav"
+    },
+    {
+      "clip_id": "v2_violin_075",
+      "old_filename": "v2/violin/violin_075.wav",
+      "filename": "violin/v2_violin_075.wav"
+    },
+    {
+      "clip_id": "v2_violin_076",
+      "old_filename": "v2/violin/violin_076.wav",
+      "filename": "violin/v2_violin_076.wav"
+    },
+    {
+      "clip_id": "v2_violin_077",
+      "old_filename": "v2/violin/violin_077.wav",
+      "filename": "violin/v2_violin_077.wav"
+    },
+    {
+      "clip_id": "v2_violin_078",
+      "old_filename": "v2/violin/violin_078.wav",
+      "filename": "violin/v2_violin_078.wav"
+    },
+    {
+      "clip_id": "v2_violin_079",
+      "old_filename": "v2/violin/violin_079.wav",
+      "filename": "violin/v2_violin_079.wav"
+    },
+    {
+      "clip_id": "v2_violin_080",
+      "old_filename": "v2/violin/violin_080.wav",
+      "filename": "violin/v2_violin_080.wav"
+    },
+    {
+      "clip_id": "v2_viola_001",
+      "old_filename": "v2/viola/viola_001.wav",
+      "filename": "viola/v2_viola_001.wav"
+    },
+    {
+      "clip_id": "v2_viola_002",
+      "old_filename": "v2/viola/viola_002.wav",
+      "filename": "viola/v2_viola_002.wav"
+    },
+    {
+      "clip_id": "v2_viola_003",
+      "old_filename": "v2/viola/viola_003.wav",
+      "filename": "viola/v2_viola_003.wav"
+    },
+    {
+      "clip_id": "v2_viola_004",
+      "old_filename": "v2/viola/viola_004.wav",
+      "filename": "viola/v2_viola_004.wav"
+    },
+    {
+      "clip_id": "v2_viola_005",
+      "old_filename": "v2/viola/viola_005.wav",
+      "filename": "viola/v2_viola_005.wav"
+    },
+    {
+      "clip_id": "v2_viola_006",
+      "old_filename": "v2/viola/viola_006.wav",
+      "filename": "viola/v2_viola_006.wav"
+    },
+    {
+      "clip_id": "v2_viola_007",
+      "old_filename": "v2/viola/viola_007.wav",
+      "filename": "viola/v2_viola_007.wav"
+    },
+    {
+      "clip_id": "v2_viola_008",
+      "old_filename": "v2/viola/viola_008.wav",
+      "filename": "viola/v2_viola_008.wav"
+    },
+    {
+      "clip_id": "v2_viola_009",
+      "old_filename": "v2/viola/viola_009.wav",
+      "filename": "viola/v2_viola_009.wav"
+    },
+    {
+      "clip_id": "v2_viola_010",
+      "old_filename": "v2/viola/viola_010.wav",
+      "filename": "viola/v2_viola_010.wav"
+    },
+    {
+      "clip_id": "v2_viola_011",
+      "old_filename": "v2/viola/viola_011.wav",
+      "filename": "viola/v2_viola_011.wav"
+    },
+    {
+      "clip_id": "v2_viola_012",
+      "old_filename": "v2/viola/viola_012.wav",
+      "filename": "viola/v2_viola_012.wav"
+    },
+    {
+      "clip_id": "v2_viola_013",
+      "old_filename": "v2/viola/viola_013.wav",
+      "filename": "viola/v2_viola_013.wav"
+    },
+    {
+      "clip_id": "v2_viola_014",
+      "old_filename": "v2/viola/viola_014.wav",
+      "filename": "viola/v2_viola_014.wav"
+    },
+    {
+      "clip_id": "v2_viola_015",
+      "old_filename": "v2/viola/viola_015.wav",
+      "filename": "viola/v2_viola_015.wav"
+    },
+    {
+      "clip_id": "v2_viola_016",
+      "old_filename": "v2/viola/viola_016.wav",
+      "filename": "viola/v2_viola_016.wav"
+    },
+    {
+      "clip_id": "v2_viola_017",
+      "old_filename": "v2/viola/viola_017.wav",
+      "filename": "viola/v2_viola_017.wav"
+    },
+    {
+      "clip_id": "v2_viola_018",
+      "old_filename": "v2/viola/viola_018.wav",
+      "filename": "viola/v2_viola_018.wav"
+    },
+    {
+      "clip_id": "v2_viola_019",
+      "old_filename": "v2/viola/viola_019.wav",
+      "filename": "viola/v2_viola_019.wav"
+    },
+    {
+      "clip_id": "v2_viola_020",
+      "old_filename": "v2/viola/viola_020.wav",
+      "filename": "viola/v2_viola_020.wav"
+    },
+    {
+      "clip_id": "v2_viola_021",
+      "old_filename": "v2/viola/viola_021.wav",
+      "filename": "viola/v2_viola_021.wav"
+    },
+    {
+      "clip_id": "v2_viola_022",
+      "old_filename": "v2/viola/viola_022.wav",
+      "filename": "viola/v2_viola_022.wav"
+    },
+    {
+      "clip_id": "v2_viola_023",
+      "old_filename": "v2/viola/viola_023.wav",
+      "filename": "viola/v2_viola_023.wav"
+    },
+    {
+      "clip_id": "v2_viola_024",
+      "old_filename": "v2/viola/viola_024.wav",
+      "filename": "viola/v2_viola_024.wav"
+    },
+    {
+      "clip_id": "v2_viola_025",
+      "old_filename": "v2/viola/viola_025.wav",
+      "filename": "viola/v2_viola_025.wav"
+    },
+    {
+      "clip_id": "v2_viola_026",
+      "old_filename": "v2/viola/viola_026.wav",
+      "filename": "viola/v2_viola_026.wav"
+    },
+    {
+      "clip_id": "v2_viola_027",
+      "old_filename": "v2/viola/viola_027.wav",
+      "filename": "viola/v2_viola_027.wav"
+    },
+    {
+      "clip_id": "v2_viola_028",
+      "old_filename": "v2/viola/viola_028.wav",
+      "filename": "viola/v2_viola_028.wav"
+    },
+    {
+      "clip_id": "v2_viola_029",
+      "old_filename": "v2/viola/viola_029.wav",
+      "filename": "viola/v2_viola_029.wav"
+    },
+    {
+      "clip_id": "v2_viola_030",
+      "old_filename": "v2/viola/viola_030.wav",
+      "filename": "viola/v2_viola_030.wav"
+    },
+    {
+      "clip_id": "v2_viola_031",
+      "old_filename": "v2/viola/viola_031.wav",
+      "filename": "viola/v2_viola_031.wav"
+    },
+    {
+      "clip_id": "v2_viola_032",
+      "old_filename": "v2/viola/viola_032.wav",
+      "filename": "viola/v2_viola_032.wav"
+    },
+    {
+      "clip_id": "v2_viola_033",
+      "old_filename": "v2/viola/viola_033.wav",
+      "filename": "viola/v2_viola_033.wav"
+    },
+    {
+      "clip_id": "v2_viola_034",
+      "old_filename": "v2/viola/viola_034.wav",
+      "filename": "viola/v2_viola_034.wav"
+    },
+    {
+      "clip_id": "v2_viola_035",
+      "old_filename": "v2/viola/viola_035.wav",
+      "filename": "viola/v2_viola_035.wav"
+    },
+    {
+      "clip_id": "v2_viola_036",
+      "old_filename": "v2/viola/viola_036.wav",
+      "filename": "viola/v2_viola_036.wav"
+    },
+    {
+      "clip_id": "v2_viola_037",
+      "old_filename": "v2/viola/viola_037.wav",
+      "filename": "viola/v2_viola_037.wav"
+    },
+    {
+      "clip_id": "v2_viola_038",
+      "old_filename": "v2/viola/viola_038.wav",
+      "filename": "viola/v2_viola_038.wav"
+    },
+    {
+      "clip_id": "v2_viola_039",
+      "old_filename": "v2/viola/viola_039.wav",
+      "filename": "viola/v2_viola_039.wav"
+    },
+    {
+      "clip_id": "v2_viola_040",
+      "old_filename": "v2/viola/viola_040.wav",
+      "filename": "viola/v2_viola_040.wav"
+    },
+    {
+      "clip_id": "v2_viola_041",
+      "old_filename": "v2/viola/viola_041.wav",
+      "filename": "viola/v2_viola_041.wav"
+    },
+    {
+      "clip_id": "v2_viola_042",
+      "old_filename": "v2/viola/viola_042.wav",
+      "filename": "viola/v2_viola_042.wav"
+    },
+    {
+      "clip_id": "v2_viola_043",
+      "old_filename": "v2/viola/viola_043.wav",
+      "filename": "viola/v2_viola_043.wav"
+    },
+    {
+      "clip_id": "v2_viola_044",
+      "old_filename": "v2/viola/viola_044.wav",
+      "filename": "viola/v2_viola_044.wav"
+    },
+    {
+      "clip_id": "v2_viola_045",
+      "old_filename": "v2/viola/viola_045.wav",
+      "filename": "viola/v2_viola_045.wav"
+    },
+    {
+      "clip_id": "v2_viola_046",
+      "old_filename": "v2/viola/viola_046.wav",
+      "filename": "viola/v2_viola_046.wav"
+    },
+    {
+      "clip_id": "v2_viola_047",
+      "old_filename": "v2/viola/viola_047.wav",
+      "filename": "viola/v2_viola_047.wav"
+    },
+    {
+      "clip_id": "v2_viola_048",
+      "old_filename": "v2/viola/viola_048.wav",
+      "filename": "viola/v2_viola_048.wav"
+    },
+    {
+      "clip_id": "v2_viola_049",
+      "old_filename": "v2/viola/viola_049.wav",
+      "filename": "viola/v2_viola_049.wav"
+    },
+    {
+      "clip_id": "v2_viola_050",
+      "old_filename": "v2/viola/viola_050.wav",
+      "filename": "viola/v2_viola_050.wav"
+    },
+    {
+      "clip_id": "v2_viola_051",
+      "old_filename": "v2/viola/viola_051.wav",
+      "filename": "viola/v2_viola_051.wav"
+    },
+    {
+      "clip_id": "v2_viola_052",
+      "old_filename": "v2/viola/viola_052.wav",
+      "filename": "viola/v2_viola_052.wav"
+    },
+    {
+      "clip_id": "v2_viola_053",
+      "old_filename": "v2/viola/viola_053.wav",
+      "filename": "viola/v2_viola_053.wav"
+    },
+    {
+      "clip_id": "v2_viola_054",
+      "old_filename": "v2/viola/viola_054.wav",
+      "filename": "viola/v2_viola_054.wav"
+    },
+    {
+      "clip_id": "v2_viola_055",
+      "old_filename": "v2/viola/viola_055.wav",
+      "filename": "viola/v2_viola_055.wav"
+    },
+    {
+      "clip_id": "v2_viola_056",
+      "old_filename": "v2/viola/viola_056.wav",
+      "filename": "viola/v2_viola_056.wav"
+    },
+    {
+      "clip_id": "v2_viola_057",
+      "old_filename": "v2/viola/viola_057.wav",
+      "filename": "viola/v2_viola_057.wav"
+    },
+    {
+      "clip_id": "v2_viola_058",
+      "old_filename": "v2/viola/viola_058.wav",
+      "filename": "viola/v2_viola_058.wav"
+    },
+    {
+      "clip_id": "v2_viola_059",
+      "old_filename": "v2/viola/viola_059.wav",
+      "filename": "viola/v2_viola_059.wav"
+    },
+    {
+      "clip_id": "v2_viola_060",
+      "old_filename": "v2/viola/viola_060.wav",
+      "filename": "viola/v2_viola_060.wav"
+    },
+    {
+      "clip_id": "v2_viola_061",
+      "old_filename": "v2/viola/viola_061.wav",
+      "filename": "viola/v2_viola_061.wav"
+    },
+    {
+      "clip_id": "v2_viola_062",
+      "old_filename": "v2/viola/viola_062.wav",
+      "filename": "viola/v2_viola_062.wav"
+    },
+    {
+      "clip_id": "v2_viola_063",
+      "old_filename": "v2/viola/viola_063.wav",
+      "filename": "viola/v2_viola_063.wav"
+    },
+    {
+      "clip_id": "v2_viola_064",
+      "old_filename": "v2/viola/viola_064.wav",
+      "filename": "viola/v2_viola_064.wav"
+    },
+    {
+      "clip_id": "v2_viola_065",
+      "old_filename": "v2/viola/viola_065.wav",
+      "filename": "viola/v2_viola_065.wav"
+    },
+    {
+      "clip_id": "v2_viola_066",
+      "old_filename": "v2/viola/viola_066.wav",
+      "filename": "viola/v2_viola_066.wav"
+    },
+    {
+      "clip_id": "v2_viola_067",
+      "old_filename": "v2/viola/viola_067.wav",
+      "filename": "viola/v2_viola_067.wav"
+    },
+    {
+      "clip_id": "v2_viola_068",
+      "old_filename": "v2/viola/viola_068.wav",
+      "filename": "viola/v2_viola_068.wav"
+    },
+    {
+      "clip_id": "v2_viola_069",
+      "old_filename": "v2/viola/viola_069.wav",
+      "filename": "viola/v2_viola_069.wav"
+    },
+    {
+      "clip_id": "v2_viola_070",
+      "old_filename": "v2/viola/viola_070.wav",
+      "filename": "viola/v2_viola_070.wav"
+    },
+    {
+      "clip_id": "v2_viola_071",
+      "old_filename": "v2/viola/viola_071.wav",
+      "filename": "viola/v2_viola_071.wav"
+    },
+    {
+      "clip_id": "v2_viola_072",
+      "old_filename": "v2/viola/viola_072.wav",
+      "filename": "viola/v2_viola_072.wav"
+    },
+    {
+      "clip_id": "v2_viola_073",
+      "old_filename": "v2/viola/viola_073.wav",
+      "filename": "viola/v2_viola_073.wav"
+    },
+    {
+      "clip_id": "v2_viola_074",
+      "old_filename": "v2/viola/viola_074.wav",
+      "filename": "viola/v2_viola_074.wav"
+    },
+    {
+      "clip_id": "v2_viola_075",
+      "old_filename": "v2/viola/viola_075.wav",
+      "filename": "viola/v2_viola_075.wav"
+    },
+    {
+      "clip_id": "v2_viola_076",
+      "old_filename": "v2/viola/viola_076.wav",
+      "filename": "viola/v2_viola_076.wav"
+    },
+    {
+      "clip_id": "v2_viola_077",
+      "old_filename": "v2/viola/viola_077.wav",
+      "filename": "viola/v2_viola_077.wav"
+    },
+    {
+      "clip_id": "v2_viola_078",
+      "old_filename": "v2/viola/viola_078.wav",
+      "filename": "viola/v2_viola_078.wav"
+    },
+    {
+      "clip_id": "v2_viola_079",
+      "old_filename": "v2/viola/viola_079.wav",
+      "filename": "viola/v2_viola_079.wav"
+    },
+    {
+      "clip_id": "v2_viola_080",
+      "old_filename": "v2/viola/viola_080.wav",
+      "filename": "viola/v2_viola_080.wav"
+    },
+    {
+      "clip_id": "v2_cello_001",
+      "old_filename": "v2/cello/cello_001.wav",
+      "filename": "cello/v2_cello_001.wav"
+    },
+    {
+      "clip_id": "v2_cello_002",
+      "old_filename": "v2/cello/cello_002.wav",
+      "filename": "cello/v2_cello_002.wav"
+    },
+    {
+      "clip_id": "v2_cello_003",
+      "old_filename": "v2/cello/cello_003.wav",
+      "filename": "cello/v2_cello_003.wav"
+    },
+    {
+      "clip_id": "v2_cello_004",
+      "old_filename": "v2/cello/cello_004.wav",
+      "filename": "cello/v2_cello_004.wav"
+    },
+    {
+      "clip_id": "v2_cello_005",
+      "old_filename": "v2/cello/cello_005.wav",
+      "filename": "cello/v2_cello_005.wav"
+    },
+    {
+      "clip_id": "v2_cello_006",
+      "old_filename": "v2/cello/cello_006.wav",
+      "filename": "cello/v2_cello_006.wav"
+    },
+    {
+      "clip_id": "v2_cello_007",
+      "old_filename": "v2/cello/cello_007.wav",
+      "filename": "cello/v2_cello_007.wav"
+    },
+    {
+      "clip_id": "v2_cello_008",
+      "old_filename": "v2/cello/cello_008.wav",
+      "filename": "cello/v2_cello_008.wav"
+    },
+    {
+      "clip_id": "v2_cello_009",
+      "old_filename": "v2/cello/cello_009.wav",
+      "filename": "cello/v2_cello_009.wav"
+    },
+    {
+      "clip_id": "v2_cello_010",
+      "old_filename": "v2/cello/cello_010.wav",
+      "filename": "cello/v2_cello_010.wav"
+    },
+    {
+      "clip_id": "v2_cello_011",
+      "old_filename": "v2/cello/cello_011.wav",
+      "filename": "cello/v2_cello_011.wav"
+    },
+    {
+      "clip_id": "v2_cello_012",
+      "old_filename": "v2/cello/cello_012.wav",
+      "filename": "cello/v2_cello_012.wav"
+    },
+    {
+      "clip_id": "v2_cello_013",
+      "old_filename": "v2/cello/cello_013.wav",
+      "filename": "cello/v2_cello_013.wav"
+    },
+    {
+      "clip_id": "v2_cello_014",
+      "old_filename": "v2/cello/cello_014.wav",
+      "filename": "cello/v2_cello_014.wav"
+    },
+    {
+      "clip_id": "v2_cello_015",
+      "old_filename": "v2/cello/cello_015.wav",
+      "filename": "cello/v2_cello_015.wav"
+    },
+    {
+      "clip_id": "v2_cello_016",
+      "old_filename": "v2/cello/cello_016.wav",
+      "filename": "cello/v2_cello_016.wav"
+    },
+    {
+      "clip_id": "v2_cello_017",
+      "old_filename": "v2/cello/cello_017.wav",
+      "filename": "cello/v2_cello_017.wav"
+    },
+    {
+      "clip_id": "v2_cello_018",
+      "old_filename": "v2/cello/cello_018.wav",
+      "filename": "cello/v2_cello_018.wav"
+    },
+    {
+      "clip_id": "v2_cello_019",
+      "old_filename": "v2/cello/cello_019.wav",
+      "filename": "cello/v2_cello_019.wav"
+    },
+    {
+      "clip_id": "v2_cello_020",
+      "old_filename": "v2/cello/cello_020.wav",
+      "filename": "cello/v2_cello_020.wav"
+    },
+    {
+      "clip_id": "v2_cello_021",
+      "old_filename": "v2/cello/cello_021.wav",
+      "filename": "cello/v2_cello_021.wav"
+    },
+    {
+      "clip_id": "v2_cello_022",
+      "old_filename": "v2/cello/cello_022.wav",
+      "filename": "cello/v2_cello_022.wav"
+    },
+    {
+      "clip_id": "v2_cello_023",
+      "old_filename": "v2/cello/cello_023.wav",
+      "filename": "cello/v2_cello_023.wav"
+    },
+    {
+      "clip_id": "v2_cello_024",
+      "old_filename": "v2/cello/cello_024.wav",
+      "filename": "cello/v2_cello_024.wav"
+    },
+    {
+      "clip_id": "v2_cello_025",
+      "old_filename": "v2/cello/cello_025.wav",
+      "filename": "cello/v2_cello_025.wav"
+    },
+    {
+      "clip_id": "v2_cello_026",
+      "old_filename": "v2/cello/cello_026.wav",
+      "filename": "cello/v2_cello_026.wav"
+    },
+    {
+      "clip_id": "v2_cello_027",
+      "old_filename": "v2/cello/cello_027.wav",
+      "filename": "cello/v2_cello_027.wav"
+    },
+    {
+      "clip_id": "v2_cello_028",
+      "old_filename": "v2/cello/cello_028.wav",
+      "filename": "cello/v2_cello_028.wav"
+    },
+    {
+      "clip_id": "v2_cello_029",
+      "old_filename": "v2/cello/cello_029.wav",
+      "filename": "cello/v2_cello_029.wav"
+    },
+    {
+      "clip_id": "v2_cello_030",
+      "old_filename": "v2/cello/cello_030.wav",
+      "filename": "cello/v2_cello_030.wav"
+    },
+    {
+      "clip_id": "v2_cello_031",
+      "old_filename": "v2/cello/cello_031.wav",
+      "filename": "cello/v2_cello_031.wav"
+    },
+    {
+      "clip_id": "v2_cello_032",
+      "old_filename": "v2/cello/cello_032.wav",
+      "filename": "cello/v2_cello_032.wav"
+    },
+    {
+      "clip_id": "v2_cello_033",
+      "old_filename": "v2/cello/cello_033.wav",
+      "filename": "cello/v2_cello_033.wav"
+    },
+    {
+      "clip_id": "v2_cello_034",
+      "old_filename": "v2/cello/cello_034.wav",
+      "filename": "cello/v2_cello_034.wav"
+    },
+    {
+      "clip_id": "v2_cello_035",
+      "old_filename": "v2/cello/cello_035.wav",
+      "filename": "cello/v2_cello_035.wav"
+    },
+    {
+      "clip_id": "v2_cello_036",
+      "old_filename": "v2/cello/cello_036.wav",
+      "filename": "cello/v2_cello_036.wav"
+    },
+    {
+      "clip_id": "v2_cello_037",
+      "old_filename": "v2/cello/cello_037.wav",
+      "filename": "cello/v2_cello_037.wav"
+    },
+    {
+      "clip_id": "v2_cello_038",
+      "old_filename": "v2/cello/cello_038.wav",
+      "filename": "cello/v2_cello_038.wav"
+    },
+    {
+      "clip_id": "v2_cello_039",
+      "old_filename": "v2/cello/cello_039.wav",
+      "filename": "cello/v2_cello_039.wav"
+    },
+    {
+      "clip_id": "v2_cello_040",
+      "old_filename": "v2/cello/cello_040.wav",
+      "filename": "cello/v2_cello_040.wav"
+    },
+    {
+      "clip_id": "v2_cello_041",
+      "old_filename": "v2/cello/cello_041.wav",
+      "filename": "cello/v2_cello_041.wav"
+    },
+    {
+      "clip_id": "v2_cello_042",
+      "old_filename": "v2/cello/cello_042.wav",
+      "filename": "cello/v2_cello_042.wav"
+    },
+    {
+      "clip_id": "v2_cello_043",
+      "old_filename": "v2/cello/cello_043.wav",
+      "filename": "cello/v2_cello_043.wav"
+    },
+    {
+      "clip_id": "v2_cello_044",
+      "old_filename": "v2/cello/cello_044.wav",
+      "filename": "cello/v2_cello_044.wav"
+    },
+    {
+      "clip_id": "v2_cello_045",
+      "old_filename": "v2/cello/cello_045.wav",
+      "filename": "cello/v2_cello_045.wav"
+    },
+    {
+      "clip_id": "v2_cello_046",
+      "old_filename": "v2/cello/cello_046.wav",
+      "filename": "cello/v2_cello_046.wav"
+    },
+    {
+      "clip_id": "v2_cello_047",
+      "old_filename": "v2/cello/cello_047.wav",
+      "filename": "cello/v2_cello_047.wav"
+    },
+    {
+      "clip_id": "v2_cello_048",
+      "old_filename": "v2/cello/cello_048.wav",
+      "filename": "cello/v2_cello_048.wav"
+    },
+    {
+      "clip_id": "v2_cello_049",
+      "old_filename": "v2/cello/cello_049.wav",
+      "filename": "cello/v2_cello_049.wav"
+    },
+    {
+      "clip_id": "v2_cello_050",
+      "old_filename": "v2/cello/cello_050.wav",
+      "filename": "cello/v2_cello_050.wav"
+    },
+    {
+      "clip_id": "v2_cello_051",
+      "old_filename": "v2/cello/cello_051.wav",
+      "filename": "cello/v2_cello_051.wav"
+    },
+    {
+      "clip_id": "v2_cello_052",
+      "old_filename": "v2/cello/cello_052.wav",
+      "filename": "cello/v2_cello_052.wav"
+    },
+    {
+      "clip_id": "v2_cello_053",
+      "old_filename": "v2/cello/cello_053.wav",
+      "filename": "cello/v2_cello_053.wav"
+    },
+    {
+      "clip_id": "v2_cello_054",
+      "old_filename": "v2/cello/cello_054.wav",
+      "filename": "cello/v2_cello_054.wav"
+    },
+    {
+      "clip_id": "v2_cello_055",
+      "old_filename": "v2/cello/cello_055.wav",
+      "filename": "cello/v2_cello_055.wav"
+    },
+    {
+      "clip_id": "v2_cello_056",
+      "old_filename": "v2/cello/cello_056.wav",
+      "filename": "cello/v2_cello_056.wav"
+    },
+    {
+      "clip_id": "v2_cello_057",
+      "old_filename": "v2/cello/cello_057.wav",
+      "filename": "cello/v2_cello_057.wav"
+    },
+    {
+      "clip_id": "v2_cello_058",
+      "old_filename": "v2/cello/cello_058.wav",
+      "filename": "cello/v2_cello_058.wav"
+    },
+    {
+      "clip_id": "v2_cello_059",
+      "old_filename": "v2/cello/cello_059.wav",
+      "filename": "cello/v2_cello_059.wav"
+    },
+    {
+      "clip_id": "v2_cello_060",
+      "old_filename": "v2/cello/cello_060.wav",
+      "filename": "cello/v2_cello_060.wav"
+    },
+    {
+      "clip_id": "v2_cello_061",
+      "old_filename": "v2/cello/cello_061.wav",
+      "filename": "cello/v2_cello_061.wav"
+    },
+    {
+      "clip_id": "v2_cello_062",
+      "old_filename": "v2/cello/cello_062.wav",
+      "filename": "cello/v2_cello_062.wav"
+    },
+    {
+      "clip_id": "v2_cello_063",
+      "old_filename": "v2/cello/cello_063.wav",
+      "filename": "cello/v2_cello_063.wav"
+    },
+    {
+      "clip_id": "v2_cello_064",
+      "old_filename": "v2/cello/cello_064.wav",
+      "filename": "cello/v2_cello_064.wav"
+    },
+    {
+      "clip_id": "v2_cello_065",
+      "old_filename": "v2/cello/cello_065.wav",
+      "filename": "cello/v2_cello_065.wav"
+    },
+    {
+      "clip_id": "v2_cello_066",
+      "old_filename": "v2/cello/cello_066.wav",
+      "filename": "cello/v2_cello_066.wav"
+    },
+    {
+      "clip_id": "v2_cello_067",
+      "old_filename": "v2/cello/cello_067.wav",
+      "filename": "cello/v2_cello_067.wav"
+    },
+    {
+      "clip_id": "v2_cello_068",
+      "old_filename": "v2/cello/cello_068.wav",
+      "filename": "cello/v2_cello_068.wav"
+    },
+    {
+      "clip_id": "v2_cello_069",
+      "old_filename": "v2/cello/cello_069.wav",
+      "filename": "cello/v2_cello_069.wav"
+    },
+    {
+      "clip_id": "v2_cello_070",
+      "old_filename": "v2/cello/cello_070.wav",
+      "filename": "cello/v2_cello_070.wav"
+    },
+    {
+      "clip_id": "v2_cello_071",
+      "old_filename": "v2/cello/cello_071.wav",
+      "filename": "cello/v2_cello_071.wav"
+    },
+    {
+      "clip_id": "v2_cello_072",
+      "old_filename": "v2/cello/cello_072.wav",
+      "filename": "cello/v2_cello_072.wav"
+    },
+    {
+      "clip_id": "v2_cello_073",
+      "old_filename": "v2/cello/cello_073.wav",
+      "filename": "cello/v2_cello_073.wav"
+    },
+    {
+      "clip_id": "v2_cello_074",
+      "old_filename": "v2/cello/cello_074.wav",
+      "filename": "cello/v2_cello_074.wav"
+    },
+    {
+      "clip_id": "v2_cello_075",
+      "old_filename": "v2/cello/cello_075.wav",
+      "filename": "cello/v2_cello_075.wav"
+    },
+    {
+      "clip_id": "v2_cello_076",
+      "old_filename": "v2/cello/cello_076.wav",
+      "filename": "cello/v2_cello_076.wav"
+    },
+    {
+      "clip_id": "v2_cello_077",
+      "old_filename": "v2/cello/cello_077.wav",
+      "filename": "cello/v2_cello_077.wav"
+    },
+    {
+      "clip_id": "v2_cello_078",
+      "old_filename": "v2/cello/cello_078.wav",
+      "filename": "cello/v2_cello_078.wav"
+    },
+    {
+      "clip_id": "v2_cello_079",
+      "old_filename": "v2/cello/cello_079.wav",
+      "filename": "cello/v2_cello_079.wav"
+    },
+    {
+      "clip_id": "v2_cello_080",
+      "old_filename": "v2/cello/cello_080.wav",
+      "filename": "cello/v2_cello_080.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_001",
+      "old_filename": "v2/double_bass/double_bass_001.wav",
+      "filename": "double_bass/v2_double_bass_001.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_002",
+      "old_filename": "v2/double_bass/double_bass_002.wav",
+      "filename": "double_bass/v2_double_bass_002.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_003",
+      "old_filename": "v2/double_bass/double_bass_003.wav",
+      "filename": "double_bass/v2_double_bass_003.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_004",
+      "old_filename": "v2/double_bass/double_bass_004.wav",
+      "filename": "double_bass/v2_double_bass_004.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_005",
+      "old_filename": "v2/double_bass/double_bass_005.wav",
+      "filename": "double_bass/v2_double_bass_005.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_006",
+      "old_filename": "v2/double_bass/double_bass_006.wav",
+      "filename": "double_bass/v2_double_bass_006.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_007",
+      "old_filename": "v2/double_bass/double_bass_007.wav",
+      "filename": "double_bass/v2_double_bass_007.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_008",
+      "old_filename": "v2/double_bass/double_bass_008.wav",
+      "filename": "double_bass/v2_double_bass_008.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_009",
+      "old_filename": "v2/double_bass/double_bass_009.wav",
+      "filename": "double_bass/v2_double_bass_009.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_010",
+      "old_filename": "v2/double_bass/double_bass_010.wav",
+      "filename": "double_bass/v2_double_bass_010.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_011",
+      "old_filename": "v2/double_bass/double_bass_011.wav",
+      "filename": "double_bass/v2_double_bass_011.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_012",
+      "old_filename": "v2/double_bass/double_bass_012.wav",
+      "filename": "double_bass/v2_double_bass_012.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_013",
+      "old_filename": "v2/double_bass/double_bass_013.wav",
+      "filename": "double_bass/v2_double_bass_013.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_014",
+      "old_filename": "v2/double_bass/double_bass_014.wav",
+      "filename": "double_bass/v2_double_bass_014.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_015",
+      "old_filename": "v2/double_bass/double_bass_015.wav",
+      "filename": "double_bass/v2_double_bass_015.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_016",
+      "old_filename": "v2/double_bass/double_bass_016.wav",
+      "filename": "double_bass/v2_double_bass_016.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_017",
+      "old_filename": "v2/double_bass/double_bass_017.wav",
+      "filename": "double_bass/v2_double_bass_017.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_018",
+      "old_filename": "v2/double_bass/double_bass_018.wav",
+      "filename": "double_bass/v2_double_bass_018.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_019",
+      "old_filename": "v2/double_bass/double_bass_019.wav",
+      "filename": "double_bass/v2_double_bass_019.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_020",
+      "old_filename": "v2/double_bass/double_bass_020.wav",
+      "filename": "double_bass/v2_double_bass_020.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_021",
+      "old_filename": "v2/double_bass/double_bass_021.wav",
+      "filename": "double_bass/v2_double_bass_021.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_022",
+      "old_filename": "v2/double_bass/double_bass_022.wav",
+      "filename": "double_bass/v2_double_bass_022.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_023",
+      "old_filename": "v2/double_bass/double_bass_023.wav",
+      "filename": "double_bass/v2_double_bass_023.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_024",
+      "old_filename": "v2/double_bass/double_bass_024.wav",
+      "filename": "double_bass/v2_double_bass_024.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_025",
+      "old_filename": "v2/double_bass/double_bass_025.wav",
+      "filename": "double_bass/v2_double_bass_025.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_026",
+      "old_filename": "v2/double_bass/double_bass_026.wav",
+      "filename": "double_bass/v2_double_bass_026.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_027",
+      "old_filename": "v2/double_bass/double_bass_027.wav",
+      "filename": "double_bass/v2_double_bass_027.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_028",
+      "old_filename": "v2/double_bass/double_bass_028.wav",
+      "filename": "double_bass/v2_double_bass_028.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_029",
+      "old_filename": "v2/double_bass/double_bass_029.wav",
+      "filename": "double_bass/v2_double_bass_029.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_030",
+      "old_filename": "v2/double_bass/double_bass_030.wav",
+      "filename": "double_bass/v2_double_bass_030.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_031",
+      "old_filename": "v2/double_bass/double_bass_031.wav",
+      "filename": "double_bass/v2_double_bass_031.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_032",
+      "old_filename": "v2/double_bass/double_bass_032.wav",
+      "filename": "double_bass/v2_double_bass_032.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_033",
+      "old_filename": "v2/double_bass/double_bass_033.wav",
+      "filename": "double_bass/v2_double_bass_033.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_034",
+      "old_filename": "v2/double_bass/double_bass_034.wav",
+      "filename": "double_bass/v2_double_bass_034.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_035",
+      "old_filename": "v2/double_bass/double_bass_035.wav",
+      "filename": "double_bass/v2_double_bass_035.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_036",
+      "old_filename": "v2/double_bass/double_bass_036.wav",
+      "filename": "double_bass/v2_double_bass_036.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_037",
+      "old_filename": "v2/double_bass/double_bass_037.wav",
+      "filename": "double_bass/v2_double_bass_037.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_038",
+      "old_filename": "v2/double_bass/double_bass_038.wav",
+      "filename": "double_bass/v2_double_bass_038.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_039",
+      "old_filename": "v2/double_bass/double_bass_039.wav",
+      "filename": "double_bass/v2_double_bass_039.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_040",
+      "old_filename": "v2/double_bass/double_bass_040.wav",
+      "filename": "double_bass/v2_double_bass_040.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_041",
+      "old_filename": "v2/double_bass/double_bass_041.wav",
+      "filename": "double_bass/v2_double_bass_041.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_042",
+      "old_filename": "v2/double_bass/double_bass_042.wav",
+      "filename": "double_bass/v2_double_bass_042.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_043",
+      "old_filename": "v2/double_bass/double_bass_043.wav",
+      "filename": "double_bass/v2_double_bass_043.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_044",
+      "old_filename": "v2/double_bass/double_bass_044.wav",
+      "filename": "double_bass/v2_double_bass_044.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_045",
+      "old_filename": "v2/double_bass/double_bass_045.wav",
+      "filename": "double_bass/v2_double_bass_045.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_046",
+      "old_filename": "v2/double_bass/double_bass_046.wav",
+      "filename": "double_bass/v2_double_bass_046.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_047",
+      "old_filename": "v2/double_bass/double_bass_047.wav",
+      "filename": "double_bass/v2_double_bass_047.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_048",
+      "old_filename": "v2/double_bass/double_bass_048.wav",
+      "filename": "double_bass/v2_double_bass_048.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_049",
+      "old_filename": "v2/double_bass/double_bass_049.wav",
+      "filename": "double_bass/v2_double_bass_049.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_050",
+      "old_filename": "v2/double_bass/double_bass_050.wav",
+      "filename": "double_bass/v2_double_bass_050.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_051",
+      "old_filename": "v2/double_bass/double_bass_051.wav",
+      "filename": "double_bass/v2_double_bass_051.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_052",
+      "old_filename": "v2/double_bass/double_bass_052.wav",
+      "filename": "double_bass/v2_double_bass_052.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_053",
+      "old_filename": "v2/double_bass/double_bass_053.wav",
+      "filename": "double_bass/v2_double_bass_053.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_054",
+      "old_filename": "v2/double_bass/double_bass_054.wav",
+      "filename": "double_bass/v2_double_bass_054.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_055",
+      "old_filename": "v2/double_bass/double_bass_055.wav",
+      "filename": "double_bass/v2_double_bass_055.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_056",
+      "old_filename": "v2/double_bass/double_bass_056.wav",
+      "filename": "double_bass/v2_double_bass_056.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_057",
+      "old_filename": "v2/double_bass/double_bass_057.wav",
+      "filename": "double_bass/v2_double_bass_057.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_058",
+      "old_filename": "v2/double_bass/double_bass_058.wav",
+      "filename": "double_bass/v2_double_bass_058.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_059",
+      "old_filename": "v2/double_bass/double_bass_059.wav",
+      "filename": "double_bass/v2_double_bass_059.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_060",
+      "old_filename": "v2/double_bass/double_bass_060.wav",
+      "filename": "double_bass/v2_double_bass_060.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_061",
+      "old_filename": "v2/double_bass/double_bass_061.wav",
+      "filename": "double_bass/v2_double_bass_061.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_062",
+      "old_filename": "v2/double_bass/double_bass_062.wav",
+      "filename": "double_bass/v2_double_bass_062.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_063",
+      "old_filename": "v2/double_bass/double_bass_063.wav",
+      "filename": "double_bass/v2_double_bass_063.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_064",
+      "old_filename": "v2/double_bass/double_bass_064.wav",
+      "filename": "double_bass/v2_double_bass_064.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_065",
+      "old_filename": "v2/double_bass/double_bass_065.wav",
+      "filename": "double_bass/v2_double_bass_065.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_066",
+      "old_filename": "v2/double_bass/double_bass_066.wav",
+      "filename": "double_bass/v2_double_bass_066.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_067",
+      "old_filename": "v2/double_bass/double_bass_067.wav",
+      "filename": "double_bass/v2_double_bass_067.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_068",
+      "old_filename": "v2/double_bass/double_bass_068.wav",
+      "filename": "double_bass/v2_double_bass_068.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_069",
+      "old_filename": "v2/double_bass/double_bass_069.wav",
+      "filename": "double_bass/v2_double_bass_069.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_070",
+      "old_filename": "v2/double_bass/double_bass_070.wav",
+      "filename": "double_bass/v2_double_bass_070.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_071",
+      "old_filename": "v2/double_bass/double_bass_071.wav",
+      "filename": "double_bass/v2_double_bass_071.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_072",
+      "old_filename": "v2/double_bass/double_bass_072.wav",
+      "filename": "double_bass/v2_double_bass_072.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_073",
+      "old_filename": "v2/double_bass/double_bass_073.wav",
+      "filename": "double_bass/v2_double_bass_073.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_074",
+      "old_filename": "v2/double_bass/double_bass_074.wav",
+      "filename": "double_bass/v2_double_bass_074.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_075",
+      "old_filename": "v2/double_bass/double_bass_075.wav",
+      "filename": "double_bass/v2_double_bass_075.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_076",
+      "old_filename": "v2/double_bass/double_bass_076.wav",
+      "filename": "double_bass/v2_double_bass_076.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_077",
+      "old_filename": "v2/double_bass/double_bass_077.wav",
+      "filename": "double_bass/v2_double_bass_077.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_078",
+      "old_filename": "v2/double_bass/double_bass_078.wav",
+      "filename": "double_bass/v2_double_bass_078.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_079",
+      "old_filename": "v2/double_bass/double_bass_079.wav",
+      "filename": "double_bass/v2_double_bass_079.wav"
+    },
+    {
+      "clip_id": "v2_double_bass_080",
+      "old_filename": "v2/double_bass/double_bass_080.wav",
+      "filename": "double_bass/v2_double_bass_080.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_001",
+      "old_filename": "v2/classical_guitar/classical_guitar_001.wav",
+      "filename": "classical_guitar/v2_classical_guitar_001.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_002",
+      "old_filename": "v2/classical_guitar/classical_guitar_002.wav",
+      "filename": "classical_guitar/v2_classical_guitar_002.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_003",
+      "old_filename": "v2/classical_guitar/classical_guitar_003.wav",
+      "filename": "classical_guitar/v2_classical_guitar_003.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_004",
+      "old_filename": "v2/classical_guitar/classical_guitar_004.wav",
+      "filename": "classical_guitar/v2_classical_guitar_004.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_005",
+      "old_filename": "v2/classical_guitar/classical_guitar_005.wav",
+      "filename": "classical_guitar/v2_classical_guitar_005.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_006",
+      "old_filename": "v2/classical_guitar/classical_guitar_006.wav",
+      "filename": "classical_guitar/v2_classical_guitar_006.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_007",
+      "old_filename": "v2/classical_guitar/classical_guitar_007.wav",
+      "filename": "classical_guitar/v2_classical_guitar_007.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_008",
+      "old_filename": "v2/classical_guitar/classical_guitar_008.wav",
+      "filename": "classical_guitar/v2_classical_guitar_008.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_009",
+      "old_filename": "v2/classical_guitar/classical_guitar_009.wav",
+      "filename": "classical_guitar/v2_classical_guitar_009.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_010",
+      "old_filename": "v2/classical_guitar/classical_guitar_010.wav",
+      "filename": "classical_guitar/v2_classical_guitar_010.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_011",
+      "old_filename": "v2/classical_guitar/classical_guitar_011.wav",
+      "filename": "classical_guitar/v2_classical_guitar_011.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_012",
+      "old_filename": "v2/classical_guitar/classical_guitar_012.wav",
+      "filename": "classical_guitar/v2_classical_guitar_012.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_013",
+      "old_filename": "v2/classical_guitar/classical_guitar_013.wav",
+      "filename": "classical_guitar/v2_classical_guitar_013.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_014",
+      "old_filename": "v2/classical_guitar/classical_guitar_014.wav",
+      "filename": "classical_guitar/v2_classical_guitar_014.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_015",
+      "old_filename": "v2/classical_guitar/classical_guitar_015.wav",
+      "filename": "classical_guitar/v2_classical_guitar_015.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_016",
+      "old_filename": "v2/classical_guitar/classical_guitar_016.wav",
+      "filename": "classical_guitar/v2_classical_guitar_016.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_017",
+      "old_filename": "v2/classical_guitar/classical_guitar_017.wav",
+      "filename": "classical_guitar/v2_classical_guitar_017.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_018",
+      "old_filename": "v2/classical_guitar/classical_guitar_018.wav",
+      "filename": "classical_guitar/v2_classical_guitar_018.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_019",
+      "old_filename": "v2/classical_guitar/classical_guitar_019.wav",
+      "filename": "classical_guitar/v2_classical_guitar_019.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_020",
+      "old_filename": "v2/classical_guitar/classical_guitar_020.wav",
+      "filename": "classical_guitar/v2_classical_guitar_020.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_021",
+      "old_filename": "v2/classical_guitar/classical_guitar_021.wav",
+      "filename": "classical_guitar/v2_classical_guitar_021.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_022",
+      "old_filename": "v2/classical_guitar/classical_guitar_022.wav",
+      "filename": "classical_guitar/v2_classical_guitar_022.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_023",
+      "old_filename": "v2/classical_guitar/classical_guitar_023.wav",
+      "filename": "classical_guitar/v2_classical_guitar_023.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_024",
+      "old_filename": "v2/classical_guitar/classical_guitar_024.wav",
+      "filename": "classical_guitar/v2_classical_guitar_024.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_025",
+      "old_filename": "v2/classical_guitar/classical_guitar_025.wav",
+      "filename": "classical_guitar/v2_classical_guitar_025.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_026",
+      "old_filename": "v2/classical_guitar/classical_guitar_026.wav",
+      "filename": "classical_guitar/v2_classical_guitar_026.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_027",
+      "old_filename": "v2/classical_guitar/classical_guitar_027.wav",
+      "filename": "classical_guitar/v2_classical_guitar_027.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_028",
+      "old_filename": "v2/classical_guitar/classical_guitar_028.wav",
+      "filename": "classical_guitar/v2_classical_guitar_028.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_029",
+      "old_filename": "v2/classical_guitar/classical_guitar_029.wav",
+      "filename": "classical_guitar/v2_classical_guitar_029.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_030",
+      "old_filename": "v2/classical_guitar/classical_guitar_030.wav",
+      "filename": "classical_guitar/v2_classical_guitar_030.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_031",
+      "old_filename": "v2/classical_guitar/classical_guitar_031.wav",
+      "filename": "classical_guitar/v2_classical_guitar_031.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_032",
+      "old_filename": "v2/classical_guitar/classical_guitar_032.wav",
+      "filename": "classical_guitar/v2_classical_guitar_032.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_033",
+      "old_filename": "v2/classical_guitar/classical_guitar_033.wav",
+      "filename": "classical_guitar/v2_classical_guitar_033.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_034",
+      "old_filename": "v2/classical_guitar/classical_guitar_034.wav",
+      "filename": "classical_guitar/v2_classical_guitar_034.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_035",
+      "old_filename": "v2/classical_guitar/classical_guitar_035.wav",
+      "filename": "classical_guitar/v2_classical_guitar_035.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_036",
+      "old_filename": "v2/classical_guitar/classical_guitar_036.wav",
+      "filename": "classical_guitar/v2_classical_guitar_036.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_037",
+      "old_filename": "v2/classical_guitar/classical_guitar_037.wav",
+      "filename": "classical_guitar/v2_classical_guitar_037.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_038",
+      "old_filename": "v2/classical_guitar/classical_guitar_038.wav",
+      "filename": "classical_guitar/v2_classical_guitar_038.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_039",
+      "old_filename": "v2/classical_guitar/classical_guitar_039.wav",
+      "filename": "classical_guitar/v2_classical_guitar_039.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_040",
+      "old_filename": "v2/classical_guitar/classical_guitar_040.wav",
+      "filename": "classical_guitar/v2_classical_guitar_040.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_041",
+      "old_filename": "v2/classical_guitar/classical_guitar_041.wav",
+      "filename": "classical_guitar/v2_classical_guitar_041.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_042",
+      "old_filename": "v2/classical_guitar/classical_guitar_042.wav",
+      "filename": "classical_guitar/v2_classical_guitar_042.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_043",
+      "old_filename": "v2/classical_guitar/classical_guitar_043.wav",
+      "filename": "classical_guitar/v2_classical_guitar_043.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_044",
+      "old_filename": "v2/classical_guitar/classical_guitar_044.wav",
+      "filename": "classical_guitar/v2_classical_guitar_044.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_045",
+      "old_filename": "v2/classical_guitar/classical_guitar_045.wav",
+      "filename": "classical_guitar/v2_classical_guitar_045.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_046",
+      "old_filename": "v2/classical_guitar/classical_guitar_046.wav",
+      "filename": "classical_guitar/v2_classical_guitar_046.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_047",
+      "old_filename": "v2/classical_guitar/classical_guitar_047.wav",
+      "filename": "classical_guitar/v2_classical_guitar_047.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_048",
+      "old_filename": "v2/classical_guitar/classical_guitar_048.wav",
+      "filename": "classical_guitar/v2_classical_guitar_048.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_049",
+      "old_filename": "v2/classical_guitar/classical_guitar_049.wav",
+      "filename": "classical_guitar/v2_classical_guitar_049.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_050",
+      "old_filename": "v2/classical_guitar/classical_guitar_050.wav",
+      "filename": "classical_guitar/v2_classical_guitar_050.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_051",
+      "old_filename": "v2/classical_guitar/classical_guitar_051.wav",
+      "filename": "classical_guitar/v2_classical_guitar_051.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_052",
+      "old_filename": "v2/classical_guitar/classical_guitar_052.wav",
+      "filename": "classical_guitar/v2_classical_guitar_052.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_053",
+      "old_filename": "v2/classical_guitar/classical_guitar_053.wav",
+      "filename": "classical_guitar/v2_classical_guitar_053.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_054",
+      "old_filename": "v2/classical_guitar/classical_guitar_054.wav",
+      "filename": "classical_guitar/v2_classical_guitar_054.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_055",
+      "old_filename": "v2/classical_guitar/classical_guitar_055.wav",
+      "filename": "classical_guitar/v2_classical_guitar_055.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_056",
+      "old_filename": "v2/classical_guitar/classical_guitar_056.wav",
+      "filename": "classical_guitar/v2_classical_guitar_056.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_057",
+      "old_filename": "v2/classical_guitar/classical_guitar_057.wav",
+      "filename": "classical_guitar/v2_classical_guitar_057.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_058",
+      "old_filename": "v2/classical_guitar/classical_guitar_058.wav",
+      "filename": "classical_guitar/v2_classical_guitar_058.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_059",
+      "old_filename": "v2/classical_guitar/classical_guitar_059.wav",
+      "filename": "classical_guitar/v2_classical_guitar_059.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_060",
+      "old_filename": "v2/classical_guitar/classical_guitar_060.wav",
+      "filename": "classical_guitar/v2_classical_guitar_060.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_061",
+      "old_filename": "v2/classical_guitar/classical_guitar_061.wav",
+      "filename": "classical_guitar/v2_classical_guitar_061.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_062",
+      "old_filename": "v2/classical_guitar/classical_guitar_062.wav",
+      "filename": "classical_guitar/v2_classical_guitar_062.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_063",
+      "old_filename": "v2/classical_guitar/classical_guitar_063.wav",
+      "filename": "classical_guitar/v2_classical_guitar_063.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_064",
+      "old_filename": "v2/classical_guitar/classical_guitar_064.wav",
+      "filename": "classical_guitar/v2_classical_guitar_064.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_065",
+      "old_filename": "v2/classical_guitar/classical_guitar_065.wav",
+      "filename": "classical_guitar/v2_classical_guitar_065.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_066",
+      "old_filename": "v2/classical_guitar/classical_guitar_066.wav",
+      "filename": "classical_guitar/v2_classical_guitar_066.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_067",
+      "old_filename": "v2/classical_guitar/classical_guitar_067.wav",
+      "filename": "classical_guitar/v2_classical_guitar_067.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_068",
+      "old_filename": "v2/classical_guitar/classical_guitar_068.wav",
+      "filename": "classical_guitar/v2_classical_guitar_068.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_069",
+      "old_filename": "v2/classical_guitar/classical_guitar_069.wav",
+      "filename": "classical_guitar/v2_classical_guitar_069.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_070",
+      "old_filename": "v2/classical_guitar/classical_guitar_070.wav",
+      "filename": "classical_guitar/v2_classical_guitar_070.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_071",
+      "old_filename": "v2/classical_guitar/classical_guitar_071.wav",
+      "filename": "classical_guitar/v2_classical_guitar_071.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_072",
+      "old_filename": "v2/classical_guitar/classical_guitar_072.wav",
+      "filename": "classical_guitar/v2_classical_guitar_072.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_073",
+      "old_filename": "v2/classical_guitar/classical_guitar_073.wav",
+      "filename": "classical_guitar/v2_classical_guitar_073.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_074",
+      "old_filename": "v2/classical_guitar/classical_guitar_074.wav",
+      "filename": "classical_guitar/v2_classical_guitar_074.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_075",
+      "old_filename": "v2/classical_guitar/classical_guitar_075.wav",
+      "filename": "classical_guitar/v2_classical_guitar_075.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_076",
+      "old_filename": "v2/classical_guitar/classical_guitar_076.wav",
+      "filename": "classical_guitar/v2_classical_guitar_076.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_077",
+      "old_filename": "v2/classical_guitar/classical_guitar_077.wav",
+      "filename": "classical_guitar/v2_classical_guitar_077.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_078",
+      "old_filename": "v2/classical_guitar/classical_guitar_078.wav",
+      "filename": "classical_guitar/v2_classical_guitar_078.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_079",
+      "old_filename": "v2/classical_guitar/classical_guitar_079.wav",
+      "filename": "classical_guitar/v2_classical_guitar_079.wav"
+    },
+    {
+      "clip_id": "v2_classical_guitar_080",
+      "old_filename": "v2/classical_guitar/classical_guitar_080.wav",
+      "filename": "classical_guitar/v2_classical_guitar_080.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_001",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_001.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_001.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_002",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_002.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_002.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_003",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_003.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_003.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_004",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_004.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_004.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_005",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_005.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_005.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_006",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_006.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_006.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_007",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_007.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_007.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_008",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_008.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_008.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_009",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_009.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_009.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_010",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_010.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_010.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_011",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_011.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_011.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_012",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_012.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_012.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_013",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_013.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_013.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_014",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_014.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_014.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_015",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_015.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_015.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_016",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_016.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_016.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_017",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_017.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_017.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_018",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_018.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_018.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_019",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_019.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_019.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_020",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_020.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_020.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_021",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_021.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_021.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_022",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_022.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_022.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_023",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_023.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_023.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_024",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_024.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_024.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_025",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_025.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_025.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_026",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_026.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_026.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_027",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_027.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_027.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_028",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_028.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_028.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_029",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_029.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_029.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_030",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_030.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_030.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_031",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_031.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_031.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_032",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_032.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_032.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_033",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_033.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_033.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_034",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_034.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_034.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_035",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_035.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_035.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_036",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_036.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_036.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_037",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_037.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_037.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_038",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_038.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_038.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_039",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_039.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_039.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_040",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_040.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_040.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_041",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_041.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_041.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_042",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_042.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_042.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_043",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_043.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_043.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_044",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_044.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_044.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_045",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_045.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_045.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_046",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_046.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_046.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_047",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_047.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_047.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_048",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_048.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_048.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_049",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_049.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_049.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_050",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_050.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_050.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_051",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_051.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_051.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_052",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_052.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_052.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_053",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_053.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_053.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_054",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_054.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_054.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_055",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_055.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_055.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_056",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_056.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_056.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_057",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_057.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_057.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_058",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_058.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_058.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_059",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_059.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_059.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_060",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_060.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_060.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_061",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_061.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_061.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_062",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_062.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_062.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_063",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_063.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_063.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_064",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_064.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_064.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_065",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_065.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_065.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_066",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_066.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_066.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_067",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_067.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_067.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_068",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_068.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_068.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_069",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_069.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_069.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_070",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_070.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_070.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_071",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_071.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_071.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_072",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_072.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_072.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_073",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_073.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_073.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_074",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_074.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_074.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_075",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_075.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_075.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_076",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_076.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_076.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_077",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_077.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_077.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_078",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_078.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_078.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_079",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_079.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_079.wav"
+    },
+    {
+      "clip_id": "v2_steel_string_acoustic_guitar_080",
+      "old_filename": "v2/steel_string_acoustic_guitar/steel_string_acoustic_guitar_080.wav",
+      "filename": "steel_string_acoustic_guitar/v2_steel_string_acoustic_guitar_080.wav"
+    },
+    {
+      "clip_id": "v2_harp_001",
+      "old_filename": "v2/harp/harp_001.wav",
+      "filename": "harp/v2_harp_001.wav"
+    },
+    {
+      "clip_id": "v2_harp_002",
+      "old_filename": "v2/harp/harp_002.wav",
+      "filename": "harp/v2_harp_002.wav"
+    },
+    {
+      "clip_id": "v2_harp_003",
+      "old_filename": "v2/harp/harp_003.wav",
+      "filename": "harp/v2_harp_003.wav"
+    },
+    {
+      "clip_id": "v2_harp_004",
+      "old_filename": "v2/harp/harp_004.wav",
+      "filename": "harp/v2_harp_004.wav"
+    },
+    {
+      "clip_id": "v2_harp_005",
+      "old_filename": "v2/harp/harp_005.wav",
+      "filename": "harp/v2_harp_005.wav"
+    },
+    {
+      "clip_id": "v2_harp_006",
+      "old_filename": "v2/harp/harp_006.wav",
+      "filename": "harp/v2_harp_006.wav"
+    },
+    {
+      "clip_id": "v2_harp_007",
+      "old_filename": "v2/harp/harp_007.wav",
+      "filename": "harp/v2_harp_007.wav"
+    },
+    {
+      "clip_id": "v2_harp_008",
+      "old_filename": "v2/harp/harp_008.wav",
+      "filename": "harp/v2_harp_008.wav"
+    },
+    {
+      "clip_id": "v2_harp_009",
+      "old_filename": "v2/harp/harp_009.wav",
+      "filename": "harp/v2_harp_009.wav"
+    },
+    {
+      "clip_id": "v2_harp_010",
+      "old_filename": "v2/harp/harp_010.wav",
+      "filename": "harp/v2_harp_010.wav"
+    },
+    {
+      "clip_id": "v2_harp_011",
+      "old_filename": "v2/harp/harp_011.wav",
+      "filename": "harp/v2_harp_011.wav"
+    },
+    {
+      "clip_id": "v2_harp_012",
+      "old_filename": "v2/harp/harp_012.wav",
+      "filename": "harp/v2_harp_012.wav"
+    },
+    {
+      "clip_id": "v2_harp_013",
+      "old_filename": "v2/harp/harp_013.wav",
+      "filename": "harp/v2_harp_013.wav"
+    },
+    {
+      "clip_id": "v2_harp_014",
+      "old_filename": "v2/harp/harp_014.wav",
+      "filename": "harp/v2_harp_014.wav"
+    },
+    {
+      "clip_id": "v2_harp_015",
+      "old_filename": "v2/harp/harp_015.wav",
+      "filename": "harp/v2_harp_015.wav"
+    },
+    {
+      "clip_id": "v2_harp_016",
+      "old_filename": "v2/harp/harp_016.wav",
+      "filename": "harp/v2_harp_016.wav"
+    },
+    {
+      "clip_id": "v2_harp_017",
+      "old_filename": "v2/harp/harp_017.wav",
+      "filename": "harp/v2_harp_017.wav"
+    },
+    {
+      "clip_id": "v2_harp_018",
+      "old_filename": "v2/harp/harp_018.wav",
+      "filename": "harp/v2_harp_018.wav"
+    },
+    {
+      "clip_id": "v2_harp_019",
+      "old_filename": "v2/harp/harp_019.wav",
+      "filename": "harp/v2_harp_019.wav"
+    },
+    {
+      "clip_id": "v2_harp_020",
+      "old_filename": "v2/harp/harp_020.wav",
+      "filename": "harp/v2_harp_020.wav"
+    },
+    {
+      "clip_id": "v2_harp_021",
+      "old_filename": "v2/harp/harp_021.wav",
+      "filename": "harp/v2_harp_021.wav"
+    },
+    {
+      "clip_id": "v2_harp_022",
+      "old_filename": "v2/harp/harp_022.wav",
+      "filename": "harp/v2_harp_022.wav"
+    },
+    {
+      "clip_id": "v2_harp_023",
+      "old_filename": "v2/harp/harp_023.wav",
+      "filename": "harp/v2_harp_023.wav"
+    },
+    {
+      "clip_id": "v2_harp_024",
+      "old_filename": "v2/harp/harp_024.wav",
+      "filename": "harp/v2_harp_024.wav"
+    },
+    {
+      "clip_id": "v2_harp_025",
+      "old_filename": "v2/harp/harp_025.wav",
+      "filename": "harp/v2_harp_025.wav"
+    },
+    {
+      "clip_id": "v2_harp_026",
+      "old_filename": "v2/harp/harp_026.wav",
+      "filename": "harp/v2_harp_026.wav"
+    },
+    {
+      "clip_id": "v2_harp_027",
+      "old_filename": "v2/harp/harp_027.wav",
+      "filename": "harp/v2_harp_027.wav"
+    },
+    {
+      "clip_id": "v2_harp_028",
+      "old_filename": "v2/harp/harp_028.wav",
+      "filename": "harp/v2_harp_028.wav"
+    },
+    {
+      "clip_id": "v2_harp_029",
+      "old_filename": "v2/harp/harp_029.wav",
+      "filename": "harp/v2_harp_029.wav"
+    },
+    {
+      "clip_id": "v2_harp_030",
+      "old_filename": "v2/harp/harp_030.wav",
+      "filename": "harp/v2_harp_030.wav"
+    },
+    {
+      "clip_id": "v2_harp_031",
+      "old_filename": "v2/harp/harp_031.wav",
+      "filename": "harp/v2_harp_031.wav"
+    },
+    {
+      "clip_id": "v2_harp_032",
+      "old_filename": "v2/harp/harp_032.wav",
+      "filename": "harp/v2_harp_032.wav"
+    },
+    {
+      "clip_id": "v2_harp_033",
+      "old_filename": "v2/harp/harp_033.wav",
+      "filename": "harp/v2_harp_033.wav"
+    },
+    {
+      "clip_id": "v2_harp_034",
+      "old_filename": "v2/harp/harp_034.wav",
+      "filename": "harp/v2_harp_034.wav"
+    },
+    {
+      "clip_id": "v2_harp_035",
+      "old_filename": "v2/harp/harp_035.wav",
+      "filename": "harp/v2_harp_035.wav"
+    },
+    {
+      "clip_id": "v2_harp_036",
+      "old_filename": "v2/harp/harp_036.wav",
+      "filename": "harp/v2_harp_036.wav"
+    },
+    {
+      "clip_id": "v2_harp_037",
+      "old_filename": "v2/harp/harp_037.wav",
+      "filename": "harp/v2_harp_037.wav"
+    },
+    {
+      "clip_id": "v2_harp_038",
+      "old_filename": "v2/harp/harp_038.wav",
+      "filename": "harp/v2_harp_038.wav"
+    },
+    {
+      "clip_id": "v2_harp_039",
+      "old_filename": "v2/harp/harp_039.wav",
+      "filename": "harp/v2_harp_039.wav"
+    },
+    {
+      "clip_id": "v2_harp_040",
+      "old_filename": "v2/harp/harp_040.wav",
+      "filename": "harp/v2_harp_040.wav"
+    },
+    {
+      "clip_id": "v2_harp_041",
+      "old_filename": "v2/harp/harp_041.wav",
+      "filename": "harp/v2_harp_041.wav"
+    },
+    {
+      "clip_id": "v2_harp_042",
+      "old_filename": "v2/harp/harp_042.wav",
+      "filename": "harp/v2_harp_042.wav"
+    },
+    {
+      "clip_id": "v2_harp_043",
+      "old_filename": "v2/harp/harp_043.wav",
+      "filename": "harp/v2_harp_043.wav"
+    },
+    {
+      "clip_id": "v2_harp_044",
+      "old_filename": "v2/harp/harp_044.wav",
+      "filename": "harp/v2_harp_044.wav"
+    },
+    {
+      "clip_id": "v2_harp_045",
+      "old_filename": "v2/harp/harp_045.wav",
+      "filename": "harp/v2_harp_045.wav"
+    },
+    {
+      "clip_id": "v2_harp_046",
+      "old_filename": "v2/harp/harp_046.wav",
+      "filename": "harp/v2_harp_046.wav"
+    },
+    {
+      "clip_id": "v2_harp_047",
+      "old_filename": "v2/harp/harp_047.wav",
+      "filename": "harp/v2_harp_047.wav"
+    },
+    {
+      "clip_id": "v2_harp_048",
+      "old_filename": "v2/harp/harp_048.wav",
+      "filename": "harp/v2_harp_048.wav"
+    },
+    {
+      "clip_id": "v2_harp_049",
+      "old_filename": "v2/harp/harp_049.wav",
+      "filename": "harp/v2_harp_049.wav"
+    },
+    {
+      "clip_id": "v2_harp_050",
+      "old_filename": "v2/harp/harp_050.wav",
+      "filename": "harp/v2_harp_050.wav"
+    },
+    {
+      "clip_id": "v2_harp_051",
+      "old_filename": "v2/harp/harp_051.wav",
+      "filename": "harp/v2_harp_051.wav"
+    },
+    {
+      "clip_id": "v2_harp_052",
+      "old_filename": "v2/harp/harp_052.wav",
+      "filename": "harp/v2_harp_052.wav"
+    },
+    {
+      "clip_id": "v2_harp_053",
+      "old_filename": "v2/harp/harp_053.wav",
+      "filename": "harp/v2_harp_053.wav"
+    },
+    {
+      "clip_id": "v2_harp_054",
+      "old_filename": "v2/harp/harp_054.wav",
+      "filename": "harp/v2_harp_054.wav"
+    },
+    {
+      "clip_id": "v2_harp_055",
+      "old_filename": "v2/harp/harp_055.wav",
+      "filename": "harp/v2_harp_055.wav"
+    },
+    {
+      "clip_id": "v2_harp_056",
+      "old_filename": "v2/harp/harp_056.wav",
+      "filename": "harp/v2_harp_056.wav"
+    },
+    {
+      "clip_id": "v2_harp_057",
+      "old_filename": "v2/harp/harp_057.wav",
+      "filename": "harp/v2_harp_057.wav"
+    },
+    {
+      "clip_id": "v2_harp_058",
+      "old_filename": "v2/harp/harp_058.wav",
+      "filename": "harp/v2_harp_058.wav"
+    },
+    {
+      "clip_id": "v2_harp_059",
+      "old_filename": "v2/harp/harp_059.wav",
+      "filename": "harp/v2_harp_059.wav"
+    },
+    {
+      "clip_id": "v2_harp_060",
+      "old_filename": "v2/harp/harp_060.wav",
+      "filename": "harp/v2_harp_060.wav"
+    },
+    {
+      "clip_id": "v2_harp_061",
+      "old_filename": "v2/harp/harp_061.wav",
+      "filename": "harp/v2_harp_061.wav"
+    },
+    {
+      "clip_id": "v2_harp_062",
+      "old_filename": "v2/harp/harp_062.wav",
+      "filename": "harp/v2_harp_062.wav"
+    },
+    {
+      "clip_id": "v2_harp_063",
+      "old_filename": "v2/harp/harp_063.wav",
+      "filename": "harp/v2_harp_063.wav"
+    },
+    {
+      "clip_id": "v2_harp_064",
+      "old_filename": "v2/harp/harp_064.wav",
+      "filename": "harp/v2_harp_064.wav"
+    },
+    {
+      "clip_id": "v2_harp_065",
+      "old_filename": "v2/harp/harp_065.wav",
+      "filename": "harp/v2_harp_065.wav"
+    },
+    {
+      "clip_id": "v2_harp_066",
+      "old_filename": "v2/harp/harp_066.wav",
+      "filename": "harp/v2_harp_066.wav"
+    },
+    {
+      "clip_id": "v2_harp_067",
+      "old_filename": "v2/harp/harp_067.wav",
+      "filename": "harp/v2_harp_067.wav"
+    },
+    {
+      "clip_id": "v2_harp_068",
+      "old_filename": "v2/harp/harp_068.wav",
+      "filename": "harp/v2_harp_068.wav"
+    },
+    {
+      "clip_id": "v2_harp_069",
+      "old_filename": "v2/harp/harp_069.wav",
+      "filename": "harp/v2_harp_069.wav"
+    },
+    {
+      "clip_id": "v2_harp_070",
+      "old_filename": "v2/harp/harp_070.wav",
+      "filename": "harp/v2_harp_070.wav"
+    },
+    {
+      "clip_id": "v2_harp_071",
+      "old_filename": "v2/harp/harp_071.wav",
+      "filename": "harp/v2_harp_071.wav"
+    },
+    {
+      "clip_id": "v2_harp_072",
+      "old_filename": "v2/harp/harp_072.wav",
+      "filename": "harp/v2_harp_072.wav"
+    },
+    {
+      "clip_id": "v2_harp_073",
+      "old_filename": "v2/harp/harp_073.wav",
+      "filename": "harp/v2_harp_073.wav"
+    },
+    {
+      "clip_id": "v2_harp_074",
+      "old_filename": "v2/harp/harp_074.wav",
+      "filename": "harp/v2_harp_074.wav"
+    },
+    {
+      "clip_id": "v2_harp_075",
+      "old_filename": "v2/harp/harp_075.wav",
+      "filename": "harp/v2_harp_075.wav"
+    },
+    {
+      "clip_id": "v2_harp_076",
+      "old_filename": "v2/harp/harp_076.wav",
+      "filename": "harp/v2_harp_076.wav"
+    },
+    {
+      "clip_id": "v2_harp_077",
+      "old_filename": "v2/harp/harp_077.wav",
+      "filename": "harp/v2_harp_077.wav"
+    },
+    {
+      "clip_id": "v2_harp_078",
+      "old_filename": "v2/harp/harp_078.wav",
+      "filename": "harp/v2_harp_078.wav"
+    },
+    {
+      "clip_id": "v2_harp_079",
+      "old_filename": "v2/harp/harp_079.wav",
+      "filename": "harp/v2_harp_079.wav"
+    },
+    {
+      "clip_id": "v2_harp_080",
+      "old_filename": "v2/harp/harp_080.wav",
+      "filename": "harp/v2_harp_080.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_001",
+      "old_filename": "v2/mandolin/mandolin_001.wav",
+      "filename": "mandolin/v2_mandolin_001.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_002",
+      "old_filename": "v2/mandolin/mandolin_002.wav",
+      "filename": "mandolin/v2_mandolin_002.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_003",
+      "old_filename": "v2/mandolin/mandolin_003.wav",
+      "filename": "mandolin/v2_mandolin_003.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_004",
+      "old_filename": "v2/mandolin/mandolin_004.wav",
+      "filename": "mandolin/v2_mandolin_004.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_005",
+      "old_filename": "v2/mandolin/mandolin_005.wav",
+      "filename": "mandolin/v2_mandolin_005.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_006",
+      "old_filename": "v2/mandolin/mandolin_006.wav",
+      "filename": "mandolin/v2_mandolin_006.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_007",
+      "old_filename": "v2/mandolin/mandolin_007.wav",
+      "filename": "mandolin/v2_mandolin_007.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_008",
+      "old_filename": "v2/mandolin/mandolin_008.wav",
+      "filename": "mandolin/v2_mandolin_008.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_009",
+      "old_filename": "v2/mandolin/mandolin_009.wav",
+      "filename": "mandolin/v2_mandolin_009.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_010",
+      "old_filename": "v2/mandolin/mandolin_010.wav",
+      "filename": "mandolin/v2_mandolin_010.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_011",
+      "old_filename": "v2/mandolin/mandolin_011.wav",
+      "filename": "mandolin/v2_mandolin_011.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_012",
+      "old_filename": "v2/mandolin/mandolin_012.wav",
+      "filename": "mandolin/v2_mandolin_012.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_013",
+      "old_filename": "v2/mandolin/mandolin_013.wav",
+      "filename": "mandolin/v2_mandolin_013.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_014",
+      "old_filename": "v2/mandolin/mandolin_014.wav",
+      "filename": "mandolin/v2_mandolin_014.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_015",
+      "old_filename": "v2/mandolin/mandolin_015.wav",
+      "filename": "mandolin/v2_mandolin_015.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_016",
+      "old_filename": "v2/mandolin/mandolin_016.wav",
+      "filename": "mandolin/v2_mandolin_016.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_017",
+      "old_filename": "v2/mandolin/mandolin_017.wav",
+      "filename": "mandolin/v2_mandolin_017.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_018",
+      "old_filename": "v2/mandolin/mandolin_018.wav",
+      "filename": "mandolin/v2_mandolin_018.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_019",
+      "old_filename": "v2/mandolin/mandolin_019.wav",
+      "filename": "mandolin/v2_mandolin_019.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_020",
+      "old_filename": "v2/mandolin/mandolin_020.wav",
+      "filename": "mandolin/v2_mandolin_020.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_021",
+      "old_filename": "v2/mandolin/mandolin_021.wav",
+      "filename": "mandolin/v2_mandolin_021.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_022",
+      "old_filename": "v2/mandolin/mandolin_022.wav",
+      "filename": "mandolin/v2_mandolin_022.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_023",
+      "old_filename": "v2/mandolin/mandolin_023.wav",
+      "filename": "mandolin/v2_mandolin_023.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_024",
+      "old_filename": "v2/mandolin/mandolin_024.wav",
+      "filename": "mandolin/v2_mandolin_024.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_025",
+      "old_filename": "v2/mandolin/mandolin_025.wav",
+      "filename": "mandolin/v2_mandolin_025.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_026",
+      "old_filename": "v2/mandolin/mandolin_026.wav",
+      "filename": "mandolin/v2_mandolin_026.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_027",
+      "old_filename": "v2/mandolin/mandolin_027.wav",
+      "filename": "mandolin/v2_mandolin_027.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_028",
+      "old_filename": "v2/mandolin/mandolin_028.wav",
+      "filename": "mandolin/v2_mandolin_028.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_029",
+      "old_filename": "v2/mandolin/mandolin_029.wav",
+      "filename": "mandolin/v2_mandolin_029.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_030",
+      "old_filename": "v2/mandolin/mandolin_030.wav",
+      "filename": "mandolin/v2_mandolin_030.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_031",
+      "old_filename": "v2/mandolin/mandolin_031.wav",
+      "filename": "mandolin/v2_mandolin_031.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_032",
+      "old_filename": "v2/mandolin/mandolin_032.wav",
+      "filename": "mandolin/v2_mandolin_032.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_033",
+      "old_filename": "v2/mandolin/mandolin_033.wav",
+      "filename": "mandolin/v2_mandolin_033.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_034",
+      "old_filename": "v2/mandolin/mandolin_034.wav",
+      "filename": "mandolin/v2_mandolin_034.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_035",
+      "old_filename": "v2/mandolin/mandolin_035.wav",
+      "filename": "mandolin/v2_mandolin_035.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_036",
+      "old_filename": "v2/mandolin/mandolin_036.wav",
+      "filename": "mandolin/v2_mandolin_036.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_037",
+      "old_filename": "v2/mandolin/mandolin_037.wav",
+      "filename": "mandolin/v2_mandolin_037.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_038",
+      "old_filename": "v2/mandolin/mandolin_038.wav",
+      "filename": "mandolin/v2_mandolin_038.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_039",
+      "old_filename": "v2/mandolin/mandolin_039.wav",
+      "filename": "mandolin/v2_mandolin_039.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_040",
+      "old_filename": "v2/mandolin/mandolin_040.wav",
+      "filename": "mandolin/v2_mandolin_040.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_041",
+      "old_filename": "v2/mandolin/mandolin_041.wav",
+      "filename": "mandolin/v2_mandolin_041.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_042",
+      "old_filename": "v2/mandolin/mandolin_042.wav",
+      "filename": "mandolin/v2_mandolin_042.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_043",
+      "old_filename": "v2/mandolin/mandolin_043.wav",
+      "filename": "mandolin/v2_mandolin_043.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_044",
+      "old_filename": "v2/mandolin/mandolin_044.wav",
+      "filename": "mandolin/v2_mandolin_044.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_045",
+      "old_filename": "v2/mandolin/mandolin_045.wav",
+      "filename": "mandolin/v2_mandolin_045.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_046",
+      "old_filename": "v2/mandolin/mandolin_046.wav",
+      "filename": "mandolin/v2_mandolin_046.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_047",
+      "old_filename": "v2/mandolin/mandolin_047.wav",
+      "filename": "mandolin/v2_mandolin_047.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_048",
+      "old_filename": "v2/mandolin/mandolin_048.wav",
+      "filename": "mandolin/v2_mandolin_048.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_049",
+      "old_filename": "v2/mandolin/mandolin_049.wav",
+      "filename": "mandolin/v2_mandolin_049.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_050",
+      "old_filename": "v2/mandolin/mandolin_050.wav",
+      "filename": "mandolin/v2_mandolin_050.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_051",
+      "old_filename": "v2/mandolin/mandolin_051.wav",
+      "filename": "mandolin/v2_mandolin_051.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_052",
+      "old_filename": "v2/mandolin/mandolin_052.wav",
+      "filename": "mandolin/v2_mandolin_052.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_053",
+      "old_filename": "v2/mandolin/mandolin_053.wav",
+      "filename": "mandolin/v2_mandolin_053.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_054",
+      "old_filename": "v2/mandolin/mandolin_054.wav",
+      "filename": "mandolin/v2_mandolin_054.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_055",
+      "old_filename": "v2/mandolin/mandolin_055.wav",
+      "filename": "mandolin/v2_mandolin_055.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_056",
+      "old_filename": "v2/mandolin/mandolin_056.wav",
+      "filename": "mandolin/v2_mandolin_056.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_057",
+      "old_filename": "v2/mandolin/mandolin_057.wav",
+      "filename": "mandolin/v2_mandolin_057.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_058",
+      "old_filename": "v2/mandolin/mandolin_058.wav",
+      "filename": "mandolin/v2_mandolin_058.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_059",
+      "old_filename": "v2/mandolin/mandolin_059.wav",
+      "filename": "mandolin/v2_mandolin_059.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_060",
+      "old_filename": "v2/mandolin/mandolin_060.wav",
+      "filename": "mandolin/v2_mandolin_060.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_061",
+      "old_filename": "v2/mandolin/mandolin_061.wav",
+      "filename": "mandolin/v2_mandolin_061.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_062",
+      "old_filename": "v2/mandolin/mandolin_062.wav",
+      "filename": "mandolin/v2_mandolin_062.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_063",
+      "old_filename": "v2/mandolin/mandolin_063.wav",
+      "filename": "mandolin/v2_mandolin_063.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_064",
+      "old_filename": "v2/mandolin/mandolin_064.wav",
+      "filename": "mandolin/v2_mandolin_064.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_065",
+      "old_filename": "v2/mandolin/mandolin_065.wav",
+      "filename": "mandolin/v2_mandolin_065.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_066",
+      "old_filename": "v2/mandolin/mandolin_066.wav",
+      "filename": "mandolin/v2_mandolin_066.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_067",
+      "old_filename": "v2/mandolin/mandolin_067.wav",
+      "filename": "mandolin/v2_mandolin_067.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_068",
+      "old_filename": "v2/mandolin/mandolin_068.wav",
+      "filename": "mandolin/v2_mandolin_068.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_069",
+      "old_filename": "v2/mandolin/mandolin_069.wav",
+      "filename": "mandolin/v2_mandolin_069.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_070",
+      "old_filename": "v2/mandolin/mandolin_070.wav",
+      "filename": "mandolin/v2_mandolin_070.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_071",
+      "old_filename": "v2/mandolin/mandolin_071.wav",
+      "filename": "mandolin/v2_mandolin_071.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_072",
+      "old_filename": "v2/mandolin/mandolin_072.wav",
+      "filename": "mandolin/v2_mandolin_072.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_073",
+      "old_filename": "v2/mandolin/mandolin_073.wav",
+      "filename": "mandolin/v2_mandolin_073.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_074",
+      "old_filename": "v2/mandolin/mandolin_074.wav",
+      "filename": "mandolin/v2_mandolin_074.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_075",
+      "old_filename": "v2/mandolin/mandolin_075.wav",
+      "filename": "mandolin/v2_mandolin_075.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_076",
+      "old_filename": "v2/mandolin/mandolin_076.wav",
+      "filename": "mandolin/v2_mandolin_076.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_077",
+      "old_filename": "v2/mandolin/mandolin_077.wav",
+      "filename": "mandolin/v2_mandolin_077.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_078",
+      "old_filename": "v2/mandolin/mandolin_078.wav",
+      "filename": "mandolin/v2_mandolin_078.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_079",
+      "old_filename": "v2/mandolin/mandolin_079.wav",
+      "filename": "mandolin/v2_mandolin_079.wav"
+    },
+    {
+      "clip_id": "v2_mandolin_080",
+      "old_filename": "v2/mandolin/mandolin_080.wav",
+      "filename": "mandolin/v2_mandolin_080.wav"
+    }
+  ]
+}

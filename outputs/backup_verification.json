@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "method": "MySQL connection-local temporary tables; permanent project tables are never overwritten.",
+  "tables": {
+    "audio_clips": {
+      "expected": 1280,
+      "restored": 1280
+    },
+    "features": {
+      "expected": 5120,
+      "restored": 5120
+    },
+    "features_norm": {
+      "expected": 5120,
+      "restored": 5120
+    },
+    "acoustic_summary": {
+      "expected": 1280,
+      "restored": 1280
+    },
+    "norm_stats": {
+      "expected": 55,
+      "restored": 55
+    },
+    "feature_meta": {
+      "expected": 55,
+      "restored": 55
+    },
+    "index_state": {
+      "expected": 1,
+      "restored": 1
+    },
+    "query_log": {
+      "expected": 74,
+      "restored": 74
+    }
+  },
+  "index_version": "d26f1d16069844af9374fa8a45782085",
+  "vectors_compared": 10240
+}

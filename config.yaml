@@ -1,0 +1,41 @@
+project: cbar_strings
+audio:
+  sample_rate: 22050
+  n_fft: 2048
+  hop_length: 512
+  window: hann
+  n_mfcc: 13
+  n_mels: 128
+  n_chroma: 12
+  roll_percent: 0.85
+  contrast_bands: 6
+  contrast_quantile: 0.02
+  remove_dc: true
+  min_query_seconds: 1.0
+  max_query_seconds: 60.0
+  max_upload_mb: 32
+  min_rms: 1.0e-05
+dataset:
+  metadata: data/metadata.csv
+  audio_dir: data/audio
+  external_dir: data/eval_external
+  min_seconds: 7.0
+  max_seconds: 10.0
+  min_files: 500
+  expected_files: 1280
+search:
+  metric: manhattan
+  scale: dimension
+  weights:
+    timbre: 0.5
+    pitch: 0.05
+    spectral: 0.35
+    energy: 0.1
+  top_k: 5
+evaluation:
+  seed: 42
+  perturb_per_class: 10
+  snr_db: 25
+  folds: 5
+paths:
+  outputs: outputs

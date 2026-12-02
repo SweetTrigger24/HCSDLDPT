@@ -1,0 +1,20 @@
+{
+  "pair": [
+    "harp_072",
+    "harp_073"
+  ],
+  "same_source_id": "fV3SiOEiHRQ",
+  "overlap_after_alignment_sec": 8.39047619047619,
+  "alignment_lag_sec": 0.10952380952380952,
+  "cosine_per_full_second": [
+    0.9963832875819887,
+    0.9993829956399566,
+    0.9988914175645824,
+    0.9985201721221613,
+    0.9983669747838902,
+    0.9983266271853999,
+    0.9988651320379079,
+    0.8747846091530097
+  ],
+  "interpretation": "Very similar aligned waveforms over most of the shorter clip. Review or replace one clip; different source timestamps do not prove independent audio content."
+}

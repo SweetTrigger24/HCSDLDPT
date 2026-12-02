@@ -1,0 +1,13 @@
+{
+  "index_version": "d26f1d16069844af9374fa8a45782085",
+  "exact_signal_duplicates": 0,
+  "feature_threshold": 0.995,
+  "feature_pairs_above_threshold": [],
+  "replaced_pair_waveform_check": {
+    "waveform_abs_cosine": 0.24034723174312897,
+    "lag_sec": 1.919954648526077,
+    "overlap_sec": 6.580045351473923
+  },
+  "scope": "Feature cosine flags are diagnostics, not proof of duplication or solo content.",
+  "path_only_revalidated_from_index_version": "7e6d3f9d2e724ce3a0ffc3eda4e47f5d"
+}

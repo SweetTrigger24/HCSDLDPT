@@ -1,0 +1,4508 @@
+{
+  "passed": true,
+  "total_clips": 640,
+  "per_instrument": {
+    "violin": 80,
+    "viola": 80,
+    "cello": 80,
+    "double_bass": 80,
+    "classical_guitar": 80,
+    "steel_string_acoustic_guitar": 80,
+    "harp": 80,
+    "mandolin": 80
+  },
+  "unique_recordings": 157,
+  "duration_range_sec": [
+    7.499954648526077,
+    9.5
+  ],
+  "audio_bytes": 240240856,
+  "errors": [],
+  "warnings": [
+    "Đoạn chồng lấn 3.41s: cello_005 và cello_006",
+    "Đoạn chồng lấn 5.32s: cello_008 và cello_009"
+  ],
+  "files": [
+    {
+      "clip_id": "violin_001",
+      "filename": "violin/violin_001.wav",
+      "sha256_file": "66ca5e97ccbbbcf553c236da190b3681e93465bb8641abd8dba630aeaabc40ef",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "violin_002",
+      "filename": "violin/violin_002.wav",
+      "sha256_file": "61696523aafebc881f2e58090595ebc189f3c093a49541f352f9844bc8d218e3",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "violin_003",
+      "filename": "violin/violin_003.wav",
+      "sha256_file": "068c3307f6ac9089c716aad6c65a949792f6b64655e5272cdd54fc2d464ebf48",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "violin_004",
+      "filename": "violin/violin_004.wav",
+      "sha256_file": "6fa66cdcb59f08fac9a77157cbf6d1281da04db47e643701c2e1e69ec185867b",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "violin_005",
+      "filename": "violin/violin_005.wav",
+      "sha256_file": "71d38ceba1f78c897754aac143421b1d424f795d5fe8d04f1e11c2fd67a64f03",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "violin_006",
+      "filename": "violin/violin_006.wav",
+      "sha256_file": "2e856ff24387edd1aa9b09f417173c2dab883447703b89d5e1dd3fe9c1ca5efc",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "violin_007",
+      "filename": "violin/violin_007.wav",
+      "sha256_file": "121b56271521ba9b4fbaa4706898fa2e742603be2a0a2d047223de26344892d9",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "violin_008",
+      "filename": "violin/violin_008.wav",
+      "sha256_file": "4c5eff721c6ea6fb2aa3f0eaef7b3ec62ffcdb91e993cb9e8d631b514c575ad3",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "violin_009",
+      "filename": "violin/violin_009.wav",
+      "sha256_file": "6687a1e98ba9b47d41c35407eb97e35576e779c53a5b30fae8485b7be5fe97b3",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "violin_010",
+      "filename": "violin/violin_010.wav",
+      "sha256_file": "76216283e6f12f30e118e761a6dc67332ea42ade53a919547c3f5480b6e888f9",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "violin_011",
+      "filename": "violin/violin_011.wav",
+      "sha256_file": "4553160f329fdc458475f24fc6f9efcfcaf3b697e7988cae838b6489a5c8826f",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "violin_012",
+      "filename": "violin/violin_012.wav",
+      "sha256_file": "6024324dcb05e8ba1ddc39dcab97f7524cf4fec5e9066b02b777496e2192fcad",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "violin_013",
+      "filename": "violin/violin_013.wav",
+      "sha256_file": "6b7a3ba32db91967a385e4746738ccabd38eb343189073eb0492f9cc93e393c2",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "violin_014",
+      "filename": "violin/violin_014.wav",
+      "sha256_file": "45dc0dd5881d3082d32bcb8ab7683296e3a508f608bdc9910dfd18ac02893e59",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "violin_015",
+      "filename": "violin/violin_015.wav",
+      "sha256_file": "98b23f4336dddaee43dba43b9b282a8b68efe37e295c476239d5baaa8b35492d",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "violin_016",
+      "filename": "violin/violin_016.wav",
+      "sha256_file": "9caad750f380748ce5ae93a0e706ed84881bb8e2bdeb9a2f3d5b47431ee12b87",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "violin_017",
+      "filename": "violin/violin_017.wav",
+      "sha256_file": "f4c32563bca3174755615495f3ac601564a1329e13c9fdc9e3576ed92938e255",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "violin_018",
+      "filename": "violin/violin_018.wav",
+      "sha256_file": "038af87004709e384539473176900e1f1880eda9f3a8e95ac957b4411cdd1519",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "violin_019",
+      "filename": "violin/violin_019.wav",
+      "sha256_file": "ce648ae628d2022500e7caf36f6e429167d79e8d4ab5c7c9268d6e2b5eebbcc6",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "violin_020",
+      "filename": "violin/violin_020.wav",
+      "sha256_file": "5cbf9c2e033ce7e72f28479286066fe499921802689452561661f50f9b8c3823",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "violin_021",
+      "filename": "violin/violin_021.wav",
+      "sha256_file": "371e7c780fb01621e398fb8b483a1adc224da3363130780198730f623832545b",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "violin_022",
+      "filename": "violin/violin_022.wav",
+      "sha256_file": "1eddcca0e77d44ba0ba33a517efebd6b5f625981022e5d1912f6bfb06645b4bc",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "violin_023",
+      "filename": "violin/violin_023.wav",
+      "sha256_file": "91bd699ad69066ef5f58597d79478cd3dccc5a74dc09839f0c984e08803440c6",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "violin_024",
+      "filename": "violin/violin_024.wav",
+      "sha256_file": "2029240a9f4661209230460ff45f5a16911b9d9bb03e024c2e4fd21c6f62623c",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "violin_025",
+      "filename": "violin/violin_025.wav",
+      "sha256_file": "69da18cc9535f2f4a3471271e86241b4c10696a2237afd3e5959565ee9657558",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "violin_026",
+      "filename": "violin/violin_026.wav",
+      "sha256_file": "c5328e9018be4c856f4dfcb0737cc1f59825e004493e9f34c0e7da5c77b7cd2c",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "violin_027",
+      "filename": "violin/violin_027.wav",
+      "sha256_file": "a4d84d089a01381606a2512e1af847a99755ffcdd752151cd6c5982d2d6452ff",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "violin_028",
+      "filename": "violin/violin_028.wav",
+      "sha256_file": "db8df9bc96b38d5eebd0a803ac36bc3dbea2f1b1eb4521be5e847c4a02d14769",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "violin_029",
+      "filename": "violin/violin_029.wav",
+      "sha256_file": "809706e710fdb3feb9d39b817aef69ac40ac4ea3df285677b1d0f9f424c4b270",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "violin_030",
+      "filename": "violin/violin_030.wav",
+      "sha256_file": "2cb9f26f441980d16c97714545d08b58ff4521f867aa97abee7d0e1372e78cf1",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "violin_031",
+      "filename": "violin/violin_031.wav",
+      "sha256_file": "232a607e97a6bbfd99ef573c292b12692d827bc95baeb3609edefcd884fefb70",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "violin_032",
+      "filename": "violin/violin_032.wav",
+      "sha256_file": "99a4f1d6fa4c7de735c0ce14afcc4bd5a425e4e5543685ba4d41d344ef7cf6b0",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "violin_033",
+      "filename": "violin/violin_033.wav",
+      "sha256_file": "55cea52aa9f90fda340059c360ec3bdb1b2e72f3eefb419d3e48743921368f46",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "violin_034",
+      "filename": "violin/violin_034.wav",
+      "sha256_file": "c8cd8f51a35d2527beaf6f0e999735953db9d845cd63c3167f2bada95d234f6c",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "violin_035",
+      "filename": "violin/violin_035.wav",
+      "sha256_file": "194431389f0a20d9e4a03647ece92f8c7e1765a54e31e0efebafcb3f0f475693",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "violin_036",
+      "filename": "violin/violin_036.wav",
+      "sha256_file": "3eaf7e1996ed4558832d7cfba1b75b5a2bfd826144a076b69c50d0d5e2c7c6d8",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "violin_037",
+      "filename": "violin/violin_037.wav",
+      "sha256_file": "e7a4f414eb093d9b8f43953e6dc667a5d4ebee575dfa5a84935ca7ea1826a20b",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "violin_038",
+      "filename": "violin/violin_038.wav",
+      "sha256_file": "846ed1c77654a2bec91ce3184fc1c5fca8fa02c6cac397aabf6138722732e2a8",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "violin_039",
+      "filename": "violin/violin_039.wav",
+      "sha256_file": "a935232b459bac0d36f4e34911a24a7fea730d6c3a7870dde535354f78cb9e05",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "violin_040",
+      "filename": "violin/violin_040.wav",
+      "sha256_file": "741bb975f66e499adb374d93f8ca9424c907832a7710e1f551bb0a3aa996bc8a",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "violin_041",
+      "filename": "violin/violin_041.wav",
+      "sha256_file": "5c706fe2dbdb57af2d0765d08c590c83a420092c5432234bd0f0eb5af818f6f1",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "violin_042",
+      "filename": "violin/violin_042.wav",
+      "sha256_file": "6ef11defa0b350ef7a64db387384417466bef0d72442729137e0d5c8e6c4ff11",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "violin_043",
+      "filename": "violin/violin_043.wav",
+      "sha256_file": "b81bf74139b9ce859b83f036591baf468c18c127f517d7065ac584d1c4e41087",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "violin_044",
+      "filename": "violin/violin_044.wav",
+      "sha256_file": "1bbb50dd224a7be492a3baaa5782c610cc6c5ccf30b8fb045ac93b528c46e2ab",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "violin_045",
+      "filename": "violin/violin_045.wav",
+      "sha256_file": "a3063178978665a84c397fd290af4a394a4cb45cdc86bb901c293c0c14578441",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "violin_046",
+      "filename": "violin/violin_046.wav",
+      "sha256_file": "6b1abc186f80ef5d07535494d9d8c8beb88d50763714269f010b821c415c2237",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "violin_047",
+      "filename": "violin/violin_047.wav",
+      "sha256_file": "e0f0b760f7a9eed4a9604d18c7d7f5e5efe800f957f8db59186abc25c18183ac",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "violin_048",
+      "filename": "violin/violin_048.wav",
+      "sha256_file": "fe567b634c635e74ec0fd07467e0ed71c3b9f0b4f8c8d41e6f99dbcc0b7c5c9e",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "violin_049",
+      "filename": "violin/violin_049.wav",
+      "sha256_file": "24848446088fcd1f5a4b52a421eb446fecb68e58259492d6fff69e5a48912876",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "violin_050",
+      "filename": "violin/violin_050.wav",
+      "sha256_file": "ca5466ab06e12746046004c6786d965a8ae7b773f715ece8371eadec1f9fdeae",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "violin_051",
+      "filename": "violin/violin_051.wav",
+      "sha256_file": "4c58b404365c4429dd6911907d13c381ce371d9d4f2348ffaaae55a7fbeeeb6c",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "violin_052",
+      "filename": "violin/violin_052.wav",
+      "sha256_file": "c8937f31e482d56805e649019f67ac5d4b170de01d1d39af22cf5c6789b22cba",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "violin_053",
+      "filename": "violin/violin_053.wav",
+      "sha256_file": "236900856fcf42af3e0a5f4d07505f444c3e02fef0829903ceeb84800680f9ed",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "violin_054",
+      "filename": "violin/violin_054.wav",
+      "sha256_file": "21b9c1fe2aa02a614f62e75a59ba4e785ec2e45bf7214f5da9102d3720e0ccd7",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "violin_055",
+      "filename": "violin/violin_055.wav",
+      "sha256_file": "01db617b0e30a1f8189ede71c7f7b447a9b0959e97a6265c75a61a2d3b9ae4a2",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "violin_056",
+      "filename": "violin/violin_056.wav",
+      "sha256_file": "f47300446210820515dcda177d64f917ac505780f62a45c34c4e8eb12552ab31",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "violin_057",
+      "filename": "violin/violin_057.wav",
+      "sha256_file": "83897cba76ec4e3f15880342d0aa18f0537d2f47cc223ff7fd119c325eb1ba29",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "violin_058",
+      "filename": "violin/violin_058.wav",
+      "sha256_file": "78ef97692b11dfb0298520f0c93fec816540923c8ab0924feb32deccc835efb8",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "violin_059",
+      "filename": "violin/violin_059.wav",
+      "sha256_file": "8020ee86e76c1d3e36d0d9cdf2172ec024e80ac89bc50f45aedff384e1859d5b",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "violin_060",
+      "filename": "violin/violin_060.wav",
+      "sha256_file": "12255c16b7e0861c1a5c1614f900278fc11ebef2745bf8b5a9369fa7ca838a11",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "violin_061",
+      "filename": "violin/violin_061.wav",
+      "sha256_file": "0b91d9a38914bbb8a10dc0cf662952eddb1b9503fbb28d12b74aaac82b8bc2c0",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "violin_062",
+      "filename": "violin/violin_062.wav",
+      "sha256_file": "1addd7ce804bec9bdc872719449361a925e570c0a28205175f5fa579d28aff84",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "violin_063",
+      "filename": "violin/violin_063.wav",
+      "sha256_file": "a328dd137498b46f464cadae6096ce3dc9c0d322b96ba65189fac99d1227d6db",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "violin_064",
+      "filename": "violin/violin_064.wav",
+      "sha256_file": "9c5aba7c8df8ed880ae4823dd77ab739f1edc03171578d87d606109b3c54f9a9",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "violin_065",
+      "filename": "violin/violin_065.wav",
+      "sha256_file": "d5ca190171ed6e5ec38b17c41f28945a97a9de30e3c7dac5e76e82a2871a8a09",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "violin_066",
+      "filename": "violin/violin_066.wav",
+      "sha256_file": "5f7b8761c48e30a28229e27521b36ce5fd35435ebc79a027e6241a9f205215d6",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "violin_067",
+      "filename": "violin/violin_067.wav",
+      "sha256_file": "9ae34765bbc467311a6c67ba84c008de6efc6d76a4e2df575750abd71985e513",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "violin_068",
+      "filename": "violin/violin_068.wav",
+      "sha256_file": "3e36159556c9a82a568eb55f80f6df4686ba8480a4985d4b22d3f7881c987a33",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "violin_069",
+      "filename": "violin/violin_069.wav",
+      "sha256_file": "cb4b04cb22023f2988c52ee6d07b279f0ca38b9ce6ee57766a8832955e124610",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "violin_070",
+      "filename": "violin/violin_070.wav",
+      "sha256_file": "ad54f99b7d969b9793d6f75218f839fb105565817c4b99ce2fc48ebe3d397acf",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "violin_071",
+      "filename": "violin/violin_071.wav",
+      "sha256_file": "91c303895b02e80b6760946eef5cfce604464f86566d98c4011ed72d18be34d6",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "violin_072",
+      "filename": "violin/violin_072.wav",
+      "sha256_file": "e43dc04b02e31a75941baaee17882c1256697e12068764af4270ec6abbbaf217",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "violin_073",
+      "filename": "violin/violin_073.wav",
+      "sha256_file": "ffa7d4fba0b7c958071d2f2e04c18c65acbfe0867c948347a0fe59c8294d035b",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "violin_074",
+      "filename": "violin/violin_074.wav",
+      "sha256_file": "97cbe412641dd269c58e167aedb71a32223fa789247226a4decc72ecc610d445",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "violin_075",
+      "filename": "violin/violin_075.wav",
+      "sha256_file": "0285cc3efaf9f2b3c7698144780733d2d610bca37c142a6f56b20f44a3c44b69",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "violin_076",
+      "filename": "violin/violin_076.wav",
+      "sha256_file": "aac2a0e11035cde84dbafcaea09ae73b055c8f00a5152a78a3cb06655dc2472d",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "violin_077",
+      "filename": "violin/violin_077.wav",
+      "sha256_file": "88be7ae2c6478e89f06b077e1e8669d7420c432f374670830943917bc8e8a484",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "violin_078",
+      "filename": "violin/violin_078.wav",
+      "sha256_file": "716c17269db5b7f5965dc4692e4e864ac2f44b7dd3c26a72766f90395a2bbd5f",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "violin_079",
+      "filename": "violin/violin_079.wav",
+      "sha256_file": "52b186f856152d9a2740bf8744dfb2c571dfd8949e7f881e715de36c4f149f4e",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "violin_080",
+      "filename": "violin/violin_080.wav",
+      "sha256_file": "31bd7746a8ca7002807a757462f1c2ce1e1facbb32b08cf9f2eb712dffcfd223",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "viola_001",
+      "filename": "viola/viola_001.wav",
+      "sha256_file": "824d034a7b7193a7b1415b64b8cc207bfc885f8a08a142f9d12863f9fd17889b",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "viola_002",
+      "filename": "viola/viola_002.wav",
+      "sha256_file": "b92967a5728ce24f98006ae9ef18aec2a2e6e52097ea99888db1eab64f67c877",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "viola_003",
+      "filename": "viola/viola_003.wav",
+      "sha256_file": "216030dfcbd733cbf6ab208af77100debb4015a43aafdc84e42021f1632d85a3",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "viola_004",
+      "filename": "viola/viola_004.wav",
+      "sha256_file": "ece6e2083f2d2807016fefcaae132e2b7ae63d4c9209c25072ab0ce027b98476",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "viola_005",
+      "filename": "viola/viola_005.wav",
+      "sha256_file": "129e0131632d564694f928494807a3a7768b7e36af6ed4f053259a4a2240e432",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "viola_006",
+      "filename": "viola/viola_006.wav",
+      "sha256_file": "fb12eba8079d345281c30391a010cdcaae0a6ee5bbc5ca37af3336df637b19ee",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "viola_007",
+      "filename": "viola/viola_007.wav",
+      "sha256_file": "577415dd0f0238d1501892130a83f5b44f26c60d431d072b3f792a4bf92935bd",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "viola_008",
+      "filename": "viola/viola_008.wav",
+      "sha256_file": "8b709f037242094b9a8e6ecf76c1df12cc01df4c502f27787a242853dda512ad",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "viola_009",
+      "filename": "viola/viola_009.wav",
+      "sha256_file": "1b2f17ea8930eda0e8dc8b5579250117979a5ab513d11d8f5d54453fd2e1c1b9",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "viola_010",
+      "filename": "viola/viola_010.wav",
+      "sha256_file": "ec54abc66158b7ccdb6000b3f484839df85c6b18050513677c141608d1ee5a2a",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "viola_011",
+      "filename": "viola/viola_011.wav",
+      "sha256_file": "f55feb8d96b437bc52cfab3bd46af89477895982166967348444e03df2c8d5b8",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "viola_012",
+      "filename": "viola/viola_012.wav",
+      "sha256_file": "28053f3c4bee546c6190f9bb60415af20dd66532932b70e277d97270300a6d2f",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "viola_013",
+      "filename": "viola/viola_013.wav",
+      "sha256_file": "660540733d4b0728d580e5cd102eeeeeb28a913c6891074686f2b8ac56b45ed1",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "viola_014",
+      "filename": "viola/viola_014.wav",
+      "sha256_file": "7b892610ef15f2f2632b62ce136279a43485bac846428f4130cd73a2bfb07d0d",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "viola_015",
+      "filename": "viola/viola_015.wav",
+      "sha256_file": "e7a03715acb81f274244aa3cce05af35288acb9581fe3e00fec2cd7722f312a2",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "viola_016",
+      "filename": "viola/viola_016.wav",
+      "sha256_file": "89584d06e25db7ed7a6433f6fe9845cfb926eb5bd2ab7e7c410164a5e07cc790",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "viola_017",
+      "filename": "viola/viola_017.wav",
+      "sha256_file": "f7189375e8727773b476bd35eef20403c2580840f816e35e1f6c190e95598b1c",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "viola_018",
+      "filename": "viola/viola_018.wav",
+      "sha256_file": "714f05ecee2d8404ce3680f5d18eac10d8137750aa52d47cbdcee49c7dfb9013",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "viola_019",
+      "filename": "viola/viola_019.wav",
+      "sha256_file": "ea6fced733aaa9b250f6433931e41f08baf8771760e7f81da2bafcd6cfe8b179",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "viola_020",
+      "filename": "viola/viola_020.wav",
+      "sha256_file": "2f56fcdb236bc7dfab04d7262980f45a8aaae03764a3732e684dde4822d8ebbe",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "viola_021",
+      "filename": "viola/viola_021.wav",
+      "sha256_file": "8af27bb0a43208e829cef45e99404cdfc3f46148eca58830b3baecfbeb7d30fb",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "viola_022",
+      "filename": "viola/viola_022.wav",
+      "sha256_file": "1cc625d9659b569d90384865b32a4b30a07ddb3d8f0d6e104ca6712d19755f23",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "viola_023",
+      "filename": "viola/viola_023.wav",
+      "sha256_file": "922f81f97c095f57df79bd7d2a1f0abf88c067dc2ecc4695b1fad9ed245aaa78",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "viola_024",
+      "filename": "viola/viola_024.wav",
+      "sha256_file": "d4c9c97ff12b0fb3a7deb87a44f652c2c13cdd00cbc861f98c7faf1a6dea4e43",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "viola_025",
+      "filename": "viola/viola_025.wav",
+      "sha256_file": "a3d2e1e404ea9dfa2dd9f43feebcd37636fbc80a190270635795fe40700ca7b0",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "viola_026",
+      "filename": "viola/viola_026.wav",
+      "sha256_file": "01db73f1fbcdb584c9bb64f889b7575fd2b29e6b060d0128a887d03f2f5d78e4",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "viola_027",
+      "filename": "viola/viola_027.wav",
+      "sha256_file": "ba1758b54e047042f9f8e7aa47fc78ca8135a2f56c8ac05167d2936608ce7dd6",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "viola_028",
+      "filename": "viola/viola_028.wav",
+      "sha256_file": "82298edc117f2ac59037d722699a858793d3f330972cd6762db7dd42766117e8",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "viola_029",
+      "filename": "viola/viola_029.wav",
+      "sha256_file": "0ef8d4e144e8681ace192001182d201efa3c6029314b87f137dfc50da027a8a7",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "viola_030",
+      "filename": "viola/viola_030.wav",
+      "sha256_file": "a425986e92b4c4a88b101a2060a5197dede52b19fe6a6dbfdc827dacc8efe08e",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "viola_031",
+      "filename": "viola/viola_031.wav",
+      "sha256_file": "3df2706b770a8bc6a84d88174fed1106ac40b843326499b574a45fce48cddf7d",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "viola_032",
+      "filename": "viola/viola_032.wav",
+      "sha256_file": "a38dc55c880f067eadd543dfefb7f06285bf355f09f25136e55f40f084eed418",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "viola_033",
+      "filename": "viola/viola_033.wav",
+      "sha256_file": "973205eaaf821073c3f9aa887ab5b39c94fdf6f16f31169efdcec3275d068ad5",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "viola_034",
+      "filename": "viola/viola_034.wav",
+      "sha256_file": "8defec55608c329a1453a58461301d747b26f3448f41f4b1028fb2d62513c71c",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "viola_035",
+      "filename": "viola/viola_035.wav",
+      "sha256_file": "d6f2f56f0fde3bedcabea843bcc6ed2d50cb2d56e3bc624446b07e050f1271ba",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "viola_036",
+      "filename": "viola/viola_036.wav",
+      "sha256_file": "38edc0794317a78c4396fc396c6ce5eae25267affa02997fdb86dea5c361b143",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "viola_037",
+      "filename": "viola/viola_037.wav",
+      "sha256_file": "1a95194a1289796407f736a80849182762d4b82aaa4db0e027dd3ab23dffba08",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "viola_038",
+      "filename": "viola/viola_038.wav",
+      "sha256_file": "afddacabebde633c6baf1114ab8968f9efb20cd1bea6a35ad18792084fc96967",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "viola_039",
+      "filename": "viola/viola_039.wav",
+      "sha256_file": "1ce62ddb61dfa9b1079213424626fc41816493c6cf095fe9b5bd2913506a7564",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "viola_040",
+      "filename": "viola/viola_040.wav",
+      "sha256_file": "b5c2a05a0275bb40a68762ac326b2ce5401301258f39f75895d617663701cf0a",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "viola_041",
+      "filename": "viola/viola_041.wav",
+      "sha256_file": "23850340a10add7f9376714243bd4d26350cbd3818448d38700caea377590f1d",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "viola_042",
+      "filename": "viola/viola_042.wav",
+      "sha256_file": "b668164e64d3401317600f42a48c768ad8584098da4a5fd6d7ca4edfce3d6d87",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "viola_043",
+      "filename": "viola/viola_043.wav",
+      "sha256_file": "f825b5f0c256b21c06ee48143305c8c20da72b70bd0f2a806317d37834a56c68",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "viola_044",
+      "filename": "viola/viola_044.wav",
+      "sha256_file": "b2cf88291474347a2cbe0c6fdaa0aa467863c84fa9936d6ea829df75a130119a",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "viola_045",
+      "filename": "viola/viola_045.wav",
+      "sha256_file": "b0374e074148a66a9a02c0e4b5c483ccb715cc1b126daa43aff98e0ec0c631ce",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "viola_046",
+      "filename": "viola/viola_046.wav",
+      "sha256_file": "ed7621eb2fa571df9ff2e3e646b7f2bda6e2ba3842ad2a7eb16031a97da8d8f6",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "viola_047",
+      "filename": "viola/viola_047.wav",
+      "sha256_file": "4fe56e072dc21cbc3a7fc9ce6a0ef127f6312676f52015daf7eec8b4d6565190",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "viola_048",
+      "filename": "viola/viola_048.wav",
+      "sha256_file": "d7e328eae513bb2be924bbe94f41873aed97951ff17b1751d76cfa56eb3232f2",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "viola_049",
+      "filename": "viola/viola_049.wav",
+      "sha256_file": "5f1f2ed2b908ee2965e2ad5e920bde53e8b28c186c977b5292336d5630579e94",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "viola_050",
+      "filename": "viola/viola_050.wav",
+      "sha256_file": "41420a352b712efffb4f0c4b1365975a81ec73fb7dd6ae8c9a8da51f17da4172",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "viola_051",
+      "filename": "viola/viola_051.wav",
+      "sha256_file": "5ccd2060af27e29087966af02e5eb151185d54ba00807b7d7e52cd290eeeef2f",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "viola_052",
+      "filename": "viola/viola_052.wav",
+      "sha256_file": "c71c664c4519fcd270c045eece9e6c27ed61b05637d4d7849e4753e22ac234d3",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "viola_053",
+      "filename": "viola/viola_053.wav",
+      "sha256_file": "26ef2cb83ff111e9be9f2d09d5a11787ab38462b93f2c3add105f398f6fb597e",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "viola_054",
+      "filename": "viola/viola_054.wav",
+      "sha256_file": "f920edd9de4bdcb562f29dbc95aa5dfaec9f1022b0bee4d06a02ccef5ae74048",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "viola_055",
+      "filename": "viola/viola_055.wav",
+      "sha256_file": "2447a9e1abe48e0a39b4bf89d6cc616f8c5647d4a7c90cd4115266564a9c8467",
+      "duration_sec": 7.500045351473923,
+      "bytes": 330796
+    },
+    {
+      "clip_id": "viola_056",
+      "filename": "viola/viola_056.wav",
+      "sha256_file": "70c34888656e815615028dd13fc4d7053796bbceb71b8d7e527edbc97ef63c04",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "viola_057",
+      "filename": "viola/viola_057.wav",
+      "sha256_file": "bc9dd076f3fc745f811ad8e8df736ebcfcb8c12c09712eb1a5b5ce7903033962",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "viola_058",
+      "filename": "viola/viola_058.wav",
+      "sha256_file": "6790a4f5d5be098c3dcb94b3fa7579d351bb8f39a5b9e755a0f9fc90fc7c338d",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "viola_059",
+      "filename": "viola/viola_059.wav",
+      "sha256_file": "126553923819906477e63db8239a4c31452c0996e3d277772b0dadbeb44ab3e7",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "viola_060",
+      "filename": "viola/viola_060.wav",
+      "sha256_file": "4e1e3383651bc60613618e5f9e515ffe9a7e8dd40ead79f29e88b5f8b86dbe0c",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "viola_061",
+      "filename": "viola/viola_061.wav",
+      "sha256_file": "a872ffaa583d152eaf3ca79f6f2df5f3469018088067251b2e79048557f10d8f",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "viola_062",
+      "filename": "viola/viola_062.wav",
+      "sha256_file": "3194b2880ec5400047a46585771f850d12c6a0a73eb12debfc1b7a6da739e441",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "viola_063",
+      "filename": "viola/viola_063.wav",
+      "sha256_file": "8d87cc5bf07e79bafb464162a47ab1b297950d564875cc3f1c6d8ae4afe8025a",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "viola_064",
+      "filename": "viola/viola_064.wav",
+      "sha256_file": "d10ce1a9f35fa9e9818a832c03fd8688d503597115c53c79ce1498308fefba1c",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "viola_065",
+      "filename": "viola/viola_065.wav",
+      "sha256_file": "ee594590fc1541719047f599b311cda873b09ab5d274a4c320ca87aa24f53a0d",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "viola_066",
+      "filename": "viola/viola_066.wav",
+      "sha256_file": "5ff6cb42eba02a8ccff98452bc36d18d09cee4142601608fd30fb263f3d3a12d",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "viola_067",
+      "filename": "viola/viola_067.wav",
+      "sha256_file": "c8310709c528a9428222e04e2dc7b3b2ac81f8116042b0fd1c3eb995f9f7fb77",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "viola_068",
+      "filename": "viola/viola_068.wav",
+      "sha256_file": "675f349847a641a5106a6fffdf40b81878b303492a5a4e3e2381968bcec85e3d",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "viola_069",
+      "filename": "viola/viola_069.wav",
+      "sha256_file": "a1ca2b2df737de614d2f6727390f62dce8df6eee81b673f7f3cfb8f102513074",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "viola_070",
+      "filename": "viola/viola_070.wav",
+      "sha256_file": "84c351e747c79954485b4a78a99f9a5f34b77beb98262e9aff30729b426a6dbd",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "viola_071",
+      "filename": "viola/viola_071.wav",
+      "sha256_file": "b94f29acc6fad55b5ec5a8790579df30b4949252f49426c549cc58ff4e636187",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "viola_072",
+      "filename": "viola/viola_072.wav",
+      "sha256_file": "963e301ac587b900e6c9db8d89c5e749c354e37acfd41542cb830c7992e94b5d",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "viola_073",
+      "filename": "viola/viola_073.wav",
+      "sha256_file": "f759c0d4860a6a539f0ab0e83622d8e432776cee3282426cd40bcbab8917c829",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "viola_074",
+      "filename": "viola/viola_074.wav",
+      "sha256_file": "67f43aa9104473fe6c4876b0dafb78a15a11c6b5d25e355de5cb7f8043ad1e5a",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "viola_075",
+      "filename": "viola/viola_075.wav",
+      "sha256_file": "8dfbc1988f5e148cca14529239eb2da38ff17c558c88f914c3dbfbe06af9ba2d",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "viola_076",
+      "filename": "viola/viola_076.wav",
+      "sha256_file": "3600b393f9169af558956908dfc9d707f281fbce9b5fae2e9d619bcc6aa4b213",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "viola_077",
+      "filename": "viola/viola_077.wav",
+      "sha256_file": "57053715efe390a44b38a3133817d8b205532c37f66830256fc50b6620a7ccd3",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "viola_078",
+      "filename": "viola/viola_078.wav",
+      "sha256_file": "427c6b4ee7280b9bfdb5b67b4e0b725c3b62677d3ad3ca0ff059205739229bdd",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "viola_079",
+      "filename": "viola/viola_079.wav",
+      "sha256_file": "3ce689b46498c27dd3db93574795c777f5b6ed2073374b9631c32acfa48561b3",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "viola_080",
+      "filename": "viola/viola_080.wav",
+      "sha256_file": "f752ddd6a4b9ce3201f2eeca6142ccb20a4bbddcb23a8f5986fceb9f0759a964",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "cello_001",
+      "filename": "cello/cello_001.wav",
+      "sha256_file": "fd7d1017fd3207528cc20e4e0f3019d4e0da96b8e659185aa13c05837230332d",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "cello_002",
+      "filename": "cello/cello_002.wav",
+      "sha256_file": "c443284f064288129c2610df8854b673c4d76866e608455df4db3853ffed855d",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "cello_003",
+      "filename": "cello/cello_003.wav",
+      "sha256_file": "87312f847a1edab3b72726096f9960a7ac865cd92bf0359e4c1cf4806f082ce5",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "cello_004",
+      "filename": "cello/cello_004.wav",
+      "sha256_file": "4cba7de368b022f07ab740017d977d57774550aed65abde8c5ef1cf6fde366de",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "cello_005",
+      "filename": "cello/cello_005.wav",
+      "sha256_file": "4033b3fea47e2afe9df99c6b2bc4f5a86ae168ba02b0287da06e51cf4373a51a",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "cello_006",
+      "filename": "cello/cello_006.wav",
+      "sha256_file": "3953ce6a1c119207c75c79012a283f28506a9ab139823a2051b092faefc432ba",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "cello_007",
+      "filename": "cello/cello_007.wav",
+      "sha256_file": "c93f9858a0fe516fbe614339ad99a2997cd623655cf13c6b6feccfcc7d3f578d",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "cello_008",
+      "filename": "cello/cello_008.wav",
+      "sha256_file": "453bf82aa8625161be03a486beef617e6a7d4e41d57cefda56a36d52a44fe7c8",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "cello_009",
+      "filename": "cello/cello_009.wav",
+      "sha256_file": "28e246ff8469ea7c5ae300828dbb97888463727ec2f57b6c112544bd4efa63eb",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "cello_010",
+      "filename": "cello/cello_010.wav",
+      "sha256_file": "ad980e4646162a5b05685b2369561718a763bbdddbd82da90a4ea607d4db7521",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "cello_011",
+      "filename": "cello/cello_011.wav",
+      "sha256_file": "6dbaa130fadbd0b0ac9266db0529523437ee00358dfd22b951962d580eb1c7c6",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "cello_012",
+      "filename": "cello/cello_012.wav",
+      "sha256_file": "ccd93ec2fdc640b507bd9b4687dc8602fd3aa85c5f9118dac67105479e676347",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "cello_013",
+      "filename": "cello/cello_013.wav",
+      "sha256_file": "ff7f2e647bed8efdac753909bf65e270b01358e96df75d9b063d863abbab8183",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "cello_014",
+      "filename": "cello/cello_014.wav",
+      "sha256_file": "16bee99f0a60b1308a2945a55c4c208aa0519972d7ba36b9f14e850ee32d50e0",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "cello_015",
+      "filename": "cello/cello_015.wav",
+      "sha256_file": "3fe763169f84856d02df2eb51b2aadeaf95ff6109bf3e1ecb63385632b1ef441",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "cello_016",
+      "filename": "cello/cello_016.wav",
+      "sha256_file": "9be970ba05649d9fe4a71e182157f264ce22497405374ece92dfceb1e267306c",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "cello_017",
+      "filename": "cello/cello_017.wav",
+      "sha256_file": "0613893934a9ce3352c6206ad439f49a8967d0412961204ca362ae0a60e6ccd8",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "cello_018",
+      "filename": "cello/cello_018.wav",
+      "sha256_file": "0a4b8c229081372742ca2df207582c8faa1a0c39872c3c4e117e6e7a5de87400",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "cello_019",
+      "filename": "cello/cello_019.wav",
+      "sha256_file": "51508db9ff37b602c86e82451889bed9a76e713f35a6097cf3927fc118496dc6",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "cello_020",
+      "filename": "cello/cello_020.wav",
+      "sha256_file": "673e7f31f8153726f7bc08bb44c5be9ecba15d7d761c8d88fbef27c12eab6683",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "cello_021",
+      "filename": "cello/cello_021.wav",
+      "sha256_file": "90b759fa047fbfabd5228c95cb7c1001979a68ec616e14346dbbe2970bfa62fb",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "cello_022",
+      "filename": "cello/cello_022.wav",
+      "sha256_file": "34f88baf285a2cecb0b3a83e663f1d39681101d7be4f3c4d404e5c650b88bc1e",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "cello_023",
+      "filename": "cello/cello_023.wav",
+      "sha256_file": "b208b636a2894903d6e33701a6938a1e9e7e503c5a3996d14fce7363cdbe6f55",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "cello_024",
+      "filename": "cello/cello_024.wav",
+      "sha256_file": "1ee562c9e8427941a1626812ef88640de7fb5c1865f97f85f921aeb646290e7a",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "cello_025",
+      "filename": "cello/cello_025.wav",
+      "sha256_file": "534f06a18709cd4ba497004ef3cc0939f0489945ba054e12e5c30f7bdf4e0b23",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "cello_026",
+      "filename": "cello/cello_026.wav",
+      "sha256_file": "5166f564de190beec224c292e122cf9a106b48fcb342a8fe9037bc912fd8b77c",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "cello_027",
+      "filename": "cello/cello_027.wav",
+      "sha256_file": "c447b29f931ddc118f0ee1885b0263c51e05fcbfbcc62c71e75ea05a867bd046",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "cello_028",
+      "filename": "cello/cello_028.wav",
+      "sha256_file": "cd46581bc3e716e9aa2a78408deb75dffb3c26ed849cd161203ad2ffd56380f6",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "cello_029",
+      "filename": "cello/cello_029.wav",
+      "sha256_file": "5d6feddf7b6c2ba1b71d51c7c315c78a1f1f760a4da3457fcda6eb3929172c87",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "cello_030",
+      "filename": "cello/cello_030.wav",
+      "sha256_file": "c9bc9a28aab4029203381142cc43c552be60f6acd961cf7c678709fa1fdf1290",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "cello_031",
+      "filename": "cello/cello_031.wav",
+      "sha256_file": "9c3f97b0bc8016f73c1712e4d683ad756ed5f4f52c3774697b932ae74e789f58",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "cello_032",
+      "filename": "cello/cello_032.wav",
+      "sha256_file": "b994532d01cd12b75e7fbcbb65588e72d938d992ce991eaa96e25b78ccffd8ad",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "cello_033",
+      "filename": "cello/cello_033.wav",
+      "sha256_file": "fe7f0f0e84aaae1e75f09ccf14b6a4e87237e02b20f4ca019d79abf6d7872898",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "cello_034",
+      "filename": "cello/cello_034.wav",
+      "sha256_file": "2e0d1c9ab2746af4c7c7c4ffd8c0c513a2e17dd03770e8d8576b13186007f2ea",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "cello_035",
+      "filename": "cello/cello_035.wav",
+      "sha256_file": "a1ce75082d743cca3d4b291b5af237e19975fd2a13edb77c73fe0497e4aa1914",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "cello_036",
+      "filename": "cello/cello_036.wav",
+      "sha256_file": "bdcd7937179b7561d5eeb41f37dea70dd81831b5fd3e401ae86f330a7bd937f8",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "cello_037",
+      "filename": "cello/cello_037.wav",
+      "sha256_file": "483ead0dcc87a9e8404020fc88562d56a6cf56386c1bbf3659cf592dcf1b4156",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "cello_038",
+      "filename": "cello/cello_038.wav",
+      "sha256_file": "c863b3e5188ef1907de319c0ad34f425fd21bf8e428d22186279de2649d81d1f",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "cello_039",
+      "filename": "cello/cello_039.wav",
+      "sha256_file": "d86829df4e1031d3bb055324f9772c3919f5aa770747bd162c811a40e3f0cc91",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "cello_040",
+      "filename": "cello/cello_040.wav",
+      "sha256_file": "dfaef21e8ed6ca500d80df43fd9ba57d078fd0def3ed27777cb1b5d73c3d8162",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "cello_041",
+      "filename": "cello/cello_041.wav",
+      "sha256_file": "5af07b4894d382f6e3ded9f437757f4dabb5146d9d702f317375bde71e9a1869",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "cello_042",
+      "filename": "cello/cello_042.wav",
+      "sha256_file": "809ebe92853b8322750f62f8d7c9c047011cd340ea28017d417d90f5bd2e9278",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "cello_043",
+      "filename": "cello/cello_043.wav",
+      "sha256_file": "4a014e4251daead824c0b4314706050769fbc4f8d89f0413e3d81559c28d99a2",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "cello_044",
+      "filename": "cello/cello_044.wav",
+      "sha256_file": "3d7b98aa9cc1dcea5e0408d11b7695952036ddc9c3c38b9a409cc3b04e5f4107",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "cello_045",
+      "filename": "cello/cello_045.wav",
+      "sha256_file": "280d8fcd374e7dc78cbdd7f55c62bdb2a3879bae4baafa1c8fd7248a1850e64b",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "cello_046",
+      "filename": "cello/cello_046.wav",
+      "sha256_file": "6fdd0380eaacf63811829042a216bdef7327559b49c1c25e7ec670d0f57fff7f",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "cello_047",
+      "filename": "cello/cello_047.wav",
+      "sha256_file": "fda2882aad629fb4303e513cf0eac4fb6bf146478adb92e2e8bdfeee4fb30210",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "cello_048",
+      "filename": "cello/cello_048.wav",
+      "sha256_file": "8ab16c433cd708a745ced57e8a2c9cc78ade2fe0d99daf39f1051c76d639398d",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "cello_049",
+      "filename": "cello/cello_049.wav",
+      "sha256_file": "94dab2b82d96d92d8ad64c8341c7a899b4e04e069f7d0f6c9da14960e33420b7",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "cello_050",
+      "filename": "cello/cello_050.wav",
+      "sha256_file": "caabd88ed883cff0dc1d0eab2f6c1667b85911f3fdfd1cb102937cb97bc92623",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "cello_051",
+      "filename": "cello/cello_051.wav",
+      "sha256_file": "df7a8d538880de13fee3c01c3c7e490c0deba5c707c169b6cc01de38f7a79e3f",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "cello_052",
+      "filename": "cello/cello_052.wav",
+      "sha256_file": "d9afc5deb416f9ad8825d076506097846e6b71320a9891d464d0c1f0d4741931",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "cello_053",
+      "filename": "cello/cello_053.wav",
+      "sha256_file": "9ee4b125f1777c542273dede353c86760ebf1fe4c7e3f2aa744c9e7d55d1a15d",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "cello_054",
+      "filename": "cello/cello_054.wav",
+      "sha256_file": "2fdfcc296ec0e3952a88d2342668c323fc48d7f20edc7ec165b0ae303d39c7f7",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "cello_055",
+      "filename": "cello/cello_055.wav",
+      "sha256_file": "89e808d8f0fc39b444aef804759566c0b6c8575cbd81064d96d118c5f8719ae8",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "cello_056",
+      "filename": "cello/cello_056.wav",
+      "sha256_file": "5e274053ff580620e9f60b6f1780758e6ce68d13c358ebc717dc2df6b7dc48cc",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "cello_057",
+      "filename": "cello/cello_057.wav",
+      "sha256_file": "8240cb17fc84cd5eede8085cc8e01b1b1fe922bd9e1660020030fe3a90f45e98",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "cello_058",
+      "filename": "cello/cello_058.wav",
+      "sha256_file": "7335d88fd1f88811776816c924f17767f7a9dad54e8b37c0ea94bc39b86b2352",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "cello_059",
+      "filename": "cello/cello_059.wav",
+      "sha256_file": "ca09b6b136632ce8425bf0145193e67141fcf4ea6091eca678afdce698644d2e",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "cello_060",
+      "filename": "cello/cello_060.wav",
+      "sha256_file": "e972526d2abc903d06df3bd11941f4aa539b9bea1de0419d17f09d689372df3c",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "cello_061",
+      "filename": "cello/cello_061.wav",
+      "sha256_file": "038a591eec42557ba588c82c3e0be855b600eaff4b300239f963ba7b329ce6cb",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "cello_062",
+      "filename": "cello/cello_062.wav",
+      "sha256_file": "14daf6990204fb2a38bd0a134df929d7c5ea4fce8ba91028cf981093959fe7d7",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "cello_063",
+      "filename": "cello/cello_063.wav",
+      "sha256_file": "df5c6e0b8a4ab394bf84233874b272144527901c1fc1fd55768870ae15a08660",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "cello_064",
+      "filename": "cello/cello_064.wav",
+      "sha256_file": "f37a79e3c4738f3bb01739941703c8bb6a6e98322722c7d719fb0b3bd41ededd",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "cello_065",
+      "filename": "cello/cello_065.wav",
+      "sha256_file": "c42870b2b91998a0bc2e247969c6a78df82157240475b26e15ac72d2316862a3",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "cello_066",
+      "filename": "cello/cello_066.wav",
+      "sha256_file": "0b829d5c238f2b5988fce619ef11b844a88fd5b16b7c130d4e216a78607a6513",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "cello_067",
+      "filename": "cello/cello_067.wav",
+      "sha256_file": "299d42a015acd8794ed2a1791ef3606b861e2ab99c018235a58cf3a942c50649",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "cello_068",
+      "filename": "cello/cello_068.wav",
+      "sha256_file": "a5955f075830adf6f8895a28bb2496a9141c04eed0eedffcf7f0f91c7328884b",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "cello_069",
+      "filename": "cello/cello_069.wav",
+      "sha256_file": "b48abcb7ec69b4f3ac89eea7a7ded1a7a2b9ff1d9e55862e8dcdf300ee770066",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "cello_070",
+      "filename": "cello/cello_070.wav",
+      "sha256_file": "4444091693a9f8ec6774a10e0bdb470ef441080d9c62da256823b8d4c7b9a22f",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "cello_071",
+      "filename": "cello/cello_071.wav",
+      "sha256_file": "3689f404a9c2c0fd51d0d89a6e9f03bf7452717db8d9ae275bd08b9962d5335e",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "cello_072",
+      "filename": "cello/cello_072.wav",
+      "sha256_file": "304b183f8a1e96fc10c812a3a0d5abaea311827b6b0c25ade6298f551f8757f5",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "cello_073",
+      "filename": "cello/cello_073.wav",
+      "sha256_file": "b240b1dab240a15b766ba778580695fd3b822a67e585e7d241c7f1019f5a240b",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "cello_074",
+      "filename": "cello/cello_074.wav",
+      "sha256_file": "dae9565ac295c9b2e5519a62dfd7abbc8ccaa8edbd7baf2fe3964985747f0877",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "cello_075",
+      "filename": "cello/cello_075.wav",
+      "sha256_file": "6768316389bc843969642349cd5f98db5fac2609b4df9d39a7311e7e92012063",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "cello_076",
+      "filename": "cello/cello_076.wav",
+      "sha256_file": "5694d321983397c71c4612b345a9b7052a377ada2bfb10b11cabfe120db255c5",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "cello_077",
+      "filename": "cello/cello_077.wav",
+      "sha256_file": "264616ddc0bd3cac52439bce8b0d4a948ef31547d4c7f2df122c9691bfa31819",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "cello_078",
+      "filename": "cello/cello_078.wav",
+      "sha256_file": "06f99740382a6dcfd5a00337465194bc9d6823343168ed76665f48944c457531",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "cello_079",
+      "filename": "cello/cello_079.wav",
+      "sha256_file": "530bab75757fc6b66077fe761e0ef1d6faecf6c8748d9df3f1a2fb4ad7c93fdc",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "cello_080",
+      "filename": "cello/cello_080.wav",
+      "sha256_file": "2a1b04e6c32b678c0ee6e56ee221730fef58b2186fc979857255a89d429d71e1",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "double_bass_001",
+      "filename": "double_bass/double_bass_001.wav",
+      "sha256_file": "4860a8fefe51c544bbdbc8490f59ed022ae2e93ccef8b7841623f78d38ef8018",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "double_bass_002",
+      "filename": "double_bass/double_bass_002.wav",
+      "sha256_file": "f7c9b30dd6baae7bec264e3441cd01235495d21de89b8941d154db71ea65e9ff",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "double_bass_003",
+      "filename": "double_bass/double_bass_003.wav",
+      "sha256_file": "5b6483f107b306724e17f2b8ed4694b10224eb940e46064a9ba9e28ba7ac5c53",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "double_bass_004",
+      "filename": "double_bass/double_bass_004.wav",
+      "sha256_file": "525d2199ebed7737ea5c13d83979d81699ddfc03f4552c14cd5d4695f31b4058",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "double_bass_005",
+      "filename": "double_bass/double_bass_005.wav",
+      "sha256_file": "221fb4e3be5dcd5a65713d6f4cf1ecf0276a80a3201a4cf05008ab6eb427d376",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "double_bass_006",
+      "filename": "double_bass/double_bass_006.wav",
+      "sha256_file": "8e486cdec5cfb339eabbd8aa037dd5c703f97107cd26e666f24f981fe0b1117a",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "double_bass_007",
+      "filename": "double_bass/double_bass_007.wav",
+      "sha256_file": "4289fadb98883d4022f768c32da0ff6ade4aec783df226f74dd937c21607614c",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "double_bass_008",
+      "filename": "double_bass/double_bass_008.wav",
+      "sha256_file": "2132b4d520693bc721449b80156196d9254dd65b9498d76a7424fd55fd0314c3",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "double_bass_009",
+      "filename": "double_bass/double_bass_009.wav",
+      "sha256_file": "25908a6b40ede7bbbeb8418a915a9c39473c8ce15fa4fdc9d5b08f02d1844b21",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "double_bass_010",
+      "filename": "double_bass/double_bass_010.wav",
+      "sha256_file": "9173a75164e6f5e7c6352dddce9bc98fcb97d76f93dee4c53fad0f70eee49c08",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "double_bass_011",
+      "filename": "double_bass/double_bass_011.wav",
+      "sha256_file": "f3f9aab09350426b3b2c1261cebf273151d76f31e43bbeadb52de8dfd2a0d120",
+      "duration_sec": 9.499954648526078,
+      "bytes": 418992
+    },
+    {
+      "clip_id": "double_bass_012",
+      "filename": "double_bass/double_bass_012.wav",
+      "sha256_file": "39d9cd44acdab4ff10bd53d1ceffedddda905c11bf203995473b8351b8f843c5",
+      "duration_sec": 7.499954648526077,
+      "bytes": 330792
+    },
+    {
+      "clip_id": "double_bass_013",
+      "filename": "double_bass/double_bass_013.wav",
+      "sha256_file": "1e0bdab1ccc9916062d70f66ee522c63dbc46a881929fb0013fd295b614eacb3",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "double_bass_014",
+      "filename": "double_bass/double_bass_014.wav",
+      "sha256_file": "1b008bef5add28fa40c48b6f805c9a4b36b1b031cb53f8b21152e40afe4f5fb8",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "double_bass_015",
+      "filename": "double_bass/double_bass_015.wav",
+      "sha256_file": "332d748123da9f6a9421d0f00d407479b22c74b15fa0022a942ce7e58243c82f",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "double_bass_016",
+      "filename": "double_bass/double_bass_016.wav",
+      "sha256_file": "79bdfdd867a80d91ae921339134a058370845a4af448bf3508220b53a18b0c94",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "double_bass_017",
+      "filename": "double_bass/double_bass_017.wav",
+      "sha256_file": "06113880f428a7bdd04f9990125320ea89c376761320b2a93088804278a7d754",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "double_bass_018",
+      "filename": "double_bass/double_bass_018.wav",
+      "sha256_file": "472194ed3408d564202ec3f69d06ca2841b65e61050af8261b39007b191f082f",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "double_bass_019",
+      "filename": "double_bass/double_bass_019.wav",
+      "sha256_file": "1161b73da99390b8fa5b16c2a23b1bcf02b0aa3cddf21c51d0a147d5c2bf08a2",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "double_bass_020",
+      "filename": "double_bass/double_bass_020.wav",
+      "sha256_file": "9bcff87bf1b76e6c99493bbd58456cc57b9c8b034c34f1f2944c0fd7ed1c1050",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "double_bass_021",
+      "filename": "double_bass/double_bass_021.wav",
+      "sha256_file": "610123a7c53f3f26f86d796ecfbe6de10a30770b6ecbf232f2ffa8f4933ef709",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "double_bass_022",
+      "filename": "double_bass/double_bass_022.wav",
+      "sha256_file": "1b4d580d059301fda5f8357931b74ae91e65549734596896dccc183e78682556",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "double_bass_023",
+      "filename": "double_bass/double_bass_023.wav",
+      "sha256_file": "6b947c28204d19c9f216450b4b0e997a0e3724ed6d88cfcba67444f233f309b6",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "double_bass_024",
+      "filename": "double_bass/double_bass_024.wav",
+      "sha256_file": "d393f45e4145345d3a243a314ddf7d5065f94dbd1aa72eb2c28c5322798c03a9",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "double_bass_025",
+      "filename": "double_bass/double_bass_025.wav",
+      "sha256_file": "aff9220889d3f1cf3c9054f352e8caab89540094a7f72143878cee30bc022283",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "double_bass_026",
+      "filename": "double_bass/double_bass_026.wav",
+      "sha256_file": "7e8fd10d7b08ce11a8de2d3da1475613e496deb47846ee56dd0e2ea0bd765f0c",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "double_bass_027",
+      "filename": "double_bass/double_bass_027.wav",
+      "sha256_file": "6f1d25d457f0341918504fb11e2c0b2d41a6d5f58334341876786448a7bcec89",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "double_bass_028",
+      "filename": "double_bass/double_bass_028.wav",
+      "sha256_file": "128c6c1f76c46b1f74b8e5ab9f729e46046cff3f6c182cd9e189e1a0deac7d0b",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "double_bass_029",
+      "filename": "double_bass/double_bass_029.wav",
+      "sha256_file": "e0f56e9d6316dd4ca8fbba0260a1e1d4ee6a6dbf0eed8b8c13d2429a27a4d7da",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "double_bass_030",
+      "filename": "double_bass/double_bass_030.wav",
+      "sha256_file": "9ff7e6d630ae4336a930d8c3725bffdd3d8d24de93ca8ef1e25cf64295a5405a",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "double_bass_031",
+      "filename": "double_bass/double_bass_031.wav",
+      "sha256_file": "4c229bff501a51774a6791d9e8a2de2c99bd1176a6e04ebec12577b55a0f6269",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "double_bass_032",
+      "filename": "double_bass/double_bass_032.wav",
+      "sha256_file": "2ec45701f89601862f73589caa5675ef679e08ab6c88ebe018b2751e683f415d",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "double_bass_033",
+      "filename": "double_bass/double_bass_033.wav",
+      "sha256_file": "73a3964514c4e7bb80284b3b3a1ea6143bc57319d6638e75dffefac7a5e0bf0c",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "double_bass_034",
+      "filename": "double_bass/double_bass_034.wav",
+      "sha256_file": "7e4d33b99f10fdd4105b2e478aeaa1e0ee15403aae068a6ff55cbad509533236",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "double_bass_035",
+      "filename": "double_bass/double_bass_035.wav",
+      "sha256_file": "81b8a07cb5c534e41fad05439a189fa3d0f24906a3326f6b83d7e84279b95e4e",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "double_bass_036",
+      "filename": "double_bass/double_bass_036.wav",
+      "sha256_file": "aa39bbba14a201fb603215f179f2616e74973e633b9091750668e810e5bd35d0",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "double_bass_037",
+      "filename": "double_bass/double_bass_037.wav",
+      "sha256_file": "f684b4843e73bf392100d0a46094467ce1c8bd95488d3c85a7f34a0bdb93d074",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "double_bass_038",
+      "filename": "double_bass/double_bass_038.wav",
+      "sha256_file": "5828a8aedc61c81d26ccc7ee1eac22bd8cbbf04db51ddda35a2249c587d4e80b",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "double_bass_039",
+      "filename": "double_bass/double_bass_039.wav",
+      "sha256_file": "9098d0396d91cc56a3759fef41a06ba424aa5328dd8467cadfb6ca8875f3e9cc",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "double_bass_040",
+      "filename": "double_bass/double_bass_040.wav",
+      "sha256_file": "04dccf4775005175faca8282e4a1a32ba24d5ed436ad9cb58ec76d06415a1f9d",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "double_bass_041",
+      "filename": "double_bass/double_bass_041.wav",
+      "sha256_file": "34e9bb07494f2b8fd940076f4a78901b9048de077ef4f7b75ef1961c0e2f724f",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "double_bass_042",
+      "filename": "double_bass/double_bass_042.wav",
+      "sha256_file": "3d2f7a080092d0597c6e2b0b6083b7f7544bb3068c4777b07bbcd6cc95c7d544",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "double_bass_043",
+      "filename": "double_bass/double_bass_043.wav",
+      "sha256_file": "322645a499f674e171d09db565334c0b33c5bb7b153794b51d11630dc2fa2db6",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "double_bass_044",
+      "filename": "double_bass/double_bass_044.wav",
+      "sha256_file": "973340692843b511a1a9a42c4e422832819f0c0d45c95ce0c37c451f923de596",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "double_bass_045",
+      "filename": "double_bass/double_bass_045.wav",
+      "sha256_file": "e2a8ffc3993d62d40faf6b072dea92ff9d1a3fbf81c0c71d5a671c88eb75db8c",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "double_bass_046",
+      "filename": "double_bass/double_bass_046.wav",
+      "sha256_file": "12879f0422ea0142f76e313b15d902a02fe89186a75958784897b0b319cdd83c",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "double_bass_047",
+      "filename": "double_bass/double_bass_047.wav",
+      "sha256_file": "d887a05b729833781ed1d2d386dc9721f3f08231e3414133e949e8b77ea87bca",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "double_bass_048",
+      "filename": "double_bass/double_bass_048.wav",
+      "sha256_file": "d5dfecd1ff1d71e74ff2b0b61d1caed477eb1f7dc47dd9032b0e97132785c084",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "double_bass_049",
+      "filename": "double_bass/double_bass_049.wav",
+      "sha256_file": "1ff8bd1ea800277b458e7926a4262d73e59bdb9663bdff27de08f69d3ae1b5bf",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "double_bass_050",
+      "filename": "double_bass/double_bass_050.wav",
+      "sha256_file": "75ae65a7bd56142f2153451d401e801fa069884a8a424cef2cff28fb9eee6de5",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "double_bass_051",
+      "filename": "double_bass/double_bass_051.wav",
+      "sha256_file": "cc8cb7d60e1902005233b3c4f431d68fb3072b4199a0145b26d024bf7f78468f",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "double_bass_052",
+      "filename": "double_bass/double_bass_052.wav",
+      "sha256_file": "5b70155f04a67aa12d7f412373b0302f3d44dff05cb8b0cd9c89f1dca175ec70",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "double_bass_053",
+      "filename": "double_bass/double_bass_053.wav",
+      "sha256_file": "92d2bed316ce52e86cbd88e81d031f7a4630fe787d06516afcddca6912fbeef7",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "double_bass_054",
+      "filename": "double_bass/double_bass_054.wav",
+      "sha256_file": "3c2203ee7a604bc34e229988cb9117e2fcb50861e4e8553aa59f9fdf95f6541a",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "double_bass_055",
+      "filename": "double_bass/double_bass_055.wav",
+      "sha256_file": "ba536d1530dd20ed953c0b99ef422098c6aedd596bd7254265713aa7eababc45",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "double_bass_056",
+      "filename": "double_bass/double_bass_056.wav",
+      "sha256_file": "3b7070b21085dfbc3d5db477a02a460d24234747dd2c26db048b9dcc6ff844ac",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "double_bass_057",
+      "filename": "double_bass/double_bass_057.wav",
+      "sha256_file": "111d8d235619f1910249141490a49c2e54173cb49f55320ed52880a5cc462a52",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "double_bass_058",
+      "filename": "double_bass/double_bass_058.wav",
+      "sha256_file": "1c5284325e121ffd988f831951efe8e5084128d172b9f930ba9c49627ff7b41a",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "double_bass_059",
+      "filename": "double_bass/double_bass_059.wav",
+      "sha256_file": "a30692910c62a3762153249251ed36f8917d2c026fba31218319c6d22696723f",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "double_bass_060",
+      "filename": "double_bass/double_bass_060.wav",
+      "sha256_file": "fefb33148e7bda44797f0050cdf0c5cfa3bad47e0135028fd7ef0df3bcd823ce",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "double_bass_061",
+      "filename": "double_bass/double_bass_061.wav",
+      "sha256_file": "27f13ce6f21c429d3cff82b3317886b1ccf5a5ddd9f12eba709c14e78e0338c1",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "double_bass_062",
+      "filename": "double_bass/double_bass_062.wav",
+      "sha256_file": "dad66bb438948578803bb085251564657630af7f4a2468ddf7db51f0c52db41d",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "double_bass_063",
+      "filename": "double_bass/double_bass_063.wav",
+      "sha256_file": "979829f7979af264b22381579891522487e40df931a799a7f44c7494544d1c33",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "double_bass_064",
+      "filename": "double_bass/double_bass_064.wav",
+      "sha256_file": "847fe23879b38bf5ab94737318b7ed186ee959010fc7a37262866c6335b3cfa6",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "double_bass_065",
+      "filename": "double_bass/double_bass_065.wav",
+      "sha256_file": "dce705defb929c722c9b101c6ad586b7f640b2e11a3c5039cfcedc154a59e5f8",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "double_bass_066",
+      "filename": "double_bass/double_bass_066.wav",
+      "sha256_file": "5c923b885e78e3b030c0fe149ce2f23e8bfae494493fcae32a9e600d1a1037bf",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "double_bass_067",
+      "filename": "double_bass/double_bass_067.wav",
+      "sha256_file": "ab94dee5c0ef4cd1190083da7a85f26b87882333bdb312ed2cbbc62fe8db9d18",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "double_bass_068",
+      "filename": "double_bass/double_bass_068.wav",
+      "sha256_file": "af3316eef7b760b416a7921dc593b1bdb73233d9dddb3f188df22ad7544f46b9",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "double_bass_069",
+      "filename": "double_bass/double_bass_069.wav",
+      "sha256_file": "e26956818bf5372333e246e4ffea0ae858f65e6465f0458e1cf8c6796da37578",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "double_bass_070",
+      "filename": "double_bass/double_bass_070.wav",
+      "sha256_file": "d1510fb5632355304554be36a91239484edb3a26b0158e222cdce36eaef0b4ae",
+      "duration_sec": 9.499954648526078,
+      "bytes": 418992
+    },
+    {
+      "clip_id": "double_bass_071",
+      "filename": "double_bass/double_bass_071.wav",
+      "sha256_file": "576bb7b60a52f7c42682867a3cd79d85ba44fcc67d8fc5d171f4780f65840a66",
+      "duration_sec": 7.499954648526077,
+      "bytes": 330792
+    },
+    {
+      "clip_id": "double_bass_072",
+      "filename": "double_bass/double_bass_072.wav",
+      "sha256_file": "389c92644b95a749b53432c33681f63f653e54950a8b6cf7f6e638f8adc1dd38",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "double_bass_073",
+      "filename": "double_bass/double_bass_073.wav",
+      "sha256_file": "29567ae230df9aef042ee351cd59239e25167d6bf32e04c01b899e1f598a42ef",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "double_bass_074",
+      "filename": "double_bass/double_bass_074.wav",
+      "sha256_file": "e32ca267cd24430a87f7df4bf92880722dd8d169bfdabba40205b2884947b9ab",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "double_bass_075",
+      "filename": "double_bass/double_bass_075.wav",
+      "sha256_file": "9858a146068c4b72572e1163e1e8b7187e94f06e5b8f10fac47121ece6e11e83",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "double_bass_076",
+      "filename": "double_bass/double_bass_076.wav",
+      "sha256_file": "b086227e895c599d8494076ee5ae009329be14aec4b148580024b3e56424b7b7",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "double_bass_077",
+      "filename": "double_bass/double_bass_077.wav",
+      "sha256_file": "9ba1fc284702e4b6c46ca8cb02abdfb7fccb0577b01c634a85f7efb2397fad98",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "double_bass_078",
+      "filename": "double_bass/double_bass_078.wav",
+      "sha256_file": "dcfbf55713c7660f5458dc755ddc8eb9eca6619f294ccf0d8106ad1a8c4c5da2",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "double_bass_079",
+      "filename": "double_bass/double_bass_079.wav",
+      "sha256_file": "cc46e7a0cc334be95599de1117e66746657ef484051bc5af739ecafe22c9f6c8",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "double_bass_080",
+      "filename": "double_bass/double_bass_080.wav",
+      "sha256_file": "2777fe603dd5c2b0917f076ca590e58f2c24428018976acfca9c6e2e7af9b9a4",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "classical_guitar_001",
+      "filename": "classical_guitar/classical_guitar_001.wav",
+      "sha256_file": "de94fba6928a190804417d8b027b7d11281ad9f896db585de256d1cd37d75743",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "classical_guitar_002",
+      "filename": "classical_guitar/classical_guitar_002.wav",
+      "sha256_file": "df4980e06091996f8e8df1da10b538db1d45326f2dea70e0810950923b8deec6",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "classical_guitar_003",
+      "filename": "classical_guitar/classical_guitar_003.wav",
+      "sha256_file": "e445a609e1687a503c535b89055409a5f91da75d73044dde6402476fee5e6c5c",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "classical_guitar_004",
+      "filename": "classical_guitar/classical_guitar_004.wav",
+      "sha256_file": "bbbf4b8720e0097edd01ad518c7f52842712389143b189bf8d834a80f8421690",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "classical_guitar_005",
+      "filename": "classical_guitar/classical_guitar_005.wav",
+      "sha256_file": "19b34274345b0eaa31b29e6750d13fe6e91fc3118c414fe5bb879c497339d71b",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "classical_guitar_006",
+      "filename": "classical_guitar/classical_guitar_006.wav",
+      "sha256_file": "b5b8f56aab09a42fcc3a4c295e15d61a020459098ef58bc6baed23d4fc046f7b",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "classical_guitar_007",
+      "filename": "classical_guitar/classical_guitar_007.wav",
+      "sha256_file": "4a8c884c0f1f0d1aff40f7f8423af6a976dcf3aa220ea66bba5c84d033f8a51a",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "classical_guitar_008",
+      "filename": "classical_guitar/classical_guitar_008.wav",
+      "sha256_file": "37b2e93fd50b90d2b0d4d4e7cdf3bf37c52c9821c31f58c21868b1bf917a2670",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "classical_guitar_009",
+      "filename": "classical_guitar/classical_guitar_009.wav",
+      "sha256_file": "0eafe0820967099675a7890a565560d4231d46408d8d50be4f56f153feff1f83",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "classical_guitar_010",
+      "filename": "classical_guitar/classical_guitar_010.wav",
+      "sha256_file": "a01a334575a5d84b0252c8ea339640ec29b349db7da4aa33f2f288346a686f75",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "classical_guitar_011",
+      "filename": "classical_guitar/classical_guitar_011.wav",
+      "sha256_file": "56b7ebf9dacc598b13dd72d9d02311402414bc0d7209352cbbcc6d7d80a0079e",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "classical_guitar_012",
+      "filename": "classical_guitar/classical_guitar_012.wav",
+      "sha256_file": "e01fd0da1e3398c4fb21e058d960711c9482a658f4f47e4dc3447136ac093cc5",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "classical_guitar_013",
+      "filename": "classical_guitar/classical_guitar_013.wav",
+      "sha256_file": "34162d6b76267dd4b03069dbf3d71ff07275c201fe52ab28474d62c32bacb4c8",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "classical_guitar_014",
+      "filename": "classical_guitar/classical_guitar_014.wav",
+      "sha256_file": "ac381bab1145b4b863f38978089da0b75d16d97599168d5a8acb04682c70398f",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "classical_guitar_015",
+      "filename": "classical_guitar/classical_guitar_015.wav",
+      "sha256_file": "f889c2d66417ffbbb158fcb84f2406813632bc93b8abb3c9cd589ea256a6195f",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "classical_guitar_016",
+      "filename": "classical_guitar/classical_guitar_016.wav",
+      "sha256_file": "0d8130b7a4d952bf878d09080e2ebe2ea76ee990133c9eea4af90e86284ea9cf",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "classical_guitar_017",
+      "filename": "classical_guitar/classical_guitar_017.wav",
+      "sha256_file": "ad0d517e2e69a56e804d17cabf1f860169e4d3d2bd607e7f48f883298e81356c",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "classical_guitar_018",
+      "filename": "classical_guitar/classical_guitar_018.wav",
+      "sha256_file": "822173b847b2d804de8e5d532f03c66726cad6db2b562930a91caec802b3670d",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "classical_guitar_019",
+      "filename": "classical_guitar/classical_guitar_019.wav",
+      "sha256_file": "feba65af0c31e6380229a2df624ab74e3294d8d8f4e93cbd5cf5c5ce0c0637a2",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "classical_guitar_020",
+      "filename": "classical_guitar/classical_guitar_020.wav",
+      "sha256_file": "d1bccb949b0773877995e58e43dd3b927786349bc6892d30d74dffa432e3bff2",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "classical_guitar_021",
+      "filename": "classical_guitar/classical_guitar_021.wav",
+      "sha256_file": "3ae2d5791fd77b7f994ffb3e95277a4e9d65863e7255419190d7429dd3899bea",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "classical_guitar_022",
+      "filename": "classical_guitar/classical_guitar_022.wav",
+      "sha256_file": "6df5958c8a0908ec89053ff451443d4de1fbf0a4136bd41df047bdc5d1dcb4da",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "classical_guitar_023",
+      "filename": "classical_guitar/classical_guitar_023.wav",
+      "sha256_file": "c938a1648ecbabbfbc1ad302fd518c33f3e249ed1973a2c8d796fe2fa7417c8f",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "classical_guitar_024",
+      "filename": "classical_guitar/classical_guitar_024.wav",
+      "sha256_file": "0380aa81830d7208f00ef84e69d67061f6fa9f15410e84b873e08a9210432c28",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "classical_guitar_025",
+      "filename": "classical_guitar/classical_guitar_025.wav",
+      "sha256_file": "8e3bc0b8d8a4549ce797ff652a61d3ecef835320055008417cea07d00d8d004b",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "classical_guitar_026",
+      "filename": "classical_guitar/classical_guitar_026.wav",
+      "sha256_file": "dfe6f3aacbc77393f5fac650f69e74004e91ed220e047c43e8dda2709aa01815",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "classical_guitar_027",
+      "filename": "classical_guitar/classical_guitar_027.wav",
+      "sha256_file": "0564de531405e36606ce81715b005d91097a87ec2c79f081b3b79a3e0c67ac47",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "classical_guitar_028",
+      "filename": "classical_guitar/classical_guitar_028.wav",
+      "sha256_file": "72d8af0c7ced3a76cf279636a26f5c5df80254415581517fba837ce08ae8b15a",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "classical_guitar_029",
+      "filename": "classical_guitar/classical_guitar_029.wav",
+      "sha256_file": "6ac15c89c7b7f918235c5dcd09306949729bce236dcdca04e87d40862fcf81db",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "classical_guitar_030",
+      "filename": "classical_guitar/classical_guitar_030.wav",
+      "sha256_file": "e42e1e915c7ef30ede8ed42e5abf6d3fa576465bf8ef0602b62eea2c60d1d6a1",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "classical_guitar_031",
+      "filename": "classical_guitar/classical_guitar_031.wav",
+      "sha256_file": "877879ec76bb612d2ad7aa2ffb0ad1ee79c762c4b847eeae0cb145573cadd281",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "classical_guitar_032",
+      "filename": "classical_guitar/classical_guitar_032.wav",
+      "sha256_file": "9894efbbea71659a30383ab547d409540636ac111a55c230877152cca36e4222",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "classical_guitar_033",
+      "filename": "classical_guitar/classical_guitar_033.wav",
+      "sha256_file": "571fb241fb652ee402229cebfc37021e6bf1c855a25ef4ede2b69375c1c685cf",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "classical_guitar_034",
+      "filename": "classical_guitar/classical_guitar_034.wav",
+      "sha256_file": "a440f241b98b7077af8fa56529cff0b0c281140de6a071566ba94c8045f141c2",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "classical_guitar_035",
+      "filename": "classical_guitar/classical_guitar_035.wav",
+      "sha256_file": "053beb763fda0b4c7909493c8e5c12178a500eb73a63c3f3ea23b79aee8943b8",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "classical_guitar_036",
+      "filename": "classical_guitar/classical_guitar_036.wav",
+      "sha256_file": "246809d41a82aebd0596a39d75ff7d2f8d401ef67724c388b611a0a104cca834",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "classical_guitar_037",
+      "filename": "classical_guitar/classical_guitar_037.wav",
+      "sha256_file": "493a34ab3ddfeaf511b60af51c16eb3197441940a3237467266a14d2ceec0b11",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "classical_guitar_038",
+      "filename": "classical_guitar/classical_guitar_038.wav",
+      "sha256_file": "d9523d39fa3afcc1d51bc2e8257d4fd431df8f8fa64b0bd7ead7026938a9327c",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "classical_guitar_039",
+      "filename": "classical_guitar/classical_guitar_039.wav",
+      "sha256_file": "b1d108d37eb473eb4a2f759857fd01dcc355334a2426dea5125e63fb004de170",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "classical_guitar_040",
+      "filename": "classical_guitar/classical_guitar_040.wav",
+      "sha256_file": "954fd4c8efc35e3ad226bd8e128841a697d6ceeaaa3193bc1ffe8812fcc765fd",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "classical_guitar_041",
+      "filename": "classical_guitar/classical_guitar_041.wav",
+      "sha256_file": "14350138e77d7a95a23c7d2a63969868530d40ba5f8c1fbf8b4c9a1ed9913b78",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "classical_guitar_042",
+      "filename": "classical_guitar/classical_guitar_042.wav",
+      "sha256_file": "69ddc586c49e7428feb597f2e8518f6f8ba00119f5e330a5d6af436600c62353",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "classical_guitar_043",
+      "filename": "classical_guitar/classical_guitar_043.wav",
+      "sha256_file": "837b99961825140eacca6796f9c7887d31431569a332e473775a5b545144029c",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "classical_guitar_044",
+      "filename": "classical_guitar/classical_guitar_044.wav",
+      "sha256_file": "e4602b76b480e8d16b56e5c0b2bf575201c7409bda29133cb771a91d227d24b1",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "classical_guitar_045",
+      "filename": "classical_guitar/classical_guitar_045.wav",
+      "sha256_file": "aa1e727629a2597687aad6b0f5eebd9d56c269bf4deed1ff7c4e9db184fe5304",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "classical_guitar_046",
+      "filename": "classical_guitar/classical_guitar_046.wav",
+      "sha256_file": "52755fdc8f1e8d5aef72a64f6b74702ce279978f9230162f9755d7c72fdd649b",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "classical_guitar_047",
+      "filename": "classical_guitar/classical_guitar_047.wav",
+      "sha256_file": "455d4ae85c982554470dea9208a8c21b12ee03e1552155136c7accd4749c4d9b",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "classical_guitar_048",
+      "filename": "classical_guitar/classical_guitar_048.wav",
+      "sha256_file": "593bb00611f23df859ec316551dd4ab5ee9cc4e0407a0bbc0e167c9744fb0326",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "classical_guitar_049",
+      "filename": "classical_guitar/classical_guitar_049.wav",
+      "sha256_file": "1ca225bd1af0df6e3855f7d8e76fb6c07b4960b128a82dd5fe11b51aac6cb482",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "classical_guitar_050",
+      "filename": "classical_guitar/classical_guitar_050.wav",
+      "sha256_file": "cb6b4d76e5ab165ec9e29a052bf619f3ae9f0d3dc651dbf7cdff4d9c8af4a0cb",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "classical_guitar_051",
+      "filename": "classical_guitar/classical_guitar_051.wav",
+      "sha256_file": "2f9de0dfa0f7943b915586877e8f25da10baf3f603770224d080575b9b94970a",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "classical_guitar_052",
+      "filename": "classical_guitar/classical_guitar_052.wav",
+      "sha256_file": "ea9a4caefd983a374f32241945dc4a7524e2d5cb708c58ba97d34cf66fd663ab",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "classical_guitar_053",
+      "filename": "classical_guitar/classical_guitar_053.wav",
+      "sha256_file": "b5bec9f870c131e3979ac69f66b5baefd0cfdcfd5a5e9737debffa14a3d4b53a",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "classical_guitar_054",
+      "filename": "classical_guitar/classical_guitar_054.wav",
+      "sha256_file": "0ae796effb6efec3ab7fd1fdc4e51202da4117e053a1ced66780d3db9a7e0fcb",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "classical_guitar_055",
+      "filename": "classical_guitar/classical_guitar_055.wav",
+      "sha256_file": "dc71d3e237fcb60e9d7100cf4d4f7fd6a098d9c345d929d5258c76d2f3e1d3a0",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "classical_guitar_056",
+      "filename": "classical_guitar/classical_guitar_056.wav",
+      "sha256_file": "67ce645810b8f590083c21089f73d50c74553582f6e0044013bd7c79c17703ab",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "classical_guitar_057",
+      "filename": "classical_guitar/classical_guitar_057.wav",
+      "sha256_file": "c91445c8421d44d094ed35a9cc4a2fc3fe0345bf04cf6aabc5dbe16d79cda2a8",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "classical_guitar_058",
+      "filename": "classical_guitar/classical_guitar_058.wav",
+      "sha256_file": "778d8cd868de3139c3dc9aaae2d67efc04626cdb0fd410f1b6bbed219c0e9dbf",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "classical_guitar_059",
+      "filename": "classical_guitar/classical_guitar_059.wav",
+      "sha256_file": "0c4cd69d192b8faaf222785686ca2c41cb44252a7648c84c51fd4b3e9bcc5964",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "classical_guitar_060",
+      "filename": "classical_guitar/classical_guitar_060.wav",
+      "sha256_file": "3b1d4cf6807493d8cb7061e1fb417f9d7cb72157851e509ec88377a8ef90917e",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "classical_guitar_061",
+      "filename": "classical_guitar/classical_guitar_061.wav",
+      "sha256_file": "9de9f0f8630fa2747edc82fe4eca9b876157bd4d45c95dcc85e25cce18e60ac8",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "classical_guitar_062",
+      "filename": "classical_guitar/classical_guitar_062.wav",
+      "sha256_file": "a14b79493ca876030c64ad6d253803270ab787e334269d352b7b840547655f5a",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "classical_guitar_063",
+      "filename": "classical_guitar/classical_guitar_063.wav",
+      "sha256_file": "ba763dc3e68df16dc72ede568696eb33384505ffd79fd746511aaab6286d3b2d",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "classical_guitar_064",
+      "filename": "classical_guitar/classical_guitar_064.wav",
+      "sha256_file": "bc0b8aadbf109e9652d9b147e671de7e75fff366e7b758f7c6c4b673ffef9981",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "classical_guitar_065",
+      "filename": "classical_guitar/classical_guitar_065.wav",
+      "sha256_file": "5f66930439da772ba637813c78b92680d02cfafa2340c16fdbf13181f778ef4f",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "classical_guitar_066",
+      "filename": "classical_guitar/classical_guitar_066.wav",
+      "sha256_file": "b74396215174807fafa17f88d2b20058e94f3706f8096da6224062bc40ee7a4e",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "classical_guitar_067",
+      "filename": "classical_guitar/classical_guitar_067.wav",
+      "sha256_file": "728680e7812dd5e2b786bf1da44021749d7bc7654b5ed364ad4ec87b1066ba00",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "classical_guitar_068",
+      "filename": "classical_guitar/classical_guitar_068.wav",
+      "sha256_file": "795418d320df9b14085d2711639b860a6760d83e648d88eee694251a247e41f2",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "classical_guitar_069",
+      "filename": "classical_guitar/classical_guitar_069.wav",
+      "sha256_file": "f97cac7a71999a457005a593e62dd3f5348310278b1773d674405d4db9c16b11",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "classical_guitar_070",
+      "filename": "classical_guitar/classical_guitar_070.wav",
+      "sha256_file": "71edc50a7527d13ae2459e1e6fbfa5e9cab90e972705aa3adf8be9287a363150",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "classical_guitar_071",
+      "filename": "classical_guitar/classical_guitar_071.wav",
+      "sha256_file": "532a33fb49bcb4b1430e7459b4ebb1dd477cd946dd1f699aed4605bbab93e21a",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "classical_guitar_072",
+      "filename": "classical_guitar/classical_guitar_072.wav",
+      "sha256_file": "9878c9b40ebe4f93445e007df87f3d876f45be41d2880dacfa62a064a8bbb91f",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "classical_guitar_073",
+      "filename": "classical_guitar/classical_guitar_073.wav",
+      "sha256_file": "808730fb5b4b5a2e1e5b6e00fa4dbe032b6d387212c174aa1de806a76a6d0cf8",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "classical_guitar_074",
+      "filename": "classical_guitar/classical_guitar_074.wav",
+      "sha256_file": "2478ecb641125c2a59f18eda8e4742050cdeaf96b6dabedc800e0590c87829db",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "classical_guitar_075",
+      "filename": "classical_guitar/classical_guitar_075.wav",
+      "sha256_file": "8a62c215463e86943ed7d36f746e46bf97f6faddf4c98dfe8ac3aae1f77330ca",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "classical_guitar_076",
+      "filename": "classical_guitar/classical_guitar_076.wav",
+      "sha256_file": "6bfede1e4d422b01e484257e3be6c80525be23f0f3fe7190e47eedd200c32899",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "classical_guitar_077",
+      "filename": "classical_guitar/classical_guitar_077.wav",
+      "sha256_file": "5f1bb55cc4acaa4baca6a198654191b097539e6c582063ba5a2801cc0dea7ec0",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "classical_guitar_078",
+      "filename": "classical_guitar/classical_guitar_078.wav",
+      "sha256_file": "eecc3f21078ab46fe598c0b8bc531bf405041eb1455e32e5960e3744e16b7790",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "classical_guitar_079",
+      "filename": "classical_guitar/classical_guitar_079.wav",
+      "sha256_file": "dcdb282acef08d7e7a0d79cf12983a5fc01bd06615732ea2bf8bfe8c4937aed5",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "classical_guitar_080",
+      "filename": "classical_guitar/classical_guitar_080.wav",
+      "sha256_file": "40249b16022706c63e709b807cdf8d8502ca4740f371d68ffdd52c68356c59f1",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_001",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_001.wav",
+      "sha256_file": "ba1f13a3e4b0293a846387f560d6b2a9137360222750b7a6b470ea1922ca4247",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_002",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_002.wav",
+      "sha256_file": "c7a072eb2b5b6507b8fea2aea4b325be16b3f79330699f1ec53d7fde5aa0a4ce",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_003",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_003.wav",
+      "sha256_file": "781cd91402d047ca15417e5636b3b99ef2da711c5895f61905e384b5f84049d1",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_004",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_004.wav",
+      "sha256_file": "39f41007cdbd0e04671eb7831b7e7ee47d27c97e74de446f05dbd8628a3e0fa0",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_005",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_005.wav",
+      "sha256_file": "3802b0a09284e69aabc4294a97558631a5142c64f5d51692889425d01ae430e1",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_006",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_006.wav",
+      "sha256_file": "d5a87cb172ba34e4adcff3e6d229b4852a1eefc600d56c43301ab2a1be7e3989",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_007",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_007.wav",
+      "sha256_file": "c7664feb76be82cf68f05eb30ddd196818f8480e48d8f682aeaa1f27ec6239cf",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_008",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_008.wav",
+      "sha256_file": "05c88f86a63a0fd4cd3382b0aa8623e553d5d272053029f0d0fb44c015e0511e",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_009",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_009.wav",
+      "sha256_file": "b343604fe699a28e0575427b5f5e240c8899c29d459cf71e87af84352f44c2bb",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_010",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_010.wav",
+      "sha256_file": "b1f7dbe9af8e9f223ec1dff99f7484f3903e2e79e814bf0c59a4b9cb321a1ed6",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_011",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_011.wav",
+      "sha256_file": "94acef302d6eeadd9a2f3a71284b9e7ea8d63fc68157cd3a9042e5c585e40189",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_012",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_012.wav",
+      "sha256_file": "e5a5eb693df862c605d7980e80208cf5447146e8ecad97137dd477f1cd212c33",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_013",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_013.wav",
+      "sha256_file": "d166966c8cec1bc74ef7912e17e764656dda3ad5b527093ab4ed6ea55b0869d6",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_014",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_014.wav",
+      "sha256_file": "b7d468157ff5e7b50e71bf025694deec26b6e6ba48ed21bcea8de12a095ac4d8",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_015",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_015.wav",
+      "sha256_file": "d30701ca16f040e664d5a84f497416d5548e6072c959566c57843aef1b558198",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_016",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_016.wav",
+      "sha256_file": "088d8c1eba5e716339d844071f7590f2c1dedf9571fcd6d6dbfa98b31fa0f84a",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_017",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_017.wav",
+      "sha256_file": "87b9dfe30cc23441605322d47450af048f5078ecbdcf8910f856ff050f9b0833",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_018",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_018.wav",
+      "sha256_file": "c9446e5feb2c4e747f9cd2d782db76ee2c18baf0c092030dbcb406899d4d0b6c",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_019",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_019.wav",
+      "sha256_file": "1e002ecc149ebe7ca992f0c8ee428ab4a5891d75ae097ab106c41b98f07e1b66",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_020",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_020.wav",
+      "sha256_file": "2439eb1b6196820e58893f001fd4bfdd4e76d2f82f6be2cb4c8f7ff50b3e85d0",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_021",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_021.wav",
+      "sha256_file": "4dc36c7e7727d0571ce676233b94cecff59d0255be41f750612e8a0a53a00a0f",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_022",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_022.wav",
+      "sha256_file": "431122cd4a6fe54102142bdd0ae8c1c721d8439ba498932528019b3f96739844",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_023",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_023.wav",
+      "sha256_file": "73340e6cefbbf72192c93f5cdf2c230689e162c77a64fedd2af2b0cc2c68c366",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_024",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_024.wav",
+      "sha256_file": "e3d559fd72fbad83da9b6f3054162a6875c6b2a750a0f4932a36e95fb593165e",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_025",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_025.wav",
+      "sha256_file": "57c4d7fa2e3ac201e6658c2de87e8a8a42a5010e5a1d7026555f9af7865d7337",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_026",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_026.wav",
+      "sha256_file": "a7160bc5c3e070c18818c3797459521790bb4d9c5daba2e310a0c0fe61f89d28",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_027",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_027.wav",
+      "sha256_file": "db998dac842fdd145e97b7d7616623bde7624ce57bb27482192bfa45ca6942a5",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_028",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_028.wav",
+      "sha256_file": "a39d0f33ebb2c08d1129590ff0f061695d1000ec0518689643a84864232a62a5",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_029",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_029.wav",
+      "sha256_file": "fa6a6d8d300f1c74c429b6cbffe629a4a09acecb98c0a4b549d55fab2b159649",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_030",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_030.wav",
+      "sha256_file": "4ce41d9567be5b0028d786fc4f2f3c0d425baaea17d4719642e79a360f99c241",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_031",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_031.wav",
+      "sha256_file": "248bf8c07c052ebec39e40e9257c80c188054376f7161ecfbbc81a83c6c6fe71",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_032",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_032.wav",
+      "sha256_file": "5c90d914cfb7ebf3da94149dc3531dde7cc6d38f017586f5fc8a235889be8a5e",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_033",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_033.wav",
+      "sha256_file": "fc5f9803f62c2635598809a97ea04ef4e92a8050bb583aca2902bb62df5863fb",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_034",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_034.wav",
+      "sha256_file": "b0114f779d248da65bb9334c7eb113ed4e5fa29e2efa1928ef509ebda75b66f6",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_035",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_035.wav",
+      "sha256_file": "74b1f684070ec488bdcc9fed9bf401e61d374a1b169a6be7983e53a93bdd8ea2",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_036",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_036.wav",
+      "sha256_file": "898d5c3acfd562a36910d5a8e6798282fa4b965bcca3a9406f32e7ee02890625",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_037",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_037.wav",
+      "sha256_file": "fa41826d59f1365084ee2f08f862be23c4569fa46ac759b084757e857341c750",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_038",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_038.wav",
+      "sha256_file": "1f34328da387ab0381f2d55f2620b841c27dd6d56175d54b3e35ccf275c6fbab",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_039",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_039.wav",
+      "sha256_file": "fb32d269cda6c8c609058b86ef8b000c237b4c2d3bdea3cc6f7012f8d2d03174",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_040",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_040.wav",
+      "sha256_file": "01e3393b66964fe0d9d79866dbd5edc70f3d32795d6c6651849b443bd8ad0b37",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_041",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_041.wav",
+      "sha256_file": "e7cc052adbc7b93355cefeec966c482687bdfc2ce30f53d7324ea2a5ac205847",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_042",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_042.wav",
+      "sha256_file": "f269e1dcffd49bcd201caf15d001a352d07bfbb15ef2356e15ff4a1afb3541b2",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_043",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_043.wav",
+      "sha256_file": "4a12218b629c854b7b40d58c032b3a48520292cc239a6a9b4d5a463062c8c863",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_044",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_044.wav",
+      "sha256_file": "ffaa2b98a81844fcb8bcf2381634ea85d82b56b8ca4a3ef3f4a163396a55e215",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_045",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_045.wav",
+      "sha256_file": "9d48e8268d9565079af47117ad3acb75b495231821ed1fd4a607391766955992",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_046",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_046.wav",
+      "sha256_file": "cdb33c856425554ee9055ddc25b61b5485470c9099f398ae88357dd2847afcb7",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_047",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_047.wav",
+      "sha256_file": "511b17db578ee5c706a74cb0537678220afcdacd6d489d6004f24424d1ff83b7",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_048",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_048.wav",
+      "sha256_file": "0514c5bd70d37a48f700347b371ca4f3bc66584e2e99e9f2c5facc0d284707c1",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_049",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_049.wav",
+      "sha256_file": "1f1ead9179a6a810ab2d2d623305fab3fa24ac579785f76165e0d2c3f3545f81",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_050",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_050.wav",
+      "sha256_file": "a51d94f8f75be4fb429494e1e9a393c090638da8930254756f3717455b49b8fd",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_051",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_051.wav",
+      "sha256_file": "2c2c585ed8d0ae86f73b6bc92fa3ae89c11b8edc3c975d64978e3c5d97be2e36",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_052",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_052.wav",
+      "sha256_file": "f812637c44ab0d557854b048f29724574fd07fcf379bf1cc87d2bf5a1f363899",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_053",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_053.wav",
+      "sha256_file": "445d6da47d46800c2cc99095392f37c2374ff579b3eda6bf294b7980e809e304",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_054",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_054.wav",
+      "sha256_file": "b9dbc5808f187206c0e99399914cc18f3ea0dd6f70fc4797c93c40c21d44067e",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_055",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_055.wav",
+      "sha256_file": "5b94d0da0fea8f41ff81a6f8fbb1e35c13be19996348032a649abceaed78c072",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_056",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_056.wav",
+      "sha256_file": "fca63ff114bc184aa5f8814a0fb1b341a8574a39a36219103015cab36e287d50",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_057",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_057.wav",
+      "sha256_file": "fe74305e6550a95cd28e5adb2d93cd218b0b56ca6ad34bd31f59cf477726e315",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_058",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_058.wav",
+      "sha256_file": "fc45edb70fa5e44feb88c7254009def97cb1a85cc75077ceee7d806ca10ee0ce",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_059",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_059.wav",
+      "sha256_file": "852c4ab5020ba0d505ec55a7f6662785857ae9395123a063acece827e757986b",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_060",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_060.wav",
+      "sha256_file": "ed3052e4cb08af71d2e6a403fa0ab9ed73b127e1bab9e2813cf1ee8a41eaba6b",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_061",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_061.wav",
+      "sha256_file": "21606c9b240af669d0e16b783def76a717b66cb84d9d1c897742f24588ecb8fe",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_062",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_062.wav",
+      "sha256_file": "40b6e9cb5eb1c4f2ab29dc40533af8779061c198f16a8ae3f0a862142fb9b5e7",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_063",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_063.wav",
+      "sha256_file": "ec944328447b95cd06bf41355b5e6db7587482be81f5fea1835b21efc7d4a46f",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_064",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_064.wav",
+      "sha256_file": "dcd68a1f2166b1bb460b8ef79e830bfd6cb1944573c105ee1060fba71a0ad967",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_065",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_065.wav",
+      "sha256_file": "bf2847f89a7e4509678e0510923bf235e73285d44f9ad362702edc660467bcee",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_066",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_066.wav",
+      "sha256_file": "c8648dcbd573073e6370bc40060898b931d90fcb349d4aa0bef95fd0e5ac2017",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_067",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_067.wav",
+      "sha256_file": "2ea8af40bbbe60ede8317a408d97cca7703fcd09d538f61f97800390e957612b",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_068",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_068.wav",
+      "sha256_file": "18a2476bd331d2d4e0f90c2a37176b86de1671e89e628f88e852b996d003558d",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_069",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_069.wav",
+      "sha256_file": "accdb3ec7dcd10ce75c5c091b3e4e373f87c124bb17e88f39aadb257b6d899be",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_070",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_070.wav",
+      "sha256_file": "75fe15a8d9f82428552ccd784cf68a3e69cb1f642fac126f36a9ba0050ea5508",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_071",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_071.wav",
+      "sha256_file": "4449e64e0fef2a87c42f3791577bd0dfda5ee645d49da0f5f871de66dff98610",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_072",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_072.wav",
+      "sha256_file": "f765ba117ff4374749d59dc84daa17e61fd3339aa7244bc8a22504dd039f2bc4",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_073",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_073.wav",
+      "sha256_file": "4b01c23823e3ae7463c3f044e1d02c7727c012a70d90abb56eb68259c09e1d33",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_074",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_074.wav",
+      "sha256_file": "1fc2883cdc6b45b1915e7bc7301342121fc704bf2d4c5e1658f610acb1853682",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_075",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_075.wav",
+      "sha256_file": "7c3e072338ebbb4cb96774fe4be44b458f7033a14c153b0ac0de2f48806563c1",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_076",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_076.wav",
+      "sha256_file": "0d6be0accad520fbfd3adb16edb200f04f24cdb25e526860fc3818736322e92a",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_077",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_077.wav",
+      "sha256_file": "ad2382131dddb98c4968666b8af42be81be10db808d42a72aa3bb48b00d84401",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_078",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_078.wav",
+      "sha256_file": "256b817e085c49ef35dfbe7d86659d71916a4af9f0acc0a1062a0df2c7da313e",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_079",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_079.wav",
+      "sha256_file": "d233a613671a641bbc0616a9e659bf32f77f48a223ead14e776e882e6d535c29",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "steel_string_acoustic_guitar_080",
+      "filename": "steel_string_acoustic_guitar/steel_string_acoustic_guitar_080.wav",
+      "sha256_file": "d9137f7155476af68d4e46e26717db06f02a7505d70c01723203eb4570022938",
+      "duration_sec": 8.500045351473922,
+      "bytes": 374896
+    },
+    {
+      "clip_id": "harp_001",
+      "filename": "harp/harp_001.wav",
+      "sha256_file": "3398919b7ef0338de6393f587c3456b545fca42084b47c124b97115c2ec3e7f9",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "harp_002",
+      "filename": "harp/harp_002.wav",
+      "sha256_file": "c1bddedb02a902c56508aaa1d0c0b1bbf956b0a9ee4787bc46901556063f10f2",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "harp_003",
+      "filename": "harp/harp_003.wav",
+      "sha256_file": "56c9c640261bc43f95f3b10ecef41a67b1ad8ed6adb64a4bc2694b3f37fdb784",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "harp_004",
+      "filename": "harp/harp_004.wav",
+      "sha256_file": "499582ce53cb13c8c19caa50fd810ad3d86cfd1ff8b6343669058026ff885355",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "harp_005",
+      "filename": "harp/harp_005.wav",
+      "sha256_file": "a0ffde9cd858d96a93f0da864b1826220ecab0926a3e489c53ea607c45801ade",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "harp_006",
+      "filename": "harp/harp_006.wav",
+      "sha256_file": "e95902585573f206bf39537089393e33f2d0fffdacd84a8164e057a6b6880f6d",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "harp_007",
+      "filename": "harp/harp_007.wav",
+      "sha256_file": "050fafe87b405bcb8d7a0b94867e2f5e8baf006baf4314ef772d1f1e1ff4864e",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "harp_008",
+      "filename": "harp/harp_008.wav",
+      "sha256_file": "9c383468ca61804c6b62d7d5cfde994842614f71862a204e99e88656897a90b8",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "harp_009",
+      "filename": "harp/harp_009.wav",
+      "sha256_file": "31da32ee1a311b9f74e8a271689b4c6af34c555fa7ff463451c7f344c9067947",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "harp_010",
+      "filename": "harp/harp_010.wav",
+      "sha256_file": "742eb5688341c31aede12ce9f5f3eec4405dcdd2834dc8e897539f489fb585e6",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "harp_011",
+      "filename": "harp/harp_011.wav",
+      "sha256_file": "06384f565ee0a2a1098db8746b5a675eb9906fd9302e821b1b5d4e922ac7f703",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "harp_012",
+      "filename": "harp/harp_012.wav",
+      "sha256_file": "2ef6436f18ff471040d9b5b81e71e202a8a067825e3b6ce47a73955ec18a298d",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "harp_013",
+      "filename": "harp/harp_013.wav",
+      "sha256_file": "9fbacefd0fdaa96bfd0f6c8ddc86167a5301accd2ea40b92e2b238d92fe398d0",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "harp_014",
+      "filename": "harp/harp_014.wav",
+      "sha256_file": "b51af483c8a02baecfb1ca15ef2e6b7959d26982ef04cba708202c077449d650",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "harp_015",
+      "filename": "harp/harp_015.wav",
+      "sha256_file": "311e797b50c08c284b6aaa2f8a21d5ae9d50a8393c62ea1c7327a91006d13073",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "harp_016",
+      "filename": "harp/harp_016.wav",
+      "sha256_file": "e5b553bffbdaa8a0b290dee97ed0e9e46896f94617b55a4407e3d1eafcc5f73a",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "harp_017",
+      "filename": "harp/harp_017.wav",
+      "sha256_file": "cbe6db7e32110d44077305fecaf63f9cd5d8338f697b08f4fe3e0ab4fac88ac6",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "harp_018",
+      "filename": "harp/harp_018.wav",
+      "sha256_file": "98c60528e16bf4136b2b09f910a4b2e53ae2aa9afd5ad696c7c504a3fef69bf9",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "harp_019",
+      "filename": "harp/harp_019.wav",
+      "sha256_file": "404e0e2d69b9293bbc8e1d0806a33af278e10193bd057dfd9b138e2aec5bdd19",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "harp_020",
+      "filename": "harp/harp_020.wav",
+      "sha256_file": "c1cec9aa24cd2c7404b91bfc4f849ca78a3ef5f947191fe1cd343cc9521ee238",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "harp_021",
+      "filename": "harp/harp_021.wav",
+      "sha256_file": "a8b3aacdcdcd02a4b351dcf0a3d5aac38aee8e290582ae3127bafc8778be341b",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "harp_022",
+      "filename": "harp/harp_022.wav",
+      "sha256_file": "be212f49efe48230ec31c2ce58f9101a6701ace85b43f9c3cd325fc93d9a8398",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "harp_023",
+      "filename": "harp/harp_023.wav",
+      "sha256_file": "b1aaef73412cb63c3febe185b07d6954d9e0c1ecaa0008def385453beb14b738",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "harp_024",
+      "filename": "harp/harp_024.wav",
+      "sha256_file": "df4f1a70c101dc5b8004b4678d00cfc9bb22a76520e5827d0dfd00b654d90121",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "harp_025",
+      "filename": "harp/harp_025.wav",
+      "sha256_file": "34ce26a277dc8cdd3815fb83c81711187b0515c2043eb0776b62172b399d6e8d",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "harp_026",
+      "filename": "harp/harp_026.wav",
+      "sha256_file": "a6f12b76a906948b05f1d0b5d4aafa704587b7710e753804f28ce2f54ad41dd8",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "harp_027",
+      "filename": "harp/harp_027.wav",
+      "sha256_file": "638624875800e94f76de12eff63f3a41881516a9be4a0c6415013750a63d3dd9",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "harp_028",
+      "filename": "harp/harp_028.wav",
+      "sha256_file": "b7b878ef1418465735983f89c20f5acd4485be479f11f150ad061632987af12a",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "harp_029",
+      "filename": "harp/harp_029.wav",
+      "sha256_file": "d76037fbb65973d725e5f7cb2485ba906955088e41b3c47efda2922e8d724d15",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "harp_030",
+      "filename": "harp/harp_030.wav",
+      "sha256_file": "5520f23a21d99b8a703613c791d580cd9874a4615dbe8476089f5880d81ae534",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "harp_031",
+      "filename": "harp/harp_031.wav",
+      "sha256_file": "aa8534c0b235c80c1e6c6b3d58dcffabca3d955948f7a1aea6ea64797de8f8f7",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "harp_032",
+      "filename": "harp/harp_032.wav",
+      "sha256_file": "260dc6c5744e3a913aa93d8892d8014d3083c7612ad6cdb6864f80c8b144a4bb",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "harp_033",
+      "filename": "harp/harp_033.wav",
+      "sha256_file": "e8552ac58ce8adf8395652b02dad0b34c75acd51f8cf95ec629f47a2ef3c1bac",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "harp_034",
+      "filename": "harp/harp_034.wav",
+      "sha256_file": "53ed2ddcf89a4d05daec3cdadba53b6331e7f877ae2df4a13f24a43405cafc96",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "harp_035",
+      "filename": "harp/harp_035.wav",
+      "sha256_file": "3640402f0f6a9714c60562439e6b42a4709007260d366dcffef60607d9181808",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "harp_036",
+      "filename": "harp/harp_036.wav",
+      "sha256_file": "3ce4a8b1e377cb5aca75f12182c1e96774c487858e737722b2980980e941e72e",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "harp_037",
+      "filename": "harp/harp_037.wav",
+      "sha256_file": "2450a258cfd473c69573f2201bb7685d96b52fa5f0442e2e3b155e64410e102c",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "harp_038",
+      "filename": "harp/harp_038.wav",
+      "sha256_file": "d2b4d9e2a8ec4e5f62e6cf2b4c62e9056ac9dcc1b5ddef2d2c09ac40e0e0f504",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "harp_039",
+      "filename": "harp/harp_039.wav",
+      "sha256_file": "6c1357c2c33593a56b1308b62e6db475a2bbe5822b7cecfde9fd36a90bbfa474",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "harp_040",
+      "filename": "harp/harp_040.wav",
+      "sha256_file": "2dce646c645773ac208d807677857c6f6121810bfd6217addbf4ce6ee6a04366",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "harp_041",
+      "filename": "harp/harp_041.wav",
+      "sha256_file": "759783884e4530c4ebfbd8f8f090943a0681b44fad5770bf2046e87842a18822",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "harp_042",
+      "filename": "harp/harp_042.wav",
+      "sha256_file": "ffec82f9ef82f086f12eae6ea5ba0d96c0774772f20d59f3a89cdcb2d5b27da5",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "harp_043",
+      "filename": "harp/harp_043.wav",
+      "sha256_file": "2381e8f14d6a7e08df678e08e01539529cc24b5d704c11711915ecd5ed406ee1",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "harp_044",
+      "filename": "harp/harp_044.wav",
+      "sha256_file": "4a3c87f962b5db096263ec2a9b037bc4e1cd30e208b4a871207e5f2401cebe05",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "harp_045",
+      "filename": "harp/harp_045.wav",
+      "sha256_file": "8c81efec52068f81d111ba64f7d957e5ff6fb826b7a03f79b100f65c6f8f8f33",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "harp_046",
+      "filename": "harp/harp_046.wav",
+      "sha256_file": "1e6d68f3bfcb9900bebfddac8596ce6eb9c14184b152aec763664f9d48e64e18",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "harp_047",
+      "filename": "harp/harp_047.wav",
+      "sha256_file": "9b64541ec6bde73dee5202a3c2a254c17c88568b66e11815f0d9ab331127b145",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "harp_048",
+      "filename": "harp/harp_048.wav",
+      "sha256_file": "225272d11f966e34d995b54d29638c66491da7e8cde258b49defbad3e206f66a",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "harp_049",
+      "filename": "harp/harp_049.wav",
+      "sha256_file": "648168908f1db071f381f38461ecbfc3dcb5f90946edf8deab57f08cdcc2a016",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "harp_050",
+      "filename": "harp/harp_050.wav",
+      "sha256_file": "6773039488f94d9a9b996a4545d9f7963b538051d1e00379c05e6e9e80f6b0a5",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "harp_051",
+      "filename": "harp/harp_051.wav",
+      "sha256_file": "13bc5d44e255b177c20930bc090c12de70e66f124c554643598769992543f32d",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "harp_052",
+      "filename": "harp/harp_052.wav",
+      "sha256_file": "9444461798cc57fe19fa69c6c97d149c45f5bdb491551022e3d98a1a15b6010c",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "harp_053",
+      "filename": "harp/harp_053.wav",
+      "sha256_file": "795becdb2b51e7451bf7c002289c04c4957864d12473fc696ad08b3d52e2804b",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "harp_054",
+      "filename": "harp/harp_054.wav",
+      "sha256_file": "837a5038e777940b7890edb69ea076f03d98feb2abc3fd901c7deab4f5b06996",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "harp_055",
+      "filename": "harp/harp_055.wav",
+      "sha256_file": "e9e38b6ec918b748a1c4895af681b6d187f40117211da36423d129204576e973",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "harp_056",
+      "filename": "harp/harp_056.wav",
+      "sha256_file": "c03290e66aecf659c5b58db04b397e61b561afbe3ccdacf6094bb1a4c942741d",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "harp_057",
+      "filename": "harp/harp_057.wav",
+      "sha256_file": "430584640e73a57b55efa2411b2fd3e8ededf7f523cd25268e97fb5b1c44452c",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "harp_058",
+      "filename": "harp/harp_058.wav",
+      "sha256_file": "7a0abe1d37181d962c38deb4b2aa821c536a682c8c62f58ea42781713de5bbee",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "harp_059",
+      "filename": "harp/harp_059.wav",
+      "sha256_file": "1a97173c69af6762d6f8535c3999a166c27641abde3b9f76200b7adb7026e8fb",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "harp_060",
+      "filename": "harp/harp_060.wav",
+      "sha256_file": "abf231f1e2cfffe4d3d08d0bb71d9663e5bf687b1ff195b352f10215654df86a",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "harp_061",
+      "filename": "harp/harp_061.wav",
+      "sha256_file": "80f886ee788c8eb78fbd4bbff233b9acbfc9edfc5dc202b66067468be069a3cf",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "harp_062",
+      "filename": "harp/harp_062.wav",
+      "sha256_file": "18969772102ab2bfa089fbc68a899245c3c7e131355cbd5b8ea6093204d0d227",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "harp_063",
+      "filename": "harp/harp_063.wav",
+      "sha256_file": "79627fd72c21d62a57f6bb6234c9af1555dc289528befe8ea43407c87bff6afd",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "harp_064",
+      "filename": "harp/harp_064.wav",
+      "sha256_file": "c88f3fc1bde1bb5a0be300dd12a02514fba6d8bf28e1b837f371dd9e88769759",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "harp_065",
+      "filename": "harp/harp_065.wav",
+      "sha256_file": "76da05de1e9bab35c55c327a23834d89a193796688586123438f64c122b76885",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "harp_066",
+      "filename": "harp/harp_066.wav",
+      "sha256_file": "aa392987374901414370f7ede35e0c7598088c94ca0f19997e103095546f4cca",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "harp_067",
+      "filename": "harp/harp_067.wav",
+      "sha256_file": "2f6ad334b5ea360e58c84763fb0b2a87b696bb0911578abeae36febf85c77f09",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "harp_068",
+      "filename": "harp/harp_068.wav",
+      "sha256_file": "97b828876245fa74633d904edf63e8db20932ada5556b0ef2d87eaf7a59f1e1b",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "harp_069",
+      "filename": "harp/harp_069.wav",
+      "sha256_file": "04407a1bf98c37351c1c244f20b4232a903b0e3247d3844c4eb4de66dd3f7c62",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "harp_070",
+      "filename": "harp/harp_070.wav",
+      "sha256_file": "a2bce0db507c2c70621a5985dcb803358a1222f8e70d2e0882b6da2ec457a2dd",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "harp_071",
+      "filename": "harp/harp_071.wav",
+      "sha256_file": "af40b7edde54d012d4e741d9c8061dad6df1b89357b7d53acd300f3830662f47",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "harp_072",
+      "filename": "harp/harp_072.wav",
+      "sha256_file": "fa8ab25739a8b73559107c4c6e55f7bede4cca1849293765437f49ae5a002a0a",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "harp_073",
+      "filename": "harp/harp_073.wav",
+      "sha256_file": "c2072d3965e4b18165c73976d74f98c6d98e169319f9c1c0e2fa55f1c094b98d",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "harp_074",
+      "filename": "harp/harp_074.wav",
+      "sha256_file": "932c36b6323e022c3eefdff5290b0da1f11fbb5ce3878fed0ef19b5189a3a605",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "harp_075",
+      "filename": "harp/harp_075.wav",
+      "sha256_file": "be76cae271f61fd760275c91b7244da78b57dc5c120bcc8965bbe5b10c82689f",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "harp_076",
+      "filename": "harp/harp_076.wav",
+      "sha256_file": "2f3f4ad658d3de1f45d0a53dc8daafc24f4291519219f326c409121b9fcb46a5",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "harp_077",
+      "filename": "harp/harp_077.wav",
+      "sha256_file": "93ee4997c16c7136aa09b844bbf3cdd476d431460c7db0e5a50720ad8d478e5e",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "harp_078",
+      "filename": "harp/harp_078.wav",
+      "sha256_file": "e5127e9de516018f4403a981e0a5a9ac0cfb76a7d8069b9c152c633e3eb82908",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "harp_079",
+      "filename": "harp/harp_079.wav",
+      "sha256_file": "e91b032aa5859c8dd47853126ad1920ffc5d90b9caf2171deab1f6b193e09043",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "harp_080",
+      "filename": "harp/harp_080.wav",
+      "sha256_file": "8645bd84f5852453584e33cc9ee0de06553562ee7cc3c066c083e30fbcfe3ff5",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "mandolin_001",
+      "filename": "mandolin/mandolin_001.wav",
+      "sha256_file": "48dfe4de37f645c065e2ae627bfd9a471d1753d38b43b2cc25d3678039e82bb8",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "mandolin_002",
+      "filename": "mandolin/mandolin_002.wav",
+      "sha256_file": "beb0a167823935e8b09851414074c24c8033b01a3a1decd8669c8e3897ba88b7",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "mandolin_003",
+      "filename": "mandolin/mandolin_003.wav",
+      "sha256_file": "bfb6ebcf75e06bd8cc69bbf699964a53320a47fad59a9e94f59e7ba15c289f3e",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "mandolin_004",
+      "filename": "mandolin/mandolin_004.wav",
+      "sha256_file": "2ccf433daf73ee3c76bbe4386844a48fb2afc77b1c6bc8f273c33f71ca7e52ea",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "mandolin_005",
+      "filename": "mandolin/mandolin_005.wav",
+      "sha256_file": "0409c749311f930e7a9ac66f9a0428fc51ef422df65ea85154c153f17e0bd73a",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "mandolin_006",
+      "filename": "mandolin/mandolin_006.wav",
+      "sha256_file": "c4836f1587f2d45337aa9db3c8bba0f08a3a8cd9d2c3b0ad580f8b9832a1faa7",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "mandolin_007",
+      "filename": "mandolin/mandolin_007.wav",
+      "sha256_file": "42ca8827a8a07170151a75b25e555a1d6f429550858d612467e3e0727524b42a",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "mandolin_008",
+      "filename": "mandolin/mandolin_008.wav",
+      "sha256_file": "9888d498278a4671d424ae8dafadc4843ad14971944d6ae6fe266f5db40e43f7",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "mandolin_009",
+      "filename": "mandolin/mandolin_009.wav",
+      "sha256_file": "12208d4c593aeca78b56708bfd6b39e360d1b6b10ddac7372fc4486471b56299",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "mandolin_010",
+      "filename": "mandolin/mandolin_010.wav",
+      "sha256_file": "36be5f51dde131db42cc67581ab13a51f11c7bd9f53325acb7b943bf93d56543",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "mandolin_011",
+      "filename": "mandolin/mandolin_011.wav",
+      "sha256_file": "c18e63d4b93701404ebca86e6e732a18ac07f982458c11548efeaff3aa42d6be",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "mandolin_012",
+      "filename": "mandolin/mandolin_012.wav",
+      "sha256_file": "095cb194450311b5d51fd1b7217f529979f95ffed6b8263ce94624c49f6251d3",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "mandolin_013",
+      "filename": "mandolin/mandolin_013.wav",
+      "sha256_file": "374a0633d7c56ce9066857a1238010b89d54c076a326b46b0981f15e2fe5373e",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "mandolin_014",
+      "filename": "mandolin/mandolin_014.wav",
+      "sha256_file": "607e6fbe81b9a80c997ff179e8c2760245d1ece3e0c28f0643eb157e0c3165e9",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "mandolin_015",
+      "filename": "mandolin/mandolin_015.wav",
+      "sha256_file": "418c2866b396da42e7d3003dd87ace1e11ebd78628bff73ae9649af58060886f",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "mandolin_016",
+      "filename": "mandolin/mandolin_016.wav",
+      "sha256_file": "37b74fabfb1bddc1f25cbcba6de19237a67fe7c64eb4b1a3afa26eb75f17916f",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "mandolin_017",
+      "filename": "mandolin/mandolin_017.wav",
+      "sha256_file": "2d7d7007617f8c711180485558d7857cde1535a84f3b27a72fb3c815f07ca315",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "mandolin_018",
+      "filename": "mandolin/mandolin_018.wav",
+      "sha256_file": "5ce253d7e83fbd43173293d31138339dacd0b2c24e3c855c68031c2ba09d6570",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "mandolin_019",
+      "filename": "mandolin/mandolin_019.wav",
+      "sha256_file": "af6120d12be29eacb868441fbc83147999d0f5d1c88fda00e8175dcbd2ec9a3a",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "mandolin_020",
+      "filename": "mandolin/mandolin_020.wav",
+      "sha256_file": "23bae5ea0395185a3f1639f19f1893bc10e5613cf6483271f33d8b2ffdd98fe0",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "mandolin_021",
+      "filename": "mandolin/mandolin_021.wav",
+      "sha256_file": "7e037c4ceb24b9b0f1f98097abf45c39b457cb1ef2eff05cb010142850aa1348",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "mandolin_022",
+      "filename": "mandolin/mandolin_022.wav",
+      "sha256_file": "3f509569a5f3f65c71dfa3334a8892c2cb1c1dd75cdef3c516f73b82128fc25a",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "mandolin_023",
+      "filename": "mandolin/mandolin_023.wav",
+      "sha256_file": "888693931a396a0c320dd651ea470fcf888536d0bd1b19f8cd840d9014538b9b",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "mandolin_024",
+      "filename": "mandolin/mandolin_024.wav",
+      "sha256_file": "53d6e763791d69cca01d9f1e97205c323dfa5c402f8e1b0d442411df9f1441c1",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "mandolin_025",
+      "filename": "mandolin/mandolin_025.wav",
+      "sha256_file": "a1f884f4a1216c699baf2ba89e281df1bbfc3dc96647568f52823760b140f5bb",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "mandolin_026",
+      "filename": "mandolin/mandolin_026.wav",
+      "sha256_file": "2b99cf0d344db88172ad9981f6bafab3bf0f80791840153b87e99b779abd7665",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "mandolin_027",
+      "filename": "mandolin/mandolin_027.wav",
+      "sha256_file": "11a6803410999350b34c392c9d641ea677b1797d0e8fb6af30e74bcb9540da8a",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "mandolin_028",
+      "filename": "mandolin/mandolin_028.wav",
+      "sha256_file": "89c2ea17add617c031af8e6720a3ad64ac3d680354e7e506cfd76ac245f83302",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "mandolin_029",
+      "filename": "mandolin/mandolin_029.wav",
+      "sha256_file": "cc51e3dea5d0b0558626cfa1039108859ce13d3c79a15fa6bd0acf912d7f1de1",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "mandolin_030",
+      "filename": "mandolin/mandolin_030.wav",
+      "sha256_file": "24963641d3b2e95b66db10e759411faae4a9811d9cd27f247fad24404de8e93b",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "mandolin_031",
+      "filename": "mandolin/mandolin_031.wav",
+      "sha256_file": "da7189afe16408cd5128982f93751ace6a4eb4a6d714e6911452e30827d091d6",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "mandolin_032",
+      "filename": "mandolin/mandolin_032.wav",
+      "sha256_file": "d894120e068af97a10acaab6fc0b2cbeb2ae122401cfb8b3143befde8e58ca6e",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "mandolin_033",
+      "filename": "mandolin/mandolin_033.wav",
+      "sha256_file": "a9478258ec597780dc7724d317516abe511050bdab9918f4ed6b287fd312e1d1",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "mandolin_034",
+      "filename": "mandolin/mandolin_034.wav",
+      "sha256_file": "a8b09e08a4743526d9538244203a8471cc205d072f63afe5a1d756c9025b0463",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "mandolin_035",
+      "filename": "mandolin/mandolin_035.wav",
+      "sha256_file": "20e224e98162fc9c48f8d044d192142ee6c1ffcd8d2ec7214b3f1804c3c3aa44",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "mandolin_036",
+      "filename": "mandolin/mandolin_036.wav",
+      "sha256_file": "02a94735bc4d670f2ab185d98a47130ea11cb2d36c53ab1026e1ece26e7df6c9",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "mandolin_037",
+      "filename": "mandolin/mandolin_037.wav",
+      "sha256_file": "9eab968a09467a26d6a5b0718320e2b8c4c8de2b0da67ca4fa4bf8bee5cf0002",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "mandolin_038",
+      "filename": "mandolin/mandolin_038.wav",
+      "sha256_file": "259670dfc8b61a1f30a6fcb7ee39e244366ff7e8479ece1c839532f0ec953f52",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "mandolin_039",
+      "filename": "mandolin/mandolin_039.wav",
+      "sha256_file": "5cf116e5e5fa76c3593463d3c4d31fbeb1fbbe458e30bd4b8453c8fe84531570",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "mandolin_040",
+      "filename": "mandolin/mandolin_040.wav",
+      "sha256_file": "474ee7352168030f265252bcee98184e6216f3a780506774d77768cd350e5075",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "mandolin_041",
+      "filename": "mandolin/mandolin_041.wav",
+      "sha256_file": "fb8afcee751c931c983f70aa58c5fbcafde891873e5a307706ab6cfba9d9caea",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "mandolin_042",
+      "filename": "mandolin/mandolin_042.wav",
+      "sha256_file": "b91dbd71f61eb356303903b379b5e3a7420fa195b341e6ffc2502771c1343d01",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "mandolin_043",
+      "filename": "mandolin/mandolin_043.wav",
+      "sha256_file": "af56a7322e1603528af477705d7e67dd265c547b5971e13569287b1a5010d4c6",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "mandolin_044",
+      "filename": "mandolin/mandolin_044.wav",
+      "sha256_file": "84c7d9f5333f38bd7c8891ea5cfc465c558d51a71084d9ecbf257525935e63a1",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "mandolin_045",
+      "filename": "mandolin/mandolin_045.wav",
+      "sha256_file": "d8c70612f6d2c0e6e73ae399e3c3bb7697cde0bc198bec46180dbd8abd6ba9f0",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "mandolin_046",
+      "filename": "mandolin/mandolin_046.wav",
+      "sha256_file": "fbc03ee15997b5fb30c19623cc26da86758d64ad3cc12de3207d9e5b2fa39a58",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "mandolin_047",
+      "filename": "mandolin/mandolin_047.wav",
+      "sha256_file": "d0309f347e1a5f16e7871b244b07c17ba836d422da973ca575192f6ffd62b0fd",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "mandolin_048",
+      "filename": "mandolin/mandolin_048.wav",
+      "sha256_file": "8f6e47deb35415968c777afbd4b51efa748490ee4704586051b3f551337737f8",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "mandolin_049",
+      "filename": "mandolin/mandolin_049.wav",
+      "sha256_file": "22eb36b1f2211e234e7ba81c225768acc8ead7660c0588ce837c3e7f7ede21fb",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "mandolin_050",
+      "filename": "mandolin/mandolin_050.wav",
+      "sha256_file": "55cbffd7f2b269f4d0aa4996c64aa0f16d6f0bf23a2bb0a3de87ac9afe2ea06a",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "mandolin_051",
+      "filename": "mandolin/mandolin_051.wav",
+      "sha256_file": "1a290d8aaca4a5dfc823dfe4cd2cabb9d59596069b744300c662a8cdbdb3ad1a",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "mandolin_052",
+      "filename": "mandolin/mandolin_052.wav",
+      "sha256_file": "8d7459ea82dfb7660e29ca4b470148a26e94990851e84cc814e2935761238537",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "mandolin_053",
+      "filename": "mandolin/mandolin_053.wav",
+      "sha256_file": "c524b36dbde2d74561892b60fe699aa929bcb22404c74cb63b6ac9623b78b5af",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "mandolin_054",
+      "filename": "mandolin/mandolin_054.wav",
+      "sha256_file": "ae2e4f85fba8fc7ceeee1b885492f45118c57468999a62fbda65b31cbe04b1b1",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "mandolin_055",
+      "filename": "mandolin/mandolin_055.wav",
+      "sha256_file": "91c6a84153c0a72b1378dbd8f7f2b6337379bc7f26d94b40bd8036350a8628f7",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "mandolin_056",
+      "filename": "mandolin/mandolin_056.wav",
+      "sha256_file": "bf38469dd4f0917141e92a5d2b2cc20bfdbf02d4410df9e2360de01e357abb56",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "mandolin_057",
+      "filename": "mandolin/mandolin_057.wav",
+      "sha256_file": "c9742e44af37a4ea0a043a3503283028f6ba08481f802dab592f4139cd0e874d",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "mandolin_058",
+      "filename": "mandolin/mandolin_058.wav",
+      "sha256_file": "a1f8f6ce1d05c1d323ca6d870e5f9f9a05eeebf40ebf556cd72ba490966182ac",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "mandolin_059",
+      "filename": "mandolin/mandolin_059.wav",
+      "sha256_file": "9349e5fc9dfd4009075cbca26f8f63c2903746f0c73f5d9f1f81abe2b3809a74",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "mandolin_060",
+      "filename": "mandolin/mandolin_060.wav",
+      "sha256_file": "d0acc2969a70157bc94336cb2ac6cc8fe3193d9b01efa379d56f3641ade9b0c7",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "mandolin_061",
+      "filename": "mandolin/mandolin_061.wav",
+      "sha256_file": "8e75a2b7a68eee25b5ef155c37f5138a48d4d74a6c24f33a03a954a1382d2efb",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "mandolin_062",
+      "filename": "mandolin/mandolin_062.wav",
+      "sha256_file": "f57fcf17d2135be7ba9536e96205ca420f5e1463df6609fa7fdf2e5852fb0f67",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "mandolin_063",
+      "filename": "mandolin/mandolin_063.wav",
+      "sha256_file": "0b3b09578db92dd790d3642e041861105d44375f8b7ade3561a23cf56dd719bd",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "mandolin_064",
+      "filename": "mandolin/mandolin_064.wav",
+      "sha256_file": "bfbb53ed63b122caa00f78f6e78f7f873b32ba9cfcc80164362c9e320af41785",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "mandolin_065",
+      "filename": "mandolin/mandolin_065.wav",
+      "sha256_file": "9cb13d3e605c19fb64026911b3f6ae591cf02df96ca26b6f27410ed586cde5d4",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "mandolin_066",
+      "filename": "mandolin/mandolin_066.wav",
+      "sha256_file": "474e4633cd835053f1af1bc23a0387f38c4373a7fb64e1c57ca8821dd192ad8d",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "mandolin_067",
+      "filename": "mandolin/mandolin_067.wav",
+      "sha256_file": "6f6b2327a42292ffdea47b9b0bb0e4786ea71a1405c90b933b23181c7be8e906",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "mandolin_068",
+      "filename": "mandolin/mandolin_068.wav",
+      "sha256_file": "8d91a5b75d20f9b1a73ff7b2d2878c4e85efb2bf57d3a8c3992c5af2e32c21d9",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "mandolin_069",
+      "filename": "mandolin/mandolin_069.wav",
+      "sha256_file": "4f347aea82857a211debfb99f4362b1428336b7e0069e945b99e515fe054f5a0",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "mandolin_070",
+      "filename": "mandolin/mandolin_070.wav",
+      "sha256_file": "de7d2c215202b4e06daeba62952654c056fc23175551054060cbcc78b97a7334",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "mandolin_071",
+      "filename": "mandolin/mandolin_071.wav",
+      "sha256_file": "ed68e5cc31aff6ad9d34722e9e942ecdbab6c2adac6098506267f6efb5e42e88",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "mandolin_072",
+      "filename": "mandolin/mandolin_072.wav",
+      "sha256_file": "e0b5f9ecd61ff6d00a632a1dd168dd9f6b4c4dd337910cfc25d970e7bba8c609",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "mandolin_073",
+      "filename": "mandolin/mandolin_073.wav",
+      "sha256_file": "d048c59337450939dca725eaa684502eafa9fd9947ea58eb3b7bf812b2f8c6d2",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    },
+    {
+      "clip_id": "mandolin_074",
+      "filename": "mandolin/mandolin_074.wav",
+      "sha256_file": "6abf8d0d99bf9c562e8e1b8cddcd2befff57104a8a37bedfdcdfde9706ecb60b",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "mandolin_075",
+      "filename": "mandolin/mandolin_075.wav",
+      "sha256_file": "e1331b3e74d066ed405ad25c27e02544c55cdcc305d961ab3d8184d6d57d66f5",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "mandolin_076",
+      "filename": "mandolin/mandolin_076.wav",
+      "sha256_file": "eb9d7023cf73b58ad70564c800e72cc431cabbfa4015bb367f7b52fbc8ee9c54",
+      "duration_sec": 8.0,
+      "bytes": 352844
+    },
+    {
+      "clip_id": "mandolin_077",
+      "filename": "mandolin/mandolin_077.wav",
+      "sha256_file": "7db949d65471205ca44be6d52385a77c8a46d88db48f168e34ccf287dbbb44d3",
+      "duration_sec": 8.5,
+      "bytes": 374894
+    },
+    {
+      "clip_id": "mandolin_078",
+      "filename": "mandolin/mandolin_078.wav",
+      "sha256_file": "8bb456cc50c67eb70a8ef96c8dd962ab5c39840fa03eac29e4e47ab96017e1b1",
+      "duration_sec": 9.0,
+      "bytes": 396944
+    },
+    {
+      "clip_id": "mandolin_079",
+      "filename": "mandolin/mandolin_079.wav",
+      "sha256_file": "2dea267f754d8f5510b789edd5640b95bac0a54dfc9d6b60caf36735a68bd9b3",
+      "duration_sec": 9.5,
+      "bytes": 418994
+    },
+    {
+      "clip_id": "mandolin_080",
+      "filename": "mandolin/mandolin_080.wav",
+      "sha256_file": "c0b0cfaea359064e50ced89d9ac743907751d7cbcced1e2c5a8a1023c345e61d",
+      "duration_sec": 7.5,
+      "bytes": 330794
+    }
+  ],
+  "scope": "Kiểm tra kỹ thuật; không chứng minh tự động nội dung độc tấu hoặc quyền sử dụng bản thu."
+}

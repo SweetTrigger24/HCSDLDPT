@@ -1,0 +1,63 @@
+{
+  "version": "d26f1d16069844af9374fa8a45782085",
+  "contract": {
+    "audio": {
+      "n_fft": 2048,
+      "n_mels": 128,
+      "n_mfcc": 13,
+      "window": "hann",
+      "min_rms": 1e-05,
+      "n_chroma": 12,
+      "remove_dc": true,
+      "hop_length": 512,
+      "sample_rate": 22050,
+      "roll_percent": 0.85,
+      "max_upload_mb": 32,
+      "contrast_bands": 6,
+      "contrast_quantile": 0.02,
+      "max_query_seconds": 60.0,
+      "min_query_seconds": 1.0
+    },
+    "groups": {
+      "pitch": 12,
+      "energy": 4,
+      "timbre": 26,
+      "spectral": 13
+    },
+    "librosa": "1.0.1",
+    "version": "cbar-55-v1"
+  },
+  "clip_count": 1280,
+  "audio_bytes": 479908408,
+  "fingerprint": "ed7377408c28f498d8562fe06680096b84a3bf30d136bc7bd0a17636b9e7c9fe",
+  "path_layout": "instrument_folders_sequential_001_160",
+  "built_at_utc": "2026-11-28T08:24:09.994775+00:00",
+  "extraction_ms": {
+    "p50": 115.87260000123932,
+    "p95": 161.33667499962027,
+    "mean": 120.85328312502668,
+    "first": 7081.008499997552
+  },
+  "dataset_sha256": "423590412c660f4d642ef96d4973de44681f06c0c6fc72c386339b3f7e9298a0",
+  "per_instrument": {
+    "harp": 160,
+    "cello": 160,
+    "viola": 160,
+    "violin": 160,
+    "mandolin": 160,
+    "double_bass": 160,
+    "classical_guitar": 160,
+    "steel_string_acoustic_guitar": 160
+  },
+  "metadata_sha256": "adaa661788355ce4a0f953c31dab245c8ec895225171aaecfc5507dbe2c6e0cb",
+  "unique_recordings": 408,
+  "duration_range_sec": [
+    7.499954648526077,
+    9.5
+  ],
+  "paths_updated_at_utc": "2026-11-30T00:36:51.513384+00:00",
+  "previous_path_index_version": "95e6509a9ee648a099445d5b8f37405b",
+  "build_seconds_before_publish": 169.98023400000238,
+  "previous_identity_index_version": "7e6d3f9d2e724ce3a0ffc3eda4e47f5d",
+  "names_updated_at_utc": "2026-11-30T01:00:14.769026+00:00"
+}

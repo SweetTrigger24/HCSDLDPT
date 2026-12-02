@@ -1,0 +1,66 @@
+{
+  "pdf_count": 12,
+  "total_pages": 398,
+  "files": [
+    {
+      "file": "10 - Chi so hoa va truy van du lieu am thanh.pdf",
+      "pages": 29,
+      "sha256": "318e12974ba60b8706d73734473a1df511c1d0d51073ca5cc1bf11fdcf873c73"
+    },
+    {
+      "file": "11 - Chi so hoa va truy van du lieu anh.pdf",
+      "pages": 27,
+      "sha256": "9aed364695b4aa0a6e0150c1303fd9f2fd28ce183cac96806564866b8ae0a85a"
+    },
+    {
+      "file": "12 - Chi so hoa va truy van du lieu video.pdf",
+      "pages": 14,
+      "sha256": "5b9c25a4b6594ea66b44c039f8ef02767384c172bc7dd938ca424b35ca72be5f"
+    },
+    {
+      "file": "3- Nen du lieu DPT.pdf",
+      "pages": 36,
+      "sha256": "cd5965301c81464f3cdbdab6d256256d58abb3a773d4fbfdb26466359a071dfd"
+    },
+    {
+      "file": "4 - Kien truc he CSDL DPT.pdf",
+      "pages": 28,
+      "sha256": "7895bd198828397cdef2b392e0fd02c98da07b34302919e8ea53801b5bc4cdca"
+    },
+    {
+      "file": "5 - Mo hinh hoa du lieu DPT.pdf",
+      "pages": 23,
+      "sha256": "dd569b2288352cea1d77d47cea46ba14b226a0a013e94d30b03843903d14a83e"
+    },
+    {
+      "file": "6 - Sieu du lieu va CSDL DPT.pdf",
+      "pages": 34,
+      "sha256": "00bf412f5a7a957acd9af3c07da7341a7114f11e25be2e031f78ffd4245c26f2"
+    },
+    {
+      "file": "7 - Cau truc du lieu da chieu.pdf",
+      "pages": 62,
+      "sha256": "51c556e220444090d24b1397ad4ba8fb9aad39c6732cd5e3d9a9f8c4902981fa"
+    },
+    {
+      "file": "8 - Truy van khong gian vecto va phan cum.pdf",
+      "pages": 27,
+      "sha256": "4c7a0abb82c85a8b244806c648ea0636b10ee914cc81d17c72e6b36305163e96"
+    },
+    {
+      "file": "9 - Du lieu van ban va Boolean.pdf",
+      "pages": 18,
+      "sha256": "76bab741e3941b7570de456e64006b2b5051d62902a5042d84a7087ea50145dc"
+    },
+    {
+      "file": "Bai 1 - Gioi thieu.pdf",
+      "pages": 51,
+      "sha256": "6b532f310ea77e9f37dfc31645dcdf6cac3d8983907488dba21e219aef44d9df"
+    },
+    {
+      "file": "Bai 2 - Cac loai du lieu DPT.pdf",
+      "pages": 49,
+      "sha256": "849092875015e552a58dbb0f9918dce7896306ad4ca032b92d178cd6bf28443d"
+    }
+  ]
+}
